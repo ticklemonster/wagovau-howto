@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Header and Footer pt 3 - Header Content",
+  "contentBody" : {
+    "activeViewId" : "Header_and_Footer_pt_3_Header_Content",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "custom-header-and-footer-3",
+    "urlPrefix" : "header-and-footer-3"
+  },
+  "urlName" : "header-and-footer-pt-3---header-content"
+}

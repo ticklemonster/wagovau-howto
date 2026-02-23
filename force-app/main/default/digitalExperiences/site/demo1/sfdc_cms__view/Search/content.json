@@ -1,0 +1,130 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Search",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"22d7f82a-261c-4ad1-aa4c-b20a66609ece\",\"columns\":[{\"UUID\":\"8817b5e1-ef59-4d34-b032-ea07340260d0\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "borderRadius" : "0px",
+                "placeholderText" : "Search...",
+                "showSearchButton" : true
+              },
+              "definition" : "dxp_search:searchInput",
+              "id" : "c747e70c-297e-41be-a7be-2897b0a75a64",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "addToCartButtonText" : "ADD TO CART",
+                "callToActionButtonBackgroundColor" : "rgb(0, 95, 178)",
+                "callToActionButtonBackgroundHoverColor" : "rgb(0, 73, 137)",
+                "callToActionButtonBorderRadius" : 0,
+                "callToActionButtonTextColor" : "rgb(255, 255, 255)",
+                "callToActionButtonTextHoverColor" : "rgb(255, 255, 255)",
+                "cardAlignment" : "center",
+                "cardBackgroundColor" : "rgb(255, 255, 255)",
+                "cardBorderColor" : "rgba(255, 255, 255, 0)",
+                "cardBorderRadius" : 0,
+                "cardContentMapping" : "[{\"name\":\"Name\",\"showLabel\":false,\"label\":\"Product Name\",\"displayName\":\"Product Name\",\"type\":\"STRING\",\"fontSize\":\"medium\",\"fontColor\":\"#1a1b1e\"},{\"name\":\"VariationAttributes\",\"showLabel\":false,\"fontSize\":\"medium\",\"fontColor\":\"#1a1b1e\"}]",
+                "cardDividerColor" : "rgb(221, 219, 218)",
+                "descriptionAlignment" : "center",
+                "descriptionColor" : "",
+                "descriptionDisplayInfo" : "{\"headingTag\":\"h3\",\"textStyle\":\"heading-small\"}",
+                "descriptionTextDecoration" : "{}",
+                "filterFormContainerSpacing" : "medium",
+                "filterFormHeaderAlignment" : "left",
+                "filterFormHeaderDecoration" : "{\"bold\": true}",
+                "filterFormHeaderFont" : "{\"headingTag\":\"h2\",\"textStyle\":\"body-regular\"}",
+                "filterFormHeaderSpacingHorizontal" : "medium",
+                "filterFormInputSpacing" : "medium",
+                "gridColumnSpacing" : "small",
+                "gridMaxColumnsDisplayed" : 4,
+                "gridRowSpacing" : "large",
+                "isEinsteinSearchEnabled" : "false",
+                "listRowSpacing" : "small",
+                "navBackground" : "",
+                "negotiatedPriceTextColor" : "rgb(0, 0, 0)",
+                "negotiatedPriceTextSize" : "medium",
+                "objectNavPadding" : "none",
+                "objectNavShaded" : false,
+                "originalPriceTextColor" : "rgb(0, 0, 0)",
+                "originalPriceTextSize" : "small",
+                "pageResultsType" : "searchResults",
+                "pageTitleFontColor" : "",
+                "pageTitleFontSize" : "large",
+                "resultsDataSource" : "content",
+                "resultsLayout" : "grid",
+                "scopesList" : "[{\"name\":\"Account\",\"isPublic\":true}]",
+                "searchConfiguration" : "none option",
+                "showCallToActionButton" : false,
+                "showDescription" : true,
+                "showNegotiatedPrice" : true,
+                "showOriginalPrice" : true,
+                "showProductImage" : true,
+                "showSearchSortingMenu" : true,
+                "showTitle" : true,
+                "siteResultsListRowSpacing" : "small",
+                "siteResultsPageTitleFontColor" : "",
+                "siteResultsPageTitleFontSize" : "large",
+                "titleAlignment" : "center",
+                "titleColor" : "",
+                "titleDisplayInfo" : "{\"headingTag\":\"h3\",\"textStyle\":\"heading-large\"}",
+                "titleTextDecoration" : "{}",
+                "viewOptionsButtonText" : "VIEW OPTIONS"
+              },
+              "definition" : "dxp_search:searchResults",
+              "id" : "080bb17c-b64a-48b6-82b9-65a8654dc534",
+              "type" : "component"
+            } ],
+            "id" : "8817b5e1-ef59-4d34-b032-ea07340260d0",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "22d7f82a-261c-4ad1-aa4c-b20a66609ece",
+          "type" : "component"
+        } ],
+        "id" : "553b8050-6c42-4c52-95f8-d16db1e37e92",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "a0b56f09-1e5f-4aa2-b030-b134fe8a9956",
+          "type" : "component"
+        } ],
+        "id" : "dc824150-b955-4c1c-918b-7a58d9505718",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "599825ac-cf26-475c-a355-d8e83d078fe5",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "8tT0sFNkcq0UKV6Msab5QRoW7CV2XR",
+    "viewType" : "global-search"
+  },
+  "urlName" : "search"
+}

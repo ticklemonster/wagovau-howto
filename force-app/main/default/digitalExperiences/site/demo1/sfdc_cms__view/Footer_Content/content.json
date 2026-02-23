@@ -1,0 +1,109 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Footer Content",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"2fd71041-0b73-4aae-900e-00e45e8988cf\",\"columns\":[{\"UUID\":\"52ad1fc9-0d61-4936-8f7c-00c43e112f1d\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Footer Content",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-xlarge\",\"headingTag\":\"h1\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "891be89f-346e-41fd-b868-9f2342d066e9",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "dxpStyle" : {
+                  "padding" : {
+                    "bottom" : "3rem",
+                    "left" : "0rem",
+                    "right" : "0rem",
+                    "top" : "3rem"
+                  }
+                },
+                "imageInfos" : "",
+                "richTextValue" : "<p>The header and footer both use some responsive design that we need to configure. The footer is simpler to configure, so I'll start there.</p><p><br></p><p>The Visual Design Guide describes a two-column area with an optional right section for sharing links or feedback. Real wa.gov.au sites tend not to use the optional section, preferring a single area in the footer. For this example, I'll follow that lead and create a full width Acknowledgement of Country.</p><p><br></p><ul><li>Drop in a <strong>Text Block</strong> for the Acknowledgement of Country title, with the text style as <strong>Heading 3</strong>.</li><li>Drop in another <strong>Text Block</strong> for the Acknowledgement body and make this text style <strong>Paragraph 1</strong>.</li><li>The Section's default <strong>Vertical Space Between Components</strong> is too big for the footer. Reduced it to 1 rem to bring the two parts closer together.</li><li>This footer should have a responsive design with different padding depending on screen size. To do this, use the Style settings for the section.</li><li class=\"ql-indent-1\">With the design mode selected as desktop, update the padding to 80px for top and bottom for the footer section.</li><li class=\"ql-indent-1\">Change the design mode to mobile and update the padding to 30px for top and bottom.</li><li class=\"ql-indent-1\">Set the tablet to something in between, if you like.</li></ul><p><br></p><p>Below this, add another section in the footer area (using the + button below our Acknowledgement).</p><ul><li>Apply the Header and Footer colour palette to the new section.</li><li>Add a Horizontal Line component to the new content (to separate the areas).</li><li>This section changes from two sections side-by-side on a wide page, to one above the other on a narrow page. Add a Columns component to create the two columns and have them automatically switch to above and below when then page gets too small (you can choose the sizing - I chose 8:4 ratio here). I have also set the Component Alignment to centre-aligned.</li><li>For the copyright text, add a simple Text Block to Column 2, with Text style of Paragraph 2 and the text aligned to the right.</li><li class=\"ql-indent-1\">Right aligned is fine for the desktop, but when this component is on a mobile it should be centre aligned. Change the View Mode to mobile, and change the text alignment to centre. Repeat for the tablet (which will also lay out our column content vertically).</li><li class=\"ql-indent-1\"><em>This can be used to configure responsive layouts for any property with the screen responsive icon (including text alignment, padding and spacing).</em></li><li>For the navigation links I've configured this example with two HTML Editor components that have different visibility based on device.</li><li class=\"ql-indent-1\">The horizontal list is used for desktop layout. It is configured with Visibility turned on for desktop only.</li><li class=\"ql-indent-1\">The vertical list is configured to show for tablet and mobile only. It is hidden for desktop and displayed on tablet and mobile.</li><li class=\"ql-indent-1\"><em>Hiding and showing components is another way to build responsive layouts with standard components</em></li></ul><p><br></p><p>One warning about responsive layouts in the builder - you can't simply drag the window to change sizes while working in the builder, you need to use the <strong>View Mode </strong>dropdown. Your page will work responsively once it's published, or when using <strong>Preview As.</strong></p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "7b5e2bbb-137b-4d32-8da4-004da7179ffa",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "alignment" : "center",
+                "dxpStyle" : { },
+                "size" : "standard",
+                "stretch" : "standard",
+                "text" : "Next - Page Content Layout",
+                "type" : "secondary",
+                "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"comm__namedPage\",\"attributes\":{\"name\":\"Laying_it_out__c\"}}}}"
+              },
+              "definition" : "dxp_base:button",
+              "id" : "f9ff8a24-52ca-4805-bb59-009e4ccbbfc5",
+              "type" : "component"
+            } ],
+            "id" : "52ad1fc9-0d61-4936-8f7c-00c43e112f1d",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "2fd71041-0b73-4aae-900e-00e45e8988cf",
+          "scopedBrandingSetId" : "Step1",
+          "type" : "component"
+        } ],
+        "id" : "d8696da8-f85f-409f-8a3d-004b276c8335",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "Footers and Headers",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "83c2a69f-5c72-4608-96ee-008785c5ee08",
+          "type" : "component"
+        } ],
+        "id" : "818a619f-bd16-4eb5-8bec-00a50a851819",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "fb187817-2bfc-450c-97e5-00c630d2354f",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "custom-header-and-footer-2"
+  },
+  "urlName" : "header-and-footer-2"
+}

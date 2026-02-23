@@ -1,0 +1,22 @@
+{
+  "type" : "sfdc_cms__theme",
+  "title" : "Build Your Own (LWR)",
+  "contentBody" : {
+    "activeBrandingSetId" : "Build_Your_Own_LWR",
+    "definitionName" : "byo",
+    "layouts" : [ {
+      "layoutId" : "Unstyled_Header_and_Footer",
+      "layoutType" : "QSlfJ0s8Tzx2V8K8ZGi37ZPD9HjriP"
+    }, {
+      "layoutId" : "snaThemeLayout",
+      "layoutType" : "ServiceNotAvailable"
+    }, {
+      "layoutId" : "scopedHeaderAndFooter",
+      "layoutType" : "Inner"
+    }, {
+      "layoutId" : "WA_gov_au_Header_and_Footer",
+      "layoutType" : "8tT0sFNkcq0UKV6Msab5QRoW7CV2XR"
+    } ]
+  },
+  "urlName" : "build-your-own-lwr"
+}

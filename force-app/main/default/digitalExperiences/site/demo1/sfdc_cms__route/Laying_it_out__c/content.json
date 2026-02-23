@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Laying it out",
+  "contentBody" : {
+    "activeViewId" : "Laying_it_out",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "custom-laying-it-out",
+    "urlPrefix" : "laying-it-out"
+  },
+  "urlName" : "laying-it-out"
+}

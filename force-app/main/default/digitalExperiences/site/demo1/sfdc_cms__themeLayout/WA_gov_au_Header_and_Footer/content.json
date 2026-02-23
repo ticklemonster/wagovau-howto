@@ -1,0 +1,546 @@
+{
+  "type" : "sfdc_cms__themeLayout",
+  "title" : "WA.gov.au Header and Footer",
+  "contentBody" : {
+    "component" : {
+      "attributes" : {
+        "hideThemeFooter" : false,
+        "showThemeFooterAtBottom" : true,
+        "stickyThemeHeader" : false
+      },
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"50fdaf27-4f3a-4541-8dc5-e144eac2b782\",\"columns\":[{\"UUID\":\"5b81e1a5-662e-49c4-b249-081bcb7adc44\",\"columnName\":\"Column 1\",\"columnKey\":\"headerSection\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "columnGutterWidth" : "",
+                "columnMinHeight" : "",
+                "columnVerticalAlign" : "center",
+                "dxpStyle" : {
+                  "isVisible" : false
+                },
+                "layoutDirectionDesktop" : "row",
+                "layoutDirectionMobile" : "row",
+                "layoutDirectionTablet" : "row",
+                "sectionConfig" : "{\"UUID\":\"7071577e-440d-4939-a4b1-0c527efd71c2\",\"columns\":[{\"UUID\":\"53ada0cc-df61-448c-9696-921f63b6c790\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"4\",\"seedComponents\":[]},{\"UUID\":\"ed6a0420-1953-45bd-910c-9a493e0d85a6\",\"columnName\":\"Column 2\",\"columnKey\":\"col2\",\"columnWidth\":\"4\",\"seedComponents\":[]},{\"UUID\":\"923be0f4-3f64-4ac9-bb71-b1abbe40116a\",\"columnName\":\"Column 3\",\"columnKey\":\"9c463\",\"columnWidth\":\"4\",\"seedComponents\":[]}]}"
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "dxpStyle" : {
+                      "padding" : {
+                        "bottom" : "5px",
+                        "left" : "5px",
+                        "right" : "5px",
+                        "top" : "5px"
+                      }
+                    }
+                  },
+                  "children" : [ {
+                    "children" : [ {
+                      "attributes" : {
+                        "activeLineWeight" : "3px",
+                        "backgroundColor" : "rgba(255, 255, 255, 0)",
+                        "dropdownAccordionIconSize" : "xx-small",
+                        "dropdownActiveLineWeight" : "5px",
+                        "dropdownBackgroundActiveColor" : "rgba(0, 0, 0, 0)",
+                        "dropdownBackgroundColor" : "",
+                        "dropdownBackgroundHoverColor" : "",
+                        "dropdownBottomBorderRadius" : "5px",
+                        "dropdownFontSizeOverride" : "",
+                        "dropdownFontWeightOverride" : "300",
+                        "dropdownItemPadding" : "{\"top\":\"10px\",\"right\":\"10px\",\"bottom\":\"10px\",\"left\":\"10px\"}",
+                        "dropdownLineHeightOverride" : "",
+                        "dropdownMenuPadding" : "{\"top\":\"0px\",\"right\":\"0px\",\"bottom\":\"0px\",\"left\":\"0px\"}",
+                        "dropdownOverrideTextStyle" : true,
+                        "dropdownShowDividerLines" : false,
+                        "dropdownTextDecorationOverride" : "",
+                        "dropdownTextStyle" : "body-regular",
+                        "dropdownTopBorderRadius" : "5px",
+                        "fontSizeOverride" : "",
+                        "fontWeightOverride" : "",
+                        "iconSize" : "xx-small",
+                        "itemBackgroundActiveColor" : "rgba(255, 255, 255, 0)",
+                        "itemBackgroundHoverColor" : "rgba(255, 255, 255, 0)",
+                        "lineHeightOverride" : "",
+                        "menuHorizontalAlignment" : "left",
+                        "navigationMenuEditor" : "Sample_Desktop_Navigation",
+                        "overrideTextStyle" : false,
+                        "showHomeLink" : false,
+                        "showParentMenuIcon" : true,
+                        "spaceBetweenMenuItems" : "30px",
+                        "textDecorationOverride" : "",
+                        "textStyle" : "body-regular"
+                      },
+                      "definition" : "community_navigation:customizableNavigationBarContainer",
+                      "id" : "85b90d96-7ce1-461a-8493-7cf3b489da91",
+                      "type" : "component"
+                    } ],
+                    "id" : "432628b4-7e8b-4221-a77b-1aace3cc32ea",
+                    "name" : "desktop",
+                    "title" : "Desktop View",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "burgerIconColor" : "rgb(255, 255, 255)",
+                        "burgerIconHorizontalAlignment" : "left",
+                        "modalAccordionIconSize" : "xx-small",
+                        "modalActiveBackgroundColor" : "rgba(255, 255, 255, 0)",
+                        "modalActiveLineWeight" : "5px",
+                        "modalFontSizeOverride" : "",
+                        "modalFontWeightOverride" : "",
+                        "modalItemPadding" : "{\"top\":\"10px\",\"right\":\"10px\",\"bottom\":\"10px\",\"left\":\"15px\"}",
+                        "modalLineHeightOverride" : "",
+                        "modalMenuPadding" : "{\"top\":\"0px\",\"right\":\"0px\",\"bottom\":\"0px\",\"left\":\"0px\"}",
+                        "modalOverrideTextStyle" : false,
+                        "modalShowDividerLines" : true,
+                        "modalSubmenuFontSizeOverride" : "",
+                        "modalSubmenuFontWeightOverride" : "300",
+                        "modalSubmenuLineHeightOverride" : "",
+                        "modalSubmenuOverrideTextStyle" : true,
+                        "modalSubmenuTextDecorationOverride" : "",
+                        "modalSubmenuTextStyle" : "body-regular",
+                        "modalTextDecorationOverride" : "",
+                        "modalTextStyle" : "body-regular",
+                        "navigationMenuEditor" : "Sample_Desktop_Navigation",
+                        "showHomeLink" : true
+                      },
+                      "definition" : "community_navigation:customizableNavigationHamburgerMenuContainer",
+                      "id" : "e214598b-8f09-4555-9f8c-65a7b45ce6fa",
+                      "type" : "component"
+                    } ],
+                    "id" : "f4d14fd4-179c-4bec-ba9d-973e6397c2c3",
+                    "name" : "mobile",
+                    "title" : "Mobile View",
+                    "type" : "region"
+                  } ],
+                  "definition" : "community_navigation:customizableNavigationMenu",
+                  "id" : "bedc9388-8e60-43da-85ca-9c9302d5321a",
+                  "type" : "component"
+                } ],
+                "id" : "53ada0cc-df61-448c-9696-921f63b6c790",
+                "name" : "col1",
+                "title" : "Column 1",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "alignment" : "center",
+                    "imageInfo" : "{\"imageInfoV1\":{\"url\":\"/sfsites/c/cms/delivery/media/MC3WW6WFVLLBETBJG576UPKJSSPE?lastModifiedDate=Fri Feb 20 02:21:12 GMT 2026\",\"altText\":\"\",\"contentKey\":\"MC3WW6WFVLLBETBJG576UPKJSSPE\",\"contentType\":null}}",
+                    "imageInfoMobile" : "{\"imageInfoV1\":{\"url\":\"/sfsites/c/cms/delivery/media/MC3WW6WFVLLBETBJG576UPKJSSPE?lastModifiedDate=Fri Feb 20 02:21:12 GMT 2026\",\"altText\":\"\",\"contentKey\":\"MC3WW6WFVLLBETBJG576UPKJSSPE\",\"contentType\":null}}",
+                    "logoWidth" : 250
+                  },
+                  "definition" : "dxp_content_layout:siteLogo",
+                  "id" : "2b596063-5646-4bbb-bfab-0f456c2ede8e",
+                  "type" : "component"
+                } ],
+                "id" : "ed6a0420-1953-45bd-910c-9a493e0d85a6",
+                "name" : "col2",
+                "title" : "Column 2",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "alignment" : "right",
+                    "dxpStyle" : {
+                      "isVisible" : true
+                    },
+                    "size" : "standard",
+                    "stretch" : "standard",
+                    "text" : "",
+                    "type" : "tertiary"
+                  },
+                  "customCssClasses" : "custom-search",
+                  "definition" : "dxp_base:button",
+                  "id" : "ef97abb1-75f4-491a-8379-b4872f87e0a6",
+                  "type" : "component"
+                } ],
+                "id" : "923be0f4-3f64-4ac9-bb71-b1abbe40116a",
+                "name" : "9c463",
+                "title" : "Column 3",
+                "type" : "region"
+              } ],
+              "definition" : "dxp_layout:columns",
+              "id" : "7071577e-440d-4939-a4b1-0c527efd71c2",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "columnGutterWidth" : "",
+                "columnMinHeight" : "",
+                "columnVerticalAlign" : "center",
+                "layoutDirectionDesktop" : "row",
+                "layoutDirectionMobile" : "column",
+                "layoutDirectionTablet" : "column",
+                "sectionConfig" : "{\"UUID\":\"d61292c5-f3c8-4f8d-9492-4318fdaf3007\",\"columns\":[{\"UUID\":\"015017b9-8d7d-4253-a8f1-3b01c8984b6a\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"3\",\"seedComponents\":[]},{\"UUID\":\"2e3d582e-0290-4b82-bfa1-37c0adf33fbd\",\"columnName\":\"Column 2\",\"columnKey\":\"col2\",\"columnWidth\":\"6\",\"seedComponents\":[]},{\"UUID\":\"a524d430-21ab-4bac-82e6-9645b98df3d0\",\"columnName\":\"Column 3\",\"columnKey\":\"9c463\",\"columnWidth\":\"3\",\"seedComponents\":[]}]}"
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "alignment" : "left",
+                    "imageInfo" : "{\"imageInfoV1\":{\"url\":\"/sfsites/c/cms/delivery/media/MCQKYNRL7FO5GAJKNZXIGVZO63BA?lastModifiedDate=Fri Feb 20 02:18:41 GMT 2026\",\"altText\":\"\",\"contentKey\":\"MCQKYNRL7FO5GAJKNZXIGVZO63BA\",\"contentType\":null}}",
+                    "imageInfoMobile" : "{\"imageInfoV1\":{\"url\":\"/sfsites/c/cms/delivery/media/MC3WW6WFVLLBETBJG576UPKJSSPE?lastModifiedDate=Fri Feb 20 02:21:12 GMT 2026\",\"altText\":\"\",\"contentKey\":\"MC3WW6WFVLLBETBJG576UPKJSSPE\",\"contentType\":null}}",
+                    "logoWidth" : 250
+                  },
+                  "definition" : "dxp_content_layout:siteLogo",
+                  "id" : "6aa70e74-47b6-428e-844d-5bf86c8007c9",
+                  "type" : "component"
+                } ],
+                "id" : "015017b9-8d7d-4253-a8f1-3b01c8984b6a",
+                "name" : "col1",
+                "title" : "Column 1",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "imageInfos" : "",
+                    "richTextValue" : "<ul class=\"dxp-text-body-small slds-list_horizontal slds-has-block-links_space\" style=\"justify-content: flex-end\">\n    <li><a href=\"https://wa.gov.au\">Service WA</a></li>\n    <li><a href=\"#\">Accessibility</a></li>\n    <li><a href=\"#\">Contact Us</a></li>\n</ul>"
+                  },
+                  "definition" : "community_builder:htmlEditor",
+                  "id" : "adfbeb29-5b6e-4ccd-a99b-19871aa72c39",
+                  "type" : "component"
+                } ],
+                "id" : "2e3d582e-0290-4b82-bfa1-37c0adf33fbd",
+                "name" : "col2",
+                "title" : "Column 2",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "backgroundColor" : "rgb(45, 47, 50)",
+                    "borderColor" : "rgb(209, 209, 209)",
+                    "borderRadius" : "0px",
+                    "buttonBackgroundColor" : "rgb(45, 47, 50)",
+                    "buttonBackgroundHoverColor" : "rgb(45, 47, 50)",
+                    "placeholderText" : "Search...",
+                    "showSearchButton" : true
+                  },
+                  "definition" : "dxp_search:searchInput",
+                  "id" : "a0e1d5e2-07de-41d4-90d4-4d2981845dac",
+                  "type" : "component"
+                } ],
+                "id" : "a524d430-21ab-4bac-82e6-9645b98df3d0",
+                "name" : "9c463",
+                "title" : "Column 3",
+                "type" : "region"
+              } ],
+              "definition" : "dxp_layout:columns",
+              "id" : "d61292c5-f3c8-4f8d-9492-4318fdaf3007",
+              "type" : "component"
+            } ],
+            "id" : "5b81e1a5-662e-49c4-b249-081bcb7adc44",
+            "name" : "headerSection",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "50fdaf27-4f3a-4541-8dc5-e144eac2b782",
+          "scopedBrandingSetId" : "Heading_Section",
+          "type" : "component"
+        }, {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"a63e2aca-d1f6-444b-b1d5-ff58a5a1c05c\",\"columns\":[{\"UUID\":\"1cca4167-011e-4de0-bfcf-7dc668507a79\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : {
+                  "padding" : {
+                    "bottom" : "5px",
+                    "left" : "5px",
+                    "right" : "5px",
+                    "top" : "5px"
+                  }
+                }
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "activeLineWeight" : "3px",
+                    "backgroundColor" : "rgb(255, 255, 255)",
+                    "dropdownAccordionIconSize" : "xx-small",
+                    "dropdownActiveLineWeight" : "5px",
+                    "dropdownBackgroundActiveColor" : "rgba(0, 0, 0, 0)",
+                    "dropdownBackgroundColor" : "",
+                    "dropdownBackgroundHoverColor" : "",
+                    "dropdownBottomBorderRadius" : "5px",
+                    "dropdownFontSizeOverride" : "",
+                    "dropdownFontWeightOverride" : "300",
+                    "dropdownItemPadding" : "{\"top\":\"10px\",\"right\":\"10px\",\"bottom\":\"10px\",\"left\":\"10px\"}",
+                    "dropdownLineHeightOverride" : "",
+                    "dropdownMenuPadding" : "{\"top\":\"0px\",\"right\":\"0px\",\"bottom\":\"0px\",\"left\":\"0px\"}",
+                    "dropdownOverrideTextStyle" : true,
+                    "dropdownShowDividerLines" : false,
+                    "dropdownTextDecorationOverride" : "",
+                    "dropdownTextStyle" : "body-regular",
+                    "dropdownTopBorderRadius" : "5px",
+                    "fontSizeOverride" : "",
+                    "fontWeightOverride" : "",
+                    "iconSize" : "xx-small",
+                    "itemBackgroundActiveColor" : "rgba(255, 255, 255, 0)",
+                    "itemBackgroundHoverColor" : "rgba(255, 255, 255, 0)",
+                    "lineHeightOverride" : "",
+                    "menuHorizontalAlignment" : "left",
+                    "navigationMenuEditor" : "Sample_Desktop_Navigation",
+                    "overrideTextStyle" : false,
+                    "showHomeLink" : false,
+                    "showParentMenuIcon" : true,
+                    "spaceBetweenMenuItems" : "30px",
+                    "textDecorationOverride" : "",
+                    "textStyle" : "body-regular"
+                  },
+                  "definition" : "community_navigation:customizableNavigationBarContainer",
+                  "id" : "d95d4c69-8dcc-4b18-b5bf-552fc08c1c9f",
+                  "type" : "component"
+                } ],
+                "id" : "a189abcb-e343-4d61-9dc2-f87bb14e9fda",
+                "name" : "desktop",
+                "title" : "Desktop View",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "burgerIconHorizontalAlignment" : "left",
+                    "modalAccordionIconSize" : "xx-small",
+                    "modalActiveBackgroundColor" : "rgba(255, 255, 255, 0)",
+                    "modalActiveLineWeight" : "5px",
+                    "modalFontSizeOverride" : "",
+                    "modalFontWeightOverride" : "",
+                    "modalItemPadding" : "{\"top\":\"10px\",\"right\":\"10px\",\"bottom\":\"10px\",\"left\":\"15px\"}",
+                    "modalLineHeightOverride" : "",
+                    "modalMenuPadding" : "{\"top\":\"0px\",\"right\":\"0px\",\"bottom\":\"0px\",\"left\":\"0px\"}",
+                    "modalOverrideTextStyle" : false,
+                    "modalShowDividerLines" : true,
+                    "modalSubmenuFontSizeOverride" : "",
+                    "modalSubmenuFontWeightOverride" : "300",
+                    "modalSubmenuLineHeightOverride" : "",
+                    "modalSubmenuOverrideTextStyle" : true,
+                    "modalSubmenuTextDecorationOverride" : "",
+                    "modalSubmenuTextStyle" : "body-regular",
+                    "modalTextDecorationOverride" : "",
+                    "modalTextStyle" : "body-regular",
+                    "showHomeLink" : true
+                  },
+                  "definition" : "community_navigation:customizableNavigationHamburgerMenuContainer",
+                  "id" : "d07961e5-3f9c-4c3d-a5f4-3f5b30a8b18d",
+                  "type" : "component"
+                } ],
+                "id" : "92965d0a-af25-40dd-8d85-25215945602a",
+                "name" : "mobile",
+                "title" : "Mobile View",
+                "type" : "region"
+              } ],
+              "definition" : "community_navigation:customizableNavigationMenu",
+              "id" : "76507e4a-599b-4d2a-8940-ea76d80bcd32",
+              "type" : "component"
+            } ],
+            "id" : "1cca4167-011e-4de0-bfcf-7dc668507a79",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "a63e2aca-d1f6-444b-b1d5-ff58a5a1c05c",
+          "scopedBrandingSetId" : "Step1",
+          "type" : "component"
+        } ],
+        "id" : "2a1125e8-8420-4c00-a6d1-9229b627feb3",
+        "name" : "header",
+        "title" : "Theme Header",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "1rem",
+            "dxpStyle" : {
+              "padding" : {
+                "bottom" : "80px",
+                "left" : "",
+                "right" : "",
+                "top" : "80px"
+              }
+            },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"5c3f6009-d39f-46bf-88d9-2abbcf076573\",\"columns\":[{\"UUID\":\"e05d8c23-1e17-4608-bdf4-00d41e259d85\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Acknowledgement of Country",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"headingTag\":\"h3\",\"textStyle\":\"heading-medium\"}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "0f1460f2-c969-4788-9cc9-6c7a441e1307",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "The Government of Western Australia acknowledges the traditional custodians throughout Western Australia and their continuing connection to the land, waters and community. We pay our respects to all members of the Aboriginal communities and their cultures; and to Elders both past and present.",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"textStyle\":\"body-regular\",\"headingTag\":\"p\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "7c0abe50-d1d3-4f41-8e30-dce43fcf748f",
+              "type" : "component"
+            } ],
+            "id" : "e05d8c23-1e17-4608-bdf4-00d41e259d85",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "5c3f6009-d39f-46bf-88d9-2abbcf076573",
+          "scopedBrandingSetId" : "Heading_Section",
+          "type" : "component"
+        }, {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"d12a30ae-188a-4545-abe8-ffe3112be48a\",\"columns\":[{\"UUID\":\"604f6548-b335-4b8a-8c9c-690565a98758\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "alignment" : "center",
+                "lineStyle" : "solid",
+                "size" : 1,
+                "width" : 100
+              },
+              "definition" : "dxp_base:horizontalLine",
+              "id" : "ce17973b-2c2c-4ffc-9f62-1a4232657bb8",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "columnGutterWidth" : "",
+                "columnMinHeight" : "",
+                "columnVerticalAlign" : "center",
+                "layoutDirectionDesktop" : "row",
+                "layoutDirectionMobile" : "column",
+                "layoutDirectionTablet" : "column",
+                "sectionConfig" : "{\"UUID\":\"1b1c069a-3eb1-4664-9a5e-f081f6985782\",\"columns\":[{\"UUID\":\"ffc42513-c0b5-4918-a0d0-cc3c8db7db16\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"8\",\"seedComponents\":[]},{\"UUID\":\"e96e1dad-f779-47c2-aa06-f49023f9e233\",\"columnName\":\"Column 2\",\"columnKey\":\"col2\",\"columnWidth\":\"4\",\"seedComponents\":[]}]}"
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "imageInfos" : "",
+                    "richTextValue" : "<ul class=\"dxp-text-body-small slds-list_horizontal slds-has-block-links_space\">\n  <li><a href=\"#\">Terms of Use</a></li>\n  <li><a href=\"#\">Privacy</a></li>\n  <li><a href=\"#\">About this Website</a></li>\n</ul>"
+                  },
+                  "definition" : "community_builder:htmlEditor",
+                  "id" : "03ece1f3-92d2-48a7-95b3-d0ab352a69a3",
+                  "type" : "component"
+                }, {
+                  "attributes" : {
+                    "dxpStyle" : {
+                      "isVisible" : false
+                    },
+                    "imageInfos" : "",
+                    "richTextValue" : "<ul class=\"dxp-text-body-small slds-text-align_center slds-has-block-links_space\">\n  <li><a href=\"#\">Terms of Use</a></li>\n  <li><a href=\"#\">Privacy</a></li>\n  <li><a href=\"#\">About this Website</a></li>\n</ul>"
+                  },
+                  "definition" : "community_builder:htmlEditor",
+                  "id" : "b4e43674-a763-4465-9a88-2521d2a239f8",
+                  "type" : "component"
+                } ],
+                "id" : "ffc42513-c0b5-4918-a0d0-cc3c8db7db16",
+                "name" : "col1",
+                "title" : "Column 1",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "backgroundColor" : "",
+                    "isLinkable" : false,
+                    "linkAssistiveText" : "",
+                    "paddingHorizontal" : "none",
+                    "paddingVertical" : "none",
+                    "text" : "© Your Name Here, 2017 to 2026",
+                    "textAlign" : "right",
+                    "textDecoration" : "{}",
+                    "textDisplayInfo" : "{\"textStyle\":\"body-small\",\"headingTag\":\"p\",\"enableOverride\":false}"
+                  },
+                  "definition" : "dxp_base:textBlock",
+                  "id" : "b18e2aa4-565d-47cd-9b1d-5ecc273930f6",
+                  "type" : "component"
+                } ],
+                "id" : "e96e1dad-f779-47c2-aa06-f49023f9e233",
+                "name" : "col2",
+                "title" : "Column 2",
+                "type" : "region"
+              } ],
+              "definition" : "dxp_layout:columns",
+              "id" : "1b1c069a-3eb1-4664-9a5e-f081f6985782",
+              "type" : "component"
+            } ],
+            "id" : "604f6548-b335-4b8a-8c9c-690565a98758",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "d12a30ae-188a-4545-abe8-ffe3112be48a",
+          "scopedBrandingSetId" : "Heading_Section",
+          "type" : "component"
+        } ],
+        "id" : "6f7b6be1-e3fa-485b-a09f-2b9276b72d00",
+        "name" : "footer",
+        "title" : "Theme Footer",
+        "type" : "region"
+      } ],
+      "definition" : "community_byo:scopedHeaderAndFooter",
+      "id" : "33453e33-1a31-4c97-bb84-16a6000f06a4",
+      "type" : "component"
+    }
+  },
+  "urlName" : "wa-gov-au-header-and-footer"
+}

@@ -1,0 +1,35 @@
+{
+  "type" : "sfdc_cms__themeLayout",
+  "title" : "Scoped Header and Footer",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "id" : "12ed4cf0-ee83-418c-bc5f-a3129cc62e03",
+        "attributes" : {
+          "componentSpacerSize" : "0.5rem",
+          "dxpStyle" : {
+            "padding" : {
+              "top" : "30px",
+              "left" : "",
+              "bottom" : "30px",
+              "right" : ""
+            }
+          }
+        }
+      }, {
+        "id" : "445f9294-c85e-4730-b10b-6676b5d825d5",
+        "attributes" : {
+          "textAlign" : "center"
+        }
+      }, {
+        "id" : "e5a6d896-3960-422a-ade1-a20f35b618a9",
+        "attributes" : {
+          "dxpStyle" : {
+            "isVisible" : false
+          }
+        }
+      } ]
+    }
+  },
+  "urlName" : "scoped-header-and-footer"
+}

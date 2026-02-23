@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Header and Footer pt 1 - Colours",
+  "contentBody" : {
+    "activeViewId" : "Footers_and_Headers",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "custom-footers-and-headers",
+    "urlPrefix" : "header-and-footer-1"
+  },
+  "urlName" : "header-and-footer-1"
+}

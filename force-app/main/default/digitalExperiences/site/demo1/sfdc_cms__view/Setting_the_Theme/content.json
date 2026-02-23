@@ -1,0 +1,103 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Setting the Theme",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"d73e8448-541b-4e01-bfe0-6b377815684d\",\"columns\":[{\"UUID\":\"0f6d3b66-a8f2-4336-9ffb-9693fc2f8d6e\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "backgroundColor" : "",
+                "dxpStyle" : { },
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "1. Setting the Theme",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-xlarge\",\"headingTag\":\"h1\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "bca620b1-7398-4a57-a2d0-a50fce8a8ff4",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "dxpStyle" : { },
+                "imageInfos" : "",
+                "richTextValue" : "<p>The WA Government Website Style Standard specifies the visual style - colours, fonts, sizing, etc. The <strong>Theme</strong> component lets us configure those for the page or a section of a page.</p><p><br></p><p>Lets set a few global styling features. Look for the paintbrush button in the toolbar to open the Theme menu.</p><ul><li><strong>Site Spacing</strong> allows you to configure the page width and padding between sections. The wa.gov.au site uses a width of 1340px. We can do the same by setting the <strong>Max Content Width</strong> for the desktop to 1340px (I like to drag the slider until it's close then use the left and right arrow keys to get the exact number).</li><li>We can set the Base Font Family to <em>Heebo</em> in the <strong>Text </strong>section and we can also set sizing here to 1.125 rem (in line with the Style Standard).</li><li class=\"ql-indent-1\">We can go further here and set rules for headings according to the style guide, too (for example: H1 should be 2.5rem with a weight of 900).</li><li class=\"ql-indent-1\">And update the Link to have an underline (under Links / Text Decoration)</li><li>The style says to use ochre (#d14210) for highlights. Change the <strong>brand colour</strong> to match (paste in the colour and it will change to the equivalent <span style=\"font-family: monospace;\">rgb(209, 66, 16)</span>. There are a lot more items in the Advanced tab to tailor the look further.</li><li class=\"ql-indent-1\">Under Advanced, find the <strong>Link</strong> type. It will have followed the brand colour, but we need it to be grey for the link colour (#4d4d4d) and ochre (#d14210) on hover.</li><li class=\"ql-indent-1\">This <a href=\"#\" rel=\"noopener noreferrer\" target=\"_blank\">link to nowhere</a> should follow our new style and change to ochre when you hover over the link.</li><li>Finally, let's update the <strong>Button</strong> styles to suit. We'll configure the Primary and Secondary buttons to follow the \"Block Button\" and \"small button\" styling in the Style Standard.</li><li class=\"ql-indent-1\">The Primary Button will already have the ochre background. Change the background on hover to #2d2f32; and the focus border to #d54614</li><li class=\"ql-indent-1\">The Secondary Button needs a change of background and border to #000000 and text to white (#ffffff). Change the hover background to #d14210 and focus outline to #d54614.</li><li class=\"ql-indent-1\">The button at the bottom of this page is a secondary button, and should be black changing to ochre when you select it.</li></ul><p><br></p><p>Now we have the basics in place, let's start building the layout.</p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "ed7859a5-6ce6-4589-9d5c-829ff702ba6d",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "alignment" : "center",
+                "dxpStyle" : { },
+                "size" : "standard",
+                "stretch" : "standard",
+                "text" : "Next - Header and Footer Colours",
+                "type" : "secondary",
+                "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"comm__namedPage\",\"attributes\":{\"name\":\"Footers_and_Headers__c\"}}}}"
+              },
+              "definition" : "dxp_base:button",
+              "id" : "da66c6ca-9c16-4e1f-b8e5-43f9e51579ba",
+              "type" : "component"
+            } ],
+            "id" : "0f6d3b66-a8f2-4336-9ffb-9693fc2f8d6e",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "d73e8448-541b-4e01-bfe0-6b377815684d",
+          "scopedBrandingSetId" : "Step1",
+          "type" : "component"
+        } ],
+        "id" : "d9eff3e8-e564-4add-b844-d951d8c6dd43",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "Setting the Theme",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "8e9e698f-5822-48e6-b7b6-66a3474592ae",
+          "type" : "component"
+        } ],
+        "id" : "17976f58-b7f2-489a-bd4d-9e2374655c15",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "d556ce36-fa3a-4f18-b352-397aede5dc06",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "QSlfJ0s8Tzx2V8K8ZGi37ZPD9HjriP",
+    "viewType" : "custom-setting-the-theme"
+  },
+  "urlName" : "setting-the-theme"
+}

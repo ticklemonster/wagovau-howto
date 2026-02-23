@@ -1,0 +1,86 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Header and Footer pt 3 - Header Content",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"5b99f504-1427-4205-9f64-cc2a61272291\",\"columns\":[{\"UUID\":\"70122e91-3174-475b-9547-db07f81ec703\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Building the Header Content",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-xlarge\",\"headingTag\":\"h1\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "2690c9dd-facf-4f5e-a99e-769e6636ebdc",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p>The header has two very different layouts based on size. We can do that by showing/hiding sections as we did for the footer, but there's also a <strong>Site Header</strong> component that will do it for us - with different layout for mobile and desktop. When I wrote this, the component was still in Beta, so I've played it conservatively and gone with two separate column components, controlled with Visibility.</p><p><br></p><p>For the Mobile layout, we'll use a 3-column layout with even columns (4:4:4). The column set has Visibility off for Desktop, and on for Tablet and Mobile - with the layout changed to horizontal for both views.</p><ul><li>On the left is a <strong>Navigation Menu </strong>component. It will only be showing the Mobile Navigation version but it will need some styling. Switch to the Mobile or Tablet view and change the Menu Activation / Icon Colour to white.</li><li>In the middle is a <strong>Site Logo</strong> component. It allows you to choose different logos for mobile and desktop. I uploaded two SVG images to display the logos and configured it accordingly (even though it will only show on mobile, so that's the only one that matters). An <strong>Image</strong> component would also work, but the Site Logo has the advantage here of sizing by px and the added benefit of linking to the home page of your site when clicked.</li><li>On the right is a link to the Search page. You could choose to use a button with some text (which can include \"emojis\") - but as this is a link, not an action, a link may be more appropriate here. You can use Rich Text or Text Box components with a link here, or use an add-on like <a href=\"https://appexchange.salesforce.com/appxListingDetail?listingId=7c805845-e7de-4a86-96db-c8d9854e0dd2\" rel=\"noopener noreferrer\" target=\"_blank\">Icon for Experience Cloud</a> or <a href=\"https://appexchange.salesforce.com/appxListingDetail?listingId=2e584bb3-b5e0-415d-9347-d6567158d840\" rel=\"noopener noreferrer\" target=\"_blank\">Lightning Page &amp; Site Components</a> by Avonni to add an icon button.</li><li>The style guide recommends using IcoMoon fonts for search icon. There are instructions to <a href=\"https://developer.salesforce.com/docs/atlas.en-us.communities_dev.meta/communities_dev/communities_dev_customize_font.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Use Custom Fonts in Your Experience Builder Site</a> as part of the developer documentation. Once you've done that, you can use a simple override to use that font in your button - as I've done in this example.</li></ul><p><br></p><p class=\"ql-indent-1\"><em>Your site may not have a Search page by default, but you can create one from the Page Menu / New Page action and using the Search template page. If you're creating a page, be sure to add the Search Bar and Results Layout components.</em></p><p><br></p><p>For the Desktop layout, I've created a 3-column layout with 3:6:3 sizing.</p><ul><li>The <strong>Site Logo</strong> (on the left) You might find the maximum image width of 250px restrictive for large logos - but you can override that with styling if you need (I'll cover more of that later).</li><li>The desktop header has links at the top and a separate multi-level menu. Assuming that these links don't change, I've dropped in an HTML Editor component that contains my links for the desktop view. Menus would be another option here, but I'll discuss that later.</li><li>For the right side, I used a <strong>Search Bar</strong> component and changed the style colours to suit (dark-grey background #2d2f32, light-grey border #d1d1d1, and the same dark-grey button background). The search bar won't quite behave like the style guide yet, but I'll address that with some styling soon.</li></ul><p><br></p><p>Below the 3-column layout is another section (this time with our standard colour palette) which contains a Menu Bar component. This section is also marked for Visibility on Desktop only.</p><p><br></p><ul><li><br></li></ul><p><br></p><p><br></p><p><strong>Menus</strong></p><p>Experience Cloud lets us define Navigation menus with configuration, so it makes sense to use those menus where we can. It might not make sense for the header or footer (which seem to be static links which are unlikely to change), but it does make sense for the multi-level menu site navigation that relates to your site's content. You could choose to create a separate \"header links\" and \"footer links\" navigation menus for the header and footer if you chose. I won't cover how to build navigation menus here, you can find that in <a href=\"https://help.salesforce.com/s/articleView?id=experience.rss_setup_nav_menu.htm&amp;type=5\" rel=\"noopener noreferrer\" target=\"_blank\">help documentation</a> and there's a great <a href=\"https://www.learnexperiencecloud.com/content/show-me-how-May-27-2021-20Y1U000000Z0Z0UAK\" rel=\"noopener noreferrer\" target=\"_blank\">video</a> on learnexperiencecloud.com. For this example, I've build up a relatively simple multi-level menu with a few items (including this tutorial and a few other links) and left the header and footer as static links.</p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "5b852a40-3913-40a9-bace-aa676f69cfbe",
+              "type" : "component"
+            } ],
+            "id" : "70122e91-3174-475b-9547-db07f81ec703",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "5b99f504-1427-4205-9f64-cc2a61272291",
+          "scopedBrandingSetId" : "Step1",
+          "type" : "component"
+        } ],
+        "id" : "69b02dea-3ab3-47a9-b57d-0688efab8218",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "pageTitle" : "Header and Footer pt 3 - Header Content",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "ef75a3d6-c964-493d-a750-3592aa283357",
+          "type" : "component"
+        } ],
+        "id" : "c8076124-46fa-4afd-ac1b-2d61bbbe4682",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "7a755358-2f8c-43de-ac34-f0c8a314cecf",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "8tT0sFNkcq0UKV6Msab5QRoW7CV2XR",
+    "viewType" : "custom-header-and-footer-3"
+  },
+  "urlName" : "header-and-footer-pt-3---header-content"
+}

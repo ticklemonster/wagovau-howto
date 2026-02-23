@@ -1,0 +1,102 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Home",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"ceb8bf31-2e22-4b0d-8f28-72c5598a7657\",\"columns\":[{\"UUID\":\"c1ef17f3-d038-4f16-b315-950c0b45c49d\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "backgroundColor" : "",
+                "dxpStyle" : { },
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Build a WA.gov.au site from scratch",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-xlarge\",\"headingTag\":\"h1\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "04b973d0-955f-4a74-80d3-1b9079f48817",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "dxpStyle" : { },
+                "imageInfos" : "",
+                "richTextValue" : "<p>This is a plain \"Build Your Own (LWR)\" site hosted on Salesforce. </p><p><br></p><p>The goal of this site it to demonstrate how to take this blank template and configure it to meet Western Australian government guidelines.</p><p><br></p><p>My goal is to configure this site to follow the wa.gov.au guidelines using only standard components (and a little styling). I will focus on the Design Guide and Visual Design Standard, published by the Office of Digital Government.</p><ul><li>Design Guide, Aug 2020 (<a href=\"https://www.wa.gov.au/system/files/2021-01/Website%20Style%20Standard.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.wa.gov.au/system/files/2021-01/Website%20Style%20Standard.pdf</a>)</li><li>Visual Design Standard, Sep 2019 (<a href=\"https://www.wa.gov.au/system/files/2020-01/Website%20Visual%20Design%20and%20Functional%20Standard_0_0.pdf\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(0, 95, 178);\">https://www.wa.gov.au/system/files/2020-01/Website%20Visual%20Design%20and%20Functional%20Standard_0_0.pdf</a>)</li></ul><p><br></p><p>I may also take some concepts from other standards, including:</p><ul><li>WA Government Website Style Standard, Aug 2020 (<a href=\"https://www.wa.gov.au/system/files/2021-01/Website%20Style%20Standard.pdf\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255);\">https://www.wa.gov.au/system/files/2021-01/Website%20Style%20Standard.pdf</a>)</li><li>Website Metadata Tagging Standard, Sep 2019 (<a href=\"https://www.wa.gov.au/system/files/2019-10/Website%20Metadata%20Tagging%20Standard_0.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.wa.gov.au/system/files/2019-10/Website%20Metadata%20Tagging%20Standard_0.pdf</a>)</li></ul><p><br></p><p><strong>Disclaimer</strong></p><p><em>This site documents my personal experience and illustrates some possible approaches to meeting the WA Government design guide. Some examples are used to illustrate capabilities and options and may not be the best implementation approach. This site is not a recommendation from Salesforce.com or an reason not to use your brain and work out the right approach for you.</em></p><p><br></p><p>Let's start by setting some styling for the main page.</p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "422824db-5e7e-4780-b358-276bf111f406",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "alignment" : "center",
+                "dxpStyle" : { },
+                "size" : "standard",
+                "stretch" : "standard",
+                "text" : "Next - Setting the Theme",
+                "type" : "secondary",
+                "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"comm__namedPage\",\"attributes\":{\"name\":\"Setting_the_Theme__c\"}}}}"
+              },
+              "definition" : "dxp_base:button",
+              "id" : "5199ffb6-2b74-4db5-96f6-936d31ba9a65",
+              "type" : "component"
+            } ],
+            "id" : "c1ef17f3-d038-4f16-b315-950c0b45c49d",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "ceb8bf31-2e22-4b0d-8f28-72c5598a7657",
+          "type" : "component"
+        } ],
+        "id" : "e6ab5d17-3e6c-45a9-99ae-bf098d01df34",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "Home",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "a502f5e7-2ed9-4ddf-bf19-1645d1086d01",
+          "type" : "component"
+        } ],
+        "id" : "657457ba-7edc-4fe0-afd5-0bc99e5ca69e",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "7dd362cb-3afd-4415-ae67-7fff955cb5ba",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "QSlfJ0s8Tzx2V8K8ZGi37ZPD9HjriP",
+    "viewType" : "home"
+  },
+  "urlName" : "home"
+}

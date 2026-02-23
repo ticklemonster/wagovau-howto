@@ -1,0 +1,288 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Laying it out",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "{\"url\":\"/cms/delivery/media/MCDGOFD2T7BZGLZHNOPT2BRB4LTM\",\"contentKey\":\"MCDGOFD2T7BZGLZHNOPT2BRB4LTM\",\"altText\":\"\",\"contentType\":\"sfdc_cms__image\",\"bgPosition\":\"top right\",\"bgSizeOrRepeat\":\"/contain no-repeat\"}",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"d86ca77c-a434-4281-97ee-dbc59d42baa5\",\"columns\":[{\"UUID\":\"ac4c030a-739a-435c-bd2d-a51a83f493a6\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "8rem",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "backgroundColor" : "",
+                "dxpStyle" : { },
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Page heading",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-large\",\"headingTag\":\"h2\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "5848deba-26bc-48aa-ab78-40a229fd995c",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "backgroundColor" : "",
+                "dxpStyle" : { },
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "A heading and short description are required.",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-small\",\"headingTag\":\"h4\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "3fb3b9cf-ced5-4a40-a86b-60573e1d50b1",
+              "type" : "component"
+            } ],
+            "id" : "ac4c030a-739a-435c-bd2d-a51a83f493a6",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "d86ca77c-a434-4281-97ee-dbc59d42baa5",
+          "scopedBrandingSetId" : "Page_Header",
+          "type" : "component"
+        }, {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"228a674d-0830-4412-b935-b16c942a5b1d\",\"columns\":[{\"UUID\":\"4ec80e37-7bc2-4aa5-a7f5-7a6f5f5c7c8b\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"8\",\"seedComponents\":[]},{\"UUID\":\"fb2c7baf-40bd-46b9-a4bc-fafbd03cfa00\",\"columnName\":\"Column 2\",\"columnKey\":\"bbd8c\",\"columnWidth\":\"4\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : { },
+                "imageInfos" : "",
+                "richTextValue" : "<p>Let's now fill in the page content structure following the Visual Design standard.</p><p><br></p><ul><li>First, we've added two more sections to the content area to get a heading, content and feedback section.</li><li>In the first section (the heading)</li><li class=\"ql-indent-1\">There is a Text Block for the heading (using Heading 2) and another for the short description (using Heading 4).</li><li class=\"ql-indent-1\">The heading block should have a grey background. We configure that with a colour palette for that section. In the section, choose to create a New colour palette (we called it \"Heading Section\") and use the Edit button to update the background colours for that palette to #f5f5f5.</li><li class=\"ql-indent-1\">You can also add a background image for the section. We configured the Background Image for the section with Image layout to \"Fit\" and aligned to the \"Top Right\". You can find the common page background on wa.gov.au, <a href=\"https://www.wa.gov.au/themes/custom/wagov/dist/images/page_header_bg-34f400bf7b2d9e1769e3.png\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(77, 77, 77); background-color: rgb(255, 255, 255);\">here</a>. To use this image, you'll need to either: download it and upload it to this site; or allow <em>https://www.wa.gov.au</em> as a trusted site for images.</li></ul><p><br></p><p class=\"ql-indent-2\"><strong><em>Before you add any images, you'll need to create a CMS workspace.</em></strong> <em>This is the place where you manage your digital content for the site. Once you've created the workspace and connected it to this site, you can add images. We will also use the CMS to create news content and resources in future steps.</em></p><p><br></p><ul><li>In this second section, we've changed the layout to 2 column with 8:4 ratio (the two-thirds/one-third layout recommended in the visual design and functional standard).</li><li class=\"ql-indent-1\">This content is in the left side with the \"Related services and information\" and the \"Additional Related Content\" is in the right column. This will give a responsive layout, with the \"Additional Related Content\" fitting in below the other content on smaller pages.</li></ul>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "61176fca-5156-4e49-827f-d49931336138",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "columnGutterWidth" : "",
+                "columnMinHeight" : "",
+                "columnVerticalAlign" : "flex-start",
+                "dxpStyle" : { },
+                "layoutDirectionDesktop" : "row",
+                "layoutDirectionMobile" : "column",
+                "layoutDirectionTablet" : "column",
+                "sectionConfig" : "{\"UUID\":\"21aa2317-8d92-4b80-8db5-0d0d96c7c75e\",\"columns\":[{\"UUID\":\"58a810de-5e43-4797-a35f-290b1a70cc7e\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}"
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "backgroundColor" : "",
+                    "dxpStyle" : { },
+                    "isLinkable" : false,
+                    "linkAssistiveText" : "",
+                    "paddingHorizontal" : "none",
+                    "paddingVertical" : "none",
+                    "text" : "Related services and information",
+                    "textAlign" : "left",
+                    "textDecoration" : "{}",
+                    "textDisplayInfo" : "{\"headingTag\":\"h3\",\"textStyle\":\"heading-medium\"}"
+                  },
+                  "definition" : "dxp_base:textBlock",
+                  "id" : "dc0e20d9-8f5f-4e3c-936b-425d06690247",
+                  "type" : "component"
+                }, {
+                  "attributes" : {
+                    "columnGutterWidth" : "",
+                    "columnMinHeight" : "",
+                    "columnVerticalAlign" : "flex-start",
+                    "dxpStyle" : { },
+                    "layoutDirectionDesktop" : "row",
+                    "layoutDirectionMobile" : "column",
+                    "layoutDirectionTablet" : "column",
+                    "sectionConfig" : "{\"UUID\":\"8f5394ee-5a3e-4b5a-a731-d4b10c7f1eaf\",\"columns\":[{\"UUID\":\"2c0e2018-2732-4929-8404-6e920011e784\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"6\",\"seedComponents\":[]},{\"UUID\":\"f2d9c497-6145-492c-8d02-a55584b104e6\",\"columnName\":\"Column 2\",\"columnKey\":\"col2\",\"columnWidth\":\"6\",\"seedComponents\":[]}]}"
+                  },
+                  "children" : [ {
+                    "children" : [ {
+                      "attributes" : {
+                        "dxpStyle" : { },
+                        "imageInfos" : "",
+                        "richTextValue" : "<ul><li>Content within a column can have other layouts.  There is commonly a multi-column layout used for related services.This Columns component has 2 columns in a 6:6 ratio. </li><li>There are other layout components available for more complex layouts, like the <a href=\"https://appexchange.salesforce.com/appxListingDetail?listingId=a0N4V00000Gv1psUAB&amp;tab=d\" rel=\"noopener noreferrer\" target=\"_blank\">Flexi-Grid Layout</a> (free on AppExchange).</li></ul>"
+                      },
+                      "definition" : "community_builder:richTextEditor",
+                      "id" : "46647831-0a20-44cd-9f38-ee14e6aeaf72",
+                      "type" : "component"
+                    } ],
+                    "id" : "2c0e2018-2732-4929-8404-6e920011e784",
+                    "name" : "col1",
+                    "title" : "Column 1",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "dxpStyle" : { },
+                        "imageInfos" : "",
+                        "richTextValue" : "<p>This content is naturally responsive:</p><ul><li>This second column will flow below the first column when the page gets narrow.</li><li>You can also use the preview buttons in the toolbar to try out Desktop, Tablet and Mobile views for your page.</li></ul>"
+                      },
+                      "definition" : "community_builder:richTextEditor",
+                      "id" : "6ea24528-6a34-4d15-8cb9-7d1113048534",
+                      "type" : "component"
+                    } ],
+                    "id" : "f2d9c497-6145-492c-8d02-a55584b104e6",
+                    "name" : "col2",
+                    "title" : "Column 2",
+                    "type" : "region"
+                  } ],
+                  "definition" : "dxp_layout:columns",
+                  "id" : "8f5394ee-5a3e-4b5a-a731-d4b10c7f1eaf",
+                  "type" : "component"
+                } ],
+                "id" : "58a810de-5e43-4797-a35f-290b1a70cc7e",
+                "name" : "col1",
+                "title" : "Column 1",
+                "type" : "region"
+              } ],
+              "definition" : "dxp_layout:columns",
+              "id" : "21aa2317-8d92-4b80-8db5-0d0d96c7c75e",
+              "type" : "component"
+            } ],
+            "id" : "4ec80e37-7bc2-4aa5-a7f5-7a6f5f5c7c8b",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          }, {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : { },
+                "imageInfos" : "",
+                "richTextValue" : "<p><strong>Additional related content</strong></p><p>This content will automatically fit in after the main content if the page is too narrow.</p><p><br></p><p>Ideally we shouldn't have to create new pages in the builder for new content - there's a CMS (Content Management System) built-in for that.</p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "bad1054b-602f-46ac-8d1a-4f918c2eb025",
+              "type" : "component"
+            } ],
+            "id" : "fb2c7baf-40bd-46b9-a4bc-fafbd03cfa00",
+            "name" : "bbd8c",
+            "title" : "Column 2",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "228a674d-0830-4412-b935-b16c942a5b1d",
+          "scopedBrandingSetId" : "Step1",
+          "type" : "component"
+        }, {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"f1f854fd-f787-4e49-9241-da473419bf26\",\"columns\":[{\"UUID\":\"80ced375-c399-48a5-99d1-3c66ae87e97d\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "alignment" : "center",
+                "dxpStyle" : { },
+                "lineStyle" : "solid",
+                "size" : 1,
+                "width" : 100
+              },
+              "definition" : "dxp_base:horizontalLine",
+              "id" : "3db6550c-4e6c-4dad-a230-be97461c590c",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "dxpStyle" : { },
+                "imageInfos" : "",
+                "richTextValue" : "<p>This feedback section starts with a horizontal line component, followed by this content.</p><p><br></p><p>There is a feedback radio button in the visual design guide and a Feedback link in most agency sites. You can build and add forms here, like the Contact Support Form (we won't cover forms here) or add a button that links to a feedback page using the Button component (like the navigation buttons at the bottom of this page).</p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "9dabcfb6-3bec-46eb-8c3c-b50ec0e94f24",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "alignment" : "center",
+                "dxpStyle" : { },
+                "size" : "standard",
+                "stretch" : "standard",
+                "text" : "Next - Footers and headers",
+                "type" : "secondary",
+                "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"comm__namedPage\",\"attributes\":{\"name\":\"Footers_and_Headers__c\"}}}}"
+              },
+              "definition" : "dxp_base:button",
+              "id" : "02451471-a273-41ad-bc40-d7d1aa6bce4b",
+              "type" : "component"
+            } ],
+            "id" : "80ced375-c399-48a5-99d1-3c66ae87e97d",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "f1f854fd-f787-4e49-9241-da473419bf26",
+          "scopedBrandingSetId" : "Step1",
+          "type" : "component"
+        } ],
+        "id" : "5ac45199-b288-4b16-834e-70a4c4c3bffa",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "Laying it out",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "06ca8787-c757-4015-95dc-f7fea1081b6d",
+          "type" : "component"
+        } ],
+        "id" : "1b448698-3573-48a7-82f0-7a396326aec5",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "08a69bd9-831a-44fe-a942-77b510b6c782",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "custom-laying-it-out"
+  },
+  "urlName" : "laying-it-out"
+}

@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Setting the Theme",
+  "contentBody" : {
+    "activeViewId" : "Setting_the_Theme",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "custom-setting-the-theme",
+    "urlPrefix" : "setting-the-theme"
+  },
+  "urlName" : "setting-the-theme"
+}

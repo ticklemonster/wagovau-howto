@@ -1,0 +1,63 @@
+{
+  "type" : "sfdc_cms__themeLayout",
+  "title" : "WA.gov.au Header and Footer",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "attributes" : {
+          "dxpStyle" : {
+            "padding" : {
+              "bottom" : "50px",
+              "left" : "",
+              "right" : "",
+              "top" : "50px"
+            }
+          }
+        },
+        "id" : "5c3f6009-d39f-46bf-88d9-2abbcf076573"
+      }, {
+        "attributes" : {
+          "dxpStyle" : {
+            "isVisible" : false
+          }
+        },
+        "id" : "03ece1f3-92d2-48a7-95b3-d0ab352a69a3"
+      }, {
+        "attributes" : {
+          "textAlign" : "center"
+        },
+        "id" : "b18e2aa4-565d-47cd-9b1d-5ecc273930f6"
+      }, {
+        "id" : "6aa70e74-47b6-428e-844d-5bf86c8007c9",
+        "attributes" : {
+          "logoWidth" : "150"
+        }
+      }, {
+        "id" : "a63e2aca-d1f6-444b-b1d5-ff58a5a1c05c",
+        "attributes" : {
+          "dxpStyle" : {
+            "isVisible" : false
+          }
+        }
+      }, {
+        "id" : "2b596063-5646-4bbb-bfab-0f456c2ede8e",
+        "attributes" : {
+          "logoWidth" : "150"
+        }
+      }, {
+        "id" : "d61292c5-f3c8-4f8d-9492-4318fdaf3007",
+        "attributes" : {
+          "dxpStyle" : {
+            "isVisible" : false
+          }
+        }
+      }, {
+        "id" : "7071577e-440d-4939-a4b1-0c527efd71c2",
+        "attributes" : {
+          "columnVerticalAlign" : "center"
+        }
+      } ]
+    }
+  },
+  "urlName" : "wa-gov-au-header-and-footer"
+}
