@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Sample Layout - Home Page",
+  "contentBody" : {
+    "activeViewId" : "Sample_Layout_Home_Page",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "custom-sample-layout-home-page",
+    "urlPrefix" : "sample-layout-home-page"
+  },
+  "urlName" : "sample-layout---home-page"
+}

@@ -8,7 +8,7 @@
           "attributes" : {
             "backgroundImageConfig" : "",
             "backgroundImageOverlay" : "rgba(0,0,0,0)",
-            "componentSpacerSize" : "",
+            "componentSpacerSize" : "1.5rem",
             "dxpStyle" : { },
             "layoutDirectionDesktop" : "row",
             "layoutDirectionMobile" : "column",
@@ -38,12 +38,161 @@
               "type" : "component"
             }, {
               "attributes" : {
-                "dxpStyle" : { },
                 "imageInfos" : "",
-                "richTextValue" : "<p>The WA Government Website Style Standard specifies the visual style - colours, fonts, sizing, etc. The <strong>Theme</strong> component lets us configure those for the page or a section of a page.</p><p><br></p><p>Lets set a few global styling features. Look for the paintbrush button in the toolbar to open the Theme menu.</p><ul><li><strong>Site Spacing</strong> allows you to configure the page width and padding between sections. The wa.gov.au site uses a width of 1340px. We can do the same by setting the <strong>Max Content Width</strong> for the desktop to 1340px (I like to drag the slider until it's close then use the left and right arrow keys to get the exact number).</li><li>We can set the Base Font Family to <em>Heebo</em> in the <strong>Text </strong>section and we can also set sizing here to 1.125 rem (in line with the Style Standard).</li><li class=\"ql-indent-1\">We can go further here and set rules for headings according to the style guide, too (for example: H1 should be 2.5rem with a weight of 900).</li><li class=\"ql-indent-1\">And update the Link to have an underline (under Links / Text Decoration)</li><li>The style says to use ochre (#d14210) for highlights. Change the <strong>brand colour</strong> to match (paste in the colour and it will change to the equivalent <span style=\"font-family: monospace;\">rgb(209, 66, 16)</span>. There are a lot more items in the Advanced tab to tailor the look further.</li><li class=\"ql-indent-1\">Under Advanced, find the <strong>Link</strong> type. It will have followed the brand colour, but we need it to be grey for the link colour (#4d4d4d) and ochre (#d14210) on hover.</li><li class=\"ql-indent-1\">This <a href=\"#\" rel=\"noopener noreferrer\" target=\"_blank\">link to nowhere</a> should follow our new style and change to ochre when you hover over the link.</li><li>Finally, let's update the <strong>Button</strong> styles to suit. We'll configure the Primary and Secondary buttons to follow the \"Block Button\" and \"small button\" styling in the Style Standard.</li><li class=\"ql-indent-1\">The Primary Button will already have the ochre background. Change the background on hover to #2d2f32; and the focus border to #d54614</li><li class=\"ql-indent-1\">The Secondary Button needs a change of background and border to #000000 and text to white (#ffffff). Change the hover background to #d14210 and focus outline to #d54614.</li><li class=\"ql-indent-1\">The button at the bottom of this page is a secondary button, and should be black changing to ochre when you select it.</li></ul><p><br></p><p>Now we have the basics in place, let's start building the layout.</p>"
+                "richTextValue" : "<p>The WA Government Website Style Standard specifies the visual style - colours, fonts, sizing, etc. The <strong>Theme</strong> component lets us configure those for the page or a section of a page.</p>"
               },
               "definition" : "community_builder:richTextEditor",
-              "id" : "ed7859a5-6ce6-4589-9d5c-829ff702ba6d",
+              "id" : "cf405c56-0330-4f7f-9c3a-9833c9505139",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Theme Settings",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-large\",\"headingTag\":\"h2\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "0bc87c55-93da-4672-889e-eea197bb0dcb",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "columnGutterWidth" : "",
+                "columnMinHeight" : "",
+                "columnVerticalAlign" : "flex-start",
+                "layoutDirectionDesktop" : "row",
+                "layoutDirectionMobile" : "column",
+                "layoutDirectionTablet" : "column",
+                "sectionConfig" : "{\"UUID\":\"d8a61807-27b5-4a96-a845-8c021e2da0f4\",\"columns\":[{\"UUID\":\"8836791d-c75f-4fb9-8425-5c6c1469d757\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"3\",\"seedComponents\":[]},{\"UUID\":\"b28ed465-4159-4e13-8e1d-ce73c94a5667\",\"columnName\":\"Column 2\",\"columnKey\":\"col2\",\"columnWidth\":\"9\",\"seedComponents\":[]}]}"
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "alignment" : "center",
+                    "fit" : "contain",
+                    "height" : 350,
+                    "imageInfo" : "{\"imageInfoV1\":{\"url\":\"\",\"altText\":\"\",\"contentKey\":\"MC2QK5LDX2G5CBZD57IOTM7OHATA\",\"contentType\":null}}",
+                    "overlayColor" : "",
+                    "position" : "center center",
+                    "width" : 100
+                  },
+                  "definition" : "dxp_base:image",
+                  "id" : "ed8eaa3b-718a-4d68-a35d-1861f2fda0e4",
+                  "type" : "component"
+                } ],
+                "id" : "8836791d-c75f-4fb9-8425-5c6c1469d757",
+                "name" : "col1",
+                "title" : "Column 1",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "dxpStyle" : { },
+                    "imageInfos" : "",
+                    "richTextValue" : "<p>Lets set a few global styling features. Look for the paintbrush button in the toolbar to open the Theme menu.</p><ul><li><strong>Site Spacing</strong> allows you to configure the page width and padding between sections. The wa.gov.au site uses a width of 1340px. We can do the same by setting the <strong>Max Content Width</strong> for the desktop to 1340px (I like to drag the slider until it's close then use the left and right arrow keys to get the exact number).</li><li>We can set the Base Font Family to <em>Heebo</em> in the <strong>Text </strong>section and we can also set sizing here to 1.125 rem (in line with the Style Standard).</li><li class=\"ql-indent-1\">We can go further here and set rules for headings according to the style guide, too (for example: H1 should be 2.5rem with a weight of 900).</li><li class=\"ql-indent-1\">And update the Link to have an underline (under Links / Text Decoration)</li><li>The style says to use ochre (#d14210) for highlights. Change the <strong>brand colour</strong> to match (paste in the colour and it will change to the equivalent <span style=\"font-family: monospace;\">rgb(209, 66, 16)</span>. There are a lot more items in the Advanced tab to tailor the look further.</li><li class=\"ql-indent-1\">Under Advanced, find the <strong>Link</strong> type. It will have followed the brand colour, but we need it to be grey for the link colour (#4d4d4d) and ochre (#d14210) on hover.</li><li class=\"ql-indent-1\">This <a href=\"#\" rel=\"noopener noreferrer\" target=\"_blank\">link to nowhere</a> should follow our new style and change to ochre when you hover over the link.</li><li>Finally, let's update the <strong>Button</strong> styles to suit. We'll configure the Primary and Secondary buttons to follow the \"Block Button\" and \"small button\" styling in the Style Standard.</li><li class=\"ql-indent-1\">The Primary Button will already have the ochre background. Change the background on hover to #2d2f32; and the focus border to #d54614</li><li class=\"ql-indent-1\">The Secondary Button needs a change of background and border to #000000 and text to white (#ffffff). Change the hover background to #d14210 and focus outline to #d54614.</li><li class=\"ql-indent-1\">The button at the bottom of this page is a secondary button, and should be black changing to ochre when you select it.</li></ul>"
+                  },
+                  "definition" : "community_builder:richTextEditor",
+                  "id" : "ed7859a5-6ce6-4589-9d5c-829ff702ba6d",
+                  "type" : "component"
+                } ],
+                "id" : "b28ed465-4159-4e13-8e1d-ce73c94a5667",
+                "name" : "col2",
+                "title" : "Column 2",
+                "type" : "region"
+              } ],
+              "definition" : "dxp_layout:columns",
+              "id" : "d8a61807-27b5-4a96-a845-8c021e2da0f4",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Colour Palettes",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"headingTag\":\"h3\",\"textStyle\":\"heading-medium\"}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "e90902b1-3471-4304-a23f-1ea0a675561c",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "columnGutterWidth" : "",
+                "columnMinHeight" : "",
+                "columnVerticalAlign" : "flex-start",
+                "layoutDirectionDesktop" : "row",
+                "layoutDirectionMobile" : "column",
+                "layoutDirectionTablet" : "column",
+                "sectionConfig" : "{\"UUID\":\"08fac0e8-0ec6-43a0-b5cc-b9ef13822fd5\",\"columns\":[{\"UUID\":\"e60258ec-76a9-4f10-8ddb-375b425fa196\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"8\",\"seedComponents\":[]},{\"UUID\":\"5387936b-4e1d-4810-8cb8-8e8ef10ca7fc\",\"columnName\":\"Column 2\",\"columnKey\":\"col2\",\"columnWidth\":\"4\",\"seedComponents\":[]}]}"
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "dxpStyle" : { },
+                    "imageInfos" : "",
+                    "richTextValue" : "<p>The Header and Footer components use a different colour palette from the main page content - with a dark background and light text. LWR sites let us apply different colour palettes to different sections (we are going to use this a few times).</p><p><br></p><p>Create a new palette by:</p><ul><li>Selecting the header section, and under Colour Palette select New.</li><li>Give the new palette a name (like Header Footer Palette).</li><li>Edit the new colours and change the Background Colour to <span style=\"font-family: monospace;\">#2d2f32</span>, the text colour to white (<span style=\"font-family: monospace;\">#ffffff</span>) and the brand colour to ochre (<span style=\"font-family: monospace;\">#d14210</span>).</li></ul><p><br></p><p>The Header will now have the WA look dark header band. Apply the same colour palette to the footer section and we now have dark at the top and bottom.</p><p><br></p><p>If your footer is not at the bottom of the page, check the Theme Layout and make sure the <strong>Position theme footer at page bottom</strong> is selected.</p><p><br></p><p>The Header and Footer are shared components. Changing these applies to every page created with the same theme layout - so we only need to configure it once.</p><p>Now we have the basics in place, let's start building the layout.</p>"
+                  },
+                  "definition" : "community_builder:richTextEditor",
+                  "id" : "0b395cb6-906b-4f1a-8bce-938927a3d078",
+                  "type" : "component"
+                } ],
+                "id" : "e60258ec-76a9-4f10-8ddb-375b425fa196",
+                "name" : "col1",
+                "title" : "Column 1",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "alignment" : "center",
+                    "fit" : "contain",
+                    "height" : 350,
+                    "imageInfo" : "{\"imageInfoV1\":{\"url\":\"\",\"altText\":\"\",\"contentKey\":\"MCZ3UJMZNSLRBPHN6H2BM7AQBAMI\",\"contentType\":null}}",
+                    "overlayColor" : "",
+                    "position" : "center center",
+                    "width" : 100
+                  },
+                  "definition" : "dxp_base:image",
+                  "id" : "f55f84a8-3bcc-4365-b5cc-6e5b3cb7ed71",
+                  "type" : "component"
+                } ],
+                "id" : "5387936b-4e1d-4810-8cb8-8e8ef10ca7fc",
+                "name" : "col2",
+                "title" : "Column 2",
+                "type" : "region"
+              } ],
+              "definition" : "dxp_layout:columns",
+              "id" : "08fac0e8-0ec6-43a0-b5cc-b9ef13822fd5",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Finishing up",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"headingTag\":\"h3\",\"textStyle\":\"heading-medium\"}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "26c29ac7-afe8-4a5f-a2d1-2b3d14c4ba12",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "dxpStyle" : { },
+                "imageInfos" : "",
+                "richTextValue" : "<p>If your footer is not at the bottom of the page, check the Theme Layout and make sure the <strong>Position theme footer at page bottom</strong> is selected.</p><p><br></p><p>The Header and Footer are shared components. Changing these applies to every page created with the same theme layout - so we only need to configure it once.</p><p>Now we have the basics in place, let's start building the layout.</p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "6edc1ed9-2efe-438a-8c36-4250b61fcea0",
               "type" : "component"
             }, {
               "attributes" : {
@@ -51,9 +200,9 @@
                 "dxpStyle" : { },
                 "size" : "standard",
                 "stretch" : "standard",
-                "text" : "Next - Header and Footer Colours",
+                "text" : "Next - Footer Content",
                 "type" : "secondary",
-                "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"comm__namedPage\",\"attributes\":{\"name\":\"Footers_and_Headers__c\"}}}}"
+                "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"comm__namedPage\",\"attributes\":{\"name\":\"Footer_Content__c\"}}}}"
               },
               "definition" : "dxp_base:button",
               "id" : "da66c6ca-9c16-4e1f-b8e5-43f9e51579ba",
@@ -96,7 +245,7 @@
       "type" : "component"
     },
     "dataProviders" : [ ],
-    "themeLayoutType" : "QSlfJ0s8Tzx2V8K8ZGi37ZPD9HjriP",
+    "themeLayoutType" : "Inner",
     "viewType" : "custom-setting-the-theme"
   },
   "urlName" : "setting-the-theme"

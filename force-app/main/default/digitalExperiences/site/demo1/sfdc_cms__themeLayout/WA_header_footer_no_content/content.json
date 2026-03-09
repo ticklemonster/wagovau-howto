@@ -1,0 +1,213 @@
+{
+  "type" : "sfdc_cms__themeLayout",
+  "title" : "WA Footer only",
+  "contentBody" : {
+    "component" : {
+      "attributes" : {
+        "hideThemeFooter" : false,
+        "showThemeFooterAtBottom" : true,
+        "stickyThemeHeader" : false
+      },
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"3af7f878-1720-4ec5-b596-93f82d5ba651\",\"columns\":[{\"UUID\":\"e22fab8b-0c8f-4a97-a373-f77102e92f95\",\"columnName\":\"Column 1\",\"columnKey\":\"headerSection\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "id" : "e22fab8b-0c8f-4a97-a373-f77102e92f95",
+            "name" : "headerSection",
+            "title" : "Theme Header",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "3af7f878-1720-4ec5-b596-93f82d5ba651",
+          "scopedBrandingSetId" : "Heading_Section",
+          "type" : "component"
+        } ],
+        "id" : "986bf407-22c2-483c-abc8-62549702bb03",
+        "name" : "header",
+        "title" : "Theme Header",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "1rem",
+            "dxpStyle" : {
+              "padding" : {
+                "bottom" : "80px",
+                "left" : "",
+                "right" : "",
+                "top" : "80px"
+              }
+            },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"c64daf90-aee3-4df9-b76f-c6fc58f6738f\",\"columns\":[{\"UUID\":\"72bb7ce5-92db-429f-b6a8-60650d3d6a25\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Acknowledgement of Country",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"headingTag\":\"h3\",\"textStyle\":\"heading-medium\"}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "a3a5c440-7abc-4866-b695-8405bab19830",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "The Government of Western Australia acknowledges the traditional custodians throughout Western Australia and their continuing connection to the land, waters and community. We pay our respects to all members of the Aboriginal communities and their cultures; and to Elders both past and present.",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"textStyle\":\"body-regular\",\"headingTag\":\"p\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "351cac3f-fde3-4434-a320-234db183b39d",
+              "type" : "component"
+            } ],
+            "id" : "72bb7ce5-92db-429f-b6a8-60650d3d6a25",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "c64daf90-aee3-4df9-b76f-c6fc58f6738f",
+          "scopedBrandingSetId" : "Heading_Section",
+          "type" : "component"
+        }, {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"7a31ee46-4b53-49f2-ad26-39a92737c419\",\"columns\":[{\"UUID\":\"b7720c3e-625c-45be-9b01-ddc5b5cce96e\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "alignment" : "center",
+                "lineStyle" : "solid",
+                "size" : 1,
+                "width" : 100
+              },
+              "definition" : "dxp_base:horizontalLine",
+              "id" : "fa349d75-5e50-4c0b-a2ee-36e5371a29c2",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "columnGutterWidth" : "",
+                "columnMinHeight" : "",
+                "columnVerticalAlign" : "center",
+                "layoutDirectionDesktop" : "row",
+                "layoutDirectionMobile" : "column",
+                "layoutDirectionTablet" : "column",
+                "sectionConfig" : "{\"UUID\":\"0dea6495-c098-4614-bf04-deebb9192ab4\",\"columns\":[{\"UUID\":\"86707110-8e5a-4931-a6eb-9c51f545bade\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"8\",\"seedComponents\":[]},{\"UUID\":\"6d254584-90b7-4026-89c8-f8ae412e5b2f\",\"columnName\":\"Column 2\",\"columnKey\":\"col2\",\"columnWidth\":\"4\",\"seedComponents\":[]}]}"
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "imageInfos" : "",
+                    "richTextValue" : "<ul class=\"dxp-text-body-small slds-list_horizontal slds-has-block-links_space\">\n  <li><a href=\"#\">Terms of Use</a></li>\n  <li><a href=\"#\">Privacy</a></li>\n  <li><a href=\"#\">About this Website</a></li>\n</ul>"
+                  },
+                  "definition" : "community_builder:htmlEditor",
+                  "id" : "229dd778-3135-4a2d-9d31-b7424da5c2f4",
+                  "type" : "component"
+                }, {
+                  "attributes" : {
+                    "dxpStyle" : {
+                      "isVisible" : false
+                    },
+                    "imageInfos" : "",
+                    "richTextValue" : "<ul class=\"dxp-text-body-small slds-text-align_center slds-has-block-links_space\">\n  <li><a href=\"#\">Terms of Use</a></li>\n  <li><a href=\"#\">Privacy</a></li>\n  <li><a href=\"#\">About this Website</a></li>\n</ul>"
+                  },
+                  "definition" : "community_builder:htmlEditor",
+                  "id" : "c4aa69fa-1c64-40c3-9874-603fb161972c",
+                  "type" : "component"
+                } ],
+                "id" : "86707110-8e5a-4931-a6eb-9c51f545bade",
+                "name" : "col1",
+                "title" : "Column 1",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "backgroundColor" : "",
+                    "isLinkable" : false,
+                    "linkAssistiveText" : "",
+                    "paddingHorizontal" : "none",
+                    "paddingVertical" : "none",
+                    "text" : "© Your Name Here, 2017 to 2026",
+                    "textAlign" : "right",
+                    "textDecoration" : "{}",
+                    "textDisplayInfo" : "{\"textStyle\":\"body-small\",\"headingTag\":\"p\",\"enableOverride\":false}"
+                  },
+                  "definition" : "dxp_base:textBlock",
+                  "id" : "7c821bc3-009f-456c-a9cd-8babce01f1de",
+                  "type" : "component"
+                } ],
+                "id" : "6d254584-90b7-4026-89c8-f8ae412e5b2f",
+                "name" : "col2",
+                "title" : "Column 2",
+                "type" : "region"
+              } ],
+              "definition" : "dxp_layout:columns",
+              "id" : "0dea6495-c098-4614-bf04-deebb9192ab4",
+              "type" : "component"
+            } ],
+            "id" : "b7720c3e-625c-45be-9b01-ddc5b5cce96e",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "7a31ee46-4b53-49f2-ad26-39a92737c419",
+          "scopedBrandingSetId" : "Heading_Section",
+          "type" : "component"
+        } ],
+        "id" : "ce90c7cc-4509-42fd-a305-c20689678a31",
+        "name" : "footer",
+        "title" : "Theme Footer",
+        "type" : "region"
+      } ],
+      "definition" : "community_byo:scopedHeaderAndFooter",
+      "id" : "7a8840af-177d-4706-8cc2-be70e24df086",
+      "type" : "component"
+    }
+  },
+  "urlName" : "wa-header-footer-no-content"
+}

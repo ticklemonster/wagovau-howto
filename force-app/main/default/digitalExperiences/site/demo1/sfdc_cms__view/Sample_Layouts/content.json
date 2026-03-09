@@ -1,0 +1,604 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Sample Layouts",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "{\"url\":\"/cms/delivery/media/MCY5I2YRP5V5GARAQYJTGDYDN24Q\",\"contentKey\":\"MCY5I2YRP5V5GARAQYJTGDYDN24Q\",\"altText\":\"\",\"contentType\":\"\",\"bgPosition\":\"center right\",\"bgSizeOrRepeat\":\"/contain no-repeat\"}",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"668f65ee-5725-4968-82de-1b9a1d5a6ec8\",\"columns\":[{\"UUID\":\"06ba829e-6c66-44a5-8e46-b0a629da9197\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Sample Page Layouts",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-xlarge\",\"headingTag\":\"h1\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "59f98ad2-5eb8-4bdb-9003-daa096ac73f3",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Sometimes you just want to see how someone else has done it and get some ideas. Here are some of my attempts...",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-small\",\"headingTag\":\"h4\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "e098b3e0-4b18-4be8-8c84-e969d06d5dcc",
+              "type" : "component"
+            } ],
+            "id" : "06ba829e-6c66-44a5-8e46-b0a629da9197",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "668f65ee-5725-4968-82de-1b9a1d5a6ec8",
+          "scopedBrandingSetId" : "Page_Header",
+          "type" : "component"
+        }, {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"918468f6-e039-461e-a397-3bdf19a5cf1a\",\"columns\":[{\"UUID\":\"3582f4e0-a0b7-418b-b40f-f2d0a0bf0ab8\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p>These pages are some example layouts based on pages on the www.wa.gov.au site from various departments. They've been chosen to highlight a some common layouts and how they might be built in an LWR site.</p><p><br></p><p>You can also <a href=\"https://github.com/ticklemonster/wagovau-howto\" rel=\"noopener noreferrer\" target=\"_blank\">get a copy</a> of this site and explore it in your own development org.</p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "5d10a09d-a140-4140-9adc-a81de7a96bed",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Sample Pages",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"headingTag\":\"h3\",\"textStyle\":\"heading-medium\"}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "ef315936-b189-4188-afcc-08e4a672b93a",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "columnGutterWidth" : "",
+                "columnMinHeight" : "",
+                "columnVerticalAlign" : "flex-start",
+                "layoutDirectionDesktop" : "row",
+                "layoutDirectionMobile" : "column",
+                "layoutDirectionTablet" : "column",
+                "sectionConfig" : "{\"UUID\":\"b12891ba-4132-4996-afe9-5b5408208ff8\",\"columns\":[{\"UUID\":\"dd519971-838a-4858-952e-be08d26a404a\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"4\",\"seedComponents\":[]},{\"UUID\":\"78f5a379-140b-4319-9855-509d1832d01a\",\"columnName\":\"Column 2\",\"columnKey\":\"col2\",\"columnWidth\":\"4\",\"seedComponents\":[]},{\"UUID\":\"5bb5df00-0cb1-432c-9219-23786a83baf6\",\"columnName\":\"Column 3\",\"columnKey\":\"21f13\",\"columnWidth\":\"4\",\"seedComponents\":[]}]}"
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "backgroundColor" : "",
+                    "borderColor" : "",
+                    "borderRadius" : 0,
+                    "borderWidth" : 0,
+                    "buttonDirection" : "horizontal",
+                    "buttonGroupAlignment" : "center",
+                    "buttonGroupHeight" : 45,
+                    "buttonGroupSpacingHorizontal" : "space-evenly",
+                    "buttonGroupSpacingVertical" : "space-evenly",
+                    "buttonGroupWidth" : 75,
+                    "height" : 325,
+                    "imageFit" : "contain",
+                    "imageHeight" : 60,
+                    "imageInfo" : "{\"imageInfoV1\":{\"url\":\"\",\"altText\":\"\",\"contentKey\":\"MCDNFFWQK7KREDNAVGI6AIGMARQU\",\"contentType\":null}}",
+                    "imagePosition" : "center center",
+                    "isLink" : true,
+                    "linkAssistiveText" : "",
+                    "linkUrl" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"comm__namedPage\",\"attributes\":{\"name\":\"Sample_Layout_Home_Page__c\"}}}}",
+                    "showButtons" : false,
+                    "showSecondaryButton" : false,
+                    "singleButtonAlignment" : "center",
+                    "width" : 100
+                  },
+                  "children" : [ {
+                    "id" : "de4d6b25-9947-457f-8ed8-b66c469a385b",
+                    "name" : "topContentRegion",
+                    "title" : "Content Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "backgroundColor" : "",
+                        "isLinkable" : false,
+                        "linkAssistiveText" : "",
+                        "paddingHorizontal" : "none",
+                        "paddingVertical" : "none",
+                        "text" : "Search Hero Homepage",
+                        "textAlign" : "left",
+                        "textDecoration" : "{}",
+                        "textDisplayInfo" : "{\"headingTag\": \"h3\", \"textStyle\": \"heading-medium\"}"
+                      },
+                      "definition" : "dxp_base:textBlock",
+                      "id" : "3a88184c-81d9-46ea-b213-42a5a8450b5f",
+                      "type" : "component"
+                    }, {
+                      "attributes" : {
+                        "backgroundColor" : "",
+                        "isLinkable" : false,
+                        "linkAssistiveText" : "",
+                        "paddingHorizontal" : "none",
+                        "paddingVertical" : "none",
+                        "text" : "An example with a large search hero and some visual tile navigation to news items (like wa.gov.au)",
+                        "textAlign" : "left",
+                        "textDecoration" : "{}",
+                        "textDisplayInfo" : "{\"textStyle\":\"body-regular\",\"headingTag\":\"p\",\"enableOverride\":false}"
+                      },
+                      "definition" : "dxp_base:textBlock",
+                      "id" : "78922fcc-1c8e-445c-b6a5-b7747d2550c2",
+                      "type" : "component"
+                    } ],
+                    "id" : "757d718e-b058-4b8b-808a-432ededeac8b",
+                    "name" : "contentRegion",
+                    "title" : "Content Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "alignment" : "center",
+                        "size" : "standard",
+                        "stretch" : "standard",
+                        "text" : "Learn More",
+                        "type" : "primary"
+                      },
+                      "definition" : "dxp_base:button",
+                      "id" : "8284647c-93a7-4b50-92f8-e0d8eee1b113",
+                      "type" : "component"
+                    } ],
+                    "id" : "27b4834a-23e6-415f-ab8e-63728e9c7e36",
+                    "name" : "tilePrimaryButton",
+                    "title" : "Primary Button Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "alignment" : "center",
+                        "size" : "standard",
+                        "stretch" : "standard",
+                        "text" : "Contact Us",
+                        "type" : "secondary"
+                      },
+                      "definition" : "dxp_base:button",
+                      "id" : "5487901b-5f35-4777-bba6-310b4134b1ce",
+                      "type" : "component"
+                    } ],
+                    "id" : "d9e2b825-f7ee-4299-845c-7b67093084f3",
+                    "name" : "tileSecondaryButton",
+                    "title" : "Secondary Button Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : { },
+                      "definition" : "dxp_page_layout:placeHolder",
+                      "id" : "01b19fa1-2c25-4434-9286-9ce3192eeef6",
+                      "type" : "component"
+                    } ],
+                    "id" : "1e5d7626-5b28-4847-9365-3b8ea4c77f28",
+                    "name" : "placeholder",
+                    "title" : "placeholder",
+                    "type" : "region"
+                  } ],
+                  "definition" : "dxp_content_layout:tile2",
+                  "id" : "34b4f2aa-bd6f-4d3e-981e-c9c50ce86d58",
+                  "type" : "component",
+                  "dataProviders" : [ {
+                    "definition" : "sfdc_cms__cmsDetailDataProvider",
+                    "sfdcExpressionKey" : "Item",
+                    "attributes" : {
+                      "contentKey" : "MCDNFFWQK7KREDNAVGI6AIGMARQU"
+                    }
+                  } ]
+                } ],
+                "id" : "dd519971-838a-4858-952e-be08d26a404a",
+                "name" : "col1",
+                "title" : "Column 1",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "backgroundColor" : "",
+                    "borderColor" : "",
+                    "borderRadius" : 0,
+                    "borderWidth" : 0,
+                    "buttonDirection" : "horizontal",
+                    "buttonGroupAlignment" : "center",
+                    "buttonGroupHeight" : 45,
+                    "buttonGroupSpacingHorizontal" : "space-evenly",
+                    "buttonGroupSpacingVertical" : "space-evenly",
+                    "buttonGroupWidth" : 75,
+                    "height" : 325,
+                    "imageFit" : "cover",
+                    "imageHeight" : 60,
+                    "imageInfo" : "",
+                    "imagePosition" : "center center",
+                    "isLink" : false,
+                    "linkAssistiveText" : "",
+                    "showButtons" : false,
+                    "showSecondaryButton" : false,
+                    "singleButtonAlignment" : "center",
+                    "width" : 100
+                  },
+                  "children" : [ {
+                    "id" : "fd89b73e-89fd-4ac8-85e0-8d7a340302c3",
+                    "name" : "topContentRegion",
+                    "title" : "Content Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "backgroundColor" : "",
+                        "isLinkable" : false,
+                        "linkAssistiveText" : "",
+                        "paddingHorizontal" : "none",
+                        "paddingVertical" : "none",
+                        "text" : "Tile Navigation",
+                        "textAlign" : "left",
+                        "textDecoration" : "{}",
+                        "textDisplayInfo" : "{\"headingTag\": \"h3\", \"textStyle\": \"heading-medium\"}"
+                      },
+                      "definition" : "dxp_base:textBlock",
+                      "id" : "1a689411-de62-4356-a205-3648aa52eb61",
+                      "type" : "component"
+                    }, {
+                      "attributes" : {
+                        "backgroundColor" : "",
+                        "isLinkable" : false,
+                        "linkAssistiveText" : "",
+                        "paddingHorizontal" : "none",
+                        "paddingVertical" : "none",
+                        "text" : "A few different ways to lay out tile navigation (like servicewa-app).",
+                        "textAlign" : "left",
+                        "textDecoration" : "{}",
+                        "textDisplayInfo" : "{\"textStyle\":\"body-regular\",\"headingTag\":\"p\",\"enableOverride\":false}"
+                      },
+                      "definition" : "dxp_base:textBlock",
+                      "id" : "a249e1a6-1a8e-4c8e-8be1-b62abd03f7fa",
+                      "type" : "component"
+                    } ],
+                    "id" : "4101f19b-023d-4e6c-80ce-96f576e19288",
+                    "name" : "contentRegion",
+                    "title" : "Content Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "alignment" : "center",
+                        "size" : "standard",
+                        "stretch" : "standard",
+                        "text" : "Learn More",
+                        "type" : "primary"
+                      },
+                      "definition" : "dxp_base:button",
+                      "id" : "f16fa75c-6a5c-4c8c-b1e3-7cec4d62ec06",
+                      "type" : "component"
+                    } ],
+                    "id" : "7acf7e83-9f9c-483a-a383-b92c5c41f24e",
+                    "name" : "tilePrimaryButton",
+                    "title" : "Primary Button Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "alignment" : "center",
+                        "size" : "standard",
+                        "stretch" : "standard",
+                        "text" : "Contact Us",
+                        "type" : "secondary"
+                      },
+                      "definition" : "dxp_base:button",
+                      "id" : "bc722895-b03c-4e6d-ae16-fb5a17dd43b8",
+                      "type" : "component"
+                    } ],
+                    "id" : "4f8d11f4-0366-40d4-9a12-045169a28db6",
+                    "name" : "tileSecondaryButton",
+                    "title" : "Secondary Button Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : { },
+                      "definition" : "dxp_page_layout:placeHolder",
+                      "id" : "233e243d-42fe-41fe-82ba-814b81e7c0f6",
+                      "type" : "component"
+                    } ],
+                    "id" : "cdaf6111-20da-45ed-bea0-3137216ce178",
+                    "name" : "placeholder",
+                    "title" : "placeholder",
+                    "type" : "region"
+                  } ],
+                  "definition" : "dxp_content_layout:tile2",
+                  "id" : "0c9d2a8f-3f8a-4ac9-a8ff-6021b8a406b8",
+                  "type" : "component"
+                } ],
+                "id" : "78f5a379-140b-4319-9855-509d1832d01a",
+                "name" : "col2",
+                "title" : "Column 2",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "backgroundColor" : "",
+                    "borderColor" : "",
+                    "borderRadius" : 0,
+                    "borderWidth" : 0,
+                    "buttonDirection" : "horizontal",
+                    "buttonGroupAlignment" : "center",
+                    "buttonGroupHeight" : 45,
+                    "buttonGroupSpacingHorizontal" : "space-evenly",
+                    "buttonGroupSpacingVertical" : "space-evenly",
+                    "buttonGroupWidth" : 75,
+                    "height" : 325,
+                    "imageFit" : "cover",
+                    "imageHeight" : 60,
+                    "imageInfo" : "",
+                    "imagePosition" : "center center",
+                    "isLink" : false,
+                    "linkAssistiveText" : "",
+                    "showButtons" : false,
+                    "showSecondaryButton" : false,
+                    "singleButtonAlignment" : "center",
+                    "width" : 100
+                  },
+                  "children" : [ {
+                    "id" : "787a6bfe-36f4-4831-b6fa-6cd672c80302",
+                    "name" : "topContentRegion",
+                    "title" : "Content Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "backgroundColor" : "",
+                        "isLinkable" : false,
+                        "linkAssistiveText" : "",
+                        "paddingHorizontal" : "none",
+                        "paddingVertical" : "none",
+                        "text" : "Large Navigation / Service List",
+                        "textAlign" : "left",
+                        "textDecoration" : "{}",
+                        "textDisplayInfo" : "{\"headingTag\": \"h3\", \"textStyle\": \"heading-medium\"}"
+                      },
+                      "definition" : "dxp_base:textBlock",
+                      "id" : "65507b71-7cf5-42a9-9d3b-fa5c4f0d34a6",
+                      "type" : "component"
+                    }, {
+                      "attributes" : {
+                        "backgroundColor" : "",
+                        "isLinkable" : false,
+                        "linkAssistiveText" : "",
+                        "paddingHorizontal" : "none",
+                        "paddingVertical" : "none",
+                        "text" : "An example of laying out a large number of links to services (like the Business Support page)",
+                        "textAlign" : "left",
+                        "textDecoration" : "{}",
+                        "textDisplayInfo" : "{\"textStyle\":\"body-regular\",\"headingTag\":\"p\",\"enableOverride\":false}"
+                      },
+                      "definition" : "dxp_base:textBlock",
+                      "id" : "dcae60dc-d498-48d7-a8f7-5d2dea040351",
+                      "type" : "component"
+                    } ],
+                    "id" : "445bd0d8-d7f7-48d5-8d3d-720695abc658",
+                    "name" : "contentRegion",
+                    "title" : "Content Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "alignment" : "center",
+                        "size" : "standard",
+                        "stretch" : "standard",
+                        "text" : "Learn More",
+                        "type" : "primary"
+                      },
+                      "definition" : "dxp_base:button",
+                      "id" : "3ceaeca2-a398-447f-acc8-878e1c711288",
+                      "type" : "component"
+                    } ],
+                    "id" : "47e0a4af-df0e-4585-aa9e-466b8fc9998c",
+                    "name" : "tilePrimaryButton",
+                    "title" : "Primary Button Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "alignment" : "center",
+                        "size" : "standard",
+                        "stretch" : "standard",
+                        "text" : "Contact Us",
+                        "type" : "secondary"
+                      },
+                      "definition" : "dxp_base:button",
+                      "id" : "6d9948b7-5aed-427c-bd0a-a8fd91ee9a47",
+                      "type" : "component"
+                    } ],
+                    "id" : "0425066c-e2ee-4f11-a625-83fb1e43a6ba",
+                    "name" : "tileSecondaryButton",
+                    "title" : "Secondary Button Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : { },
+                      "definition" : "dxp_page_layout:placeHolder",
+                      "id" : "44d4d764-05c3-4924-9622-6d746aa34dad",
+                      "type" : "component"
+                    } ],
+                    "id" : "e98e529e-cdb5-4a56-9bd8-45836e429f75",
+                    "name" : "placeholder",
+                    "title" : "placeholder",
+                    "type" : "region"
+                  } ],
+                  "definition" : "dxp_content_layout:tile2",
+                  "id" : "0d26f676-b857-4411-9e10-1da8b04de841",
+                  "type" : "component"
+                } ],
+                "id" : "5bb5df00-0cb1-432c-9219-23786a83baf6",
+                "name" : "21f13",
+                "title" : "Column 3",
+                "type" : "region"
+              } ],
+              "definition" : "dxp_layout:columns",
+              "id" : "b12891ba-4132-4996-afe9-5b5408208ff8",
+              "type" : "component"
+            } ],
+            "id" : "3582f4e0-a0b7-418b-b40f-f2d0a0bf0ab8",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "918468f6-e039-461e-a397-3bdf19a5cf1a",
+          "scopedBrandingSetId" : "Step1",
+          "type" : "component"
+        }, {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : {
+              "margin" : {
+                "bottom" : "",
+                "left" : "",
+                "right" : "",
+                "top" : ""
+              },
+              "padding" : {
+                "bottom" : "",
+                "left" : "",
+                "right" : "",
+                "top" : ""
+              }
+            },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"d53294bd-3c02-42a8-87d3-19e73be40d2a\",\"columns\":[{\"UUID\":\"d58aa6c9-757a-4cb4-b4e7-66dc04f4ef23\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Something you want to see?",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"headingTag\":\"h3\",\"textStyle\":\"heading-medium\"}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "0e6f6f54-5316-4c0d-9f88-cc74af93ef24",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Do you have a specific page layout you want to see, or a question about how these examples?\nInterested in building this site hands-on with your team?",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"textStyle\":\"body-regular\",\"headingTag\":\"p\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "afd6db7f-3df7-43dc-9631-b8e1f2c2c712",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "alignment" : "left",
+                "size" : "small",
+                "stretch" : "standard",
+                "text" : "Send an email",
+                "type" : "secondary",
+                "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"standard__webPage\",\"attributes\":{\"url\":\"mailto:mclements+wagovsite@salesforce.com\"}}}}"
+              },
+              "definition" : "dxp_base:button",
+              "id" : "1f02b912-9011-4c9e-9e79-a1afba8babac",
+              "type" : "component"
+            } ],
+            "id" : "d58aa6c9-757a-4cb4-b4e7-66dc04f4ef23",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "d53294bd-3c02-42a8-87d3-19e73be40d2a",
+          "scopedBrandingSetId" : "Page_Header",
+          "type" : "component"
+        } ],
+        "id" : "bf69852f-d2ee-44d2-9cd9-9f01c5c66e3e",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "pageTitle" : "Sample Layouts",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "ce070ca6-1525-4da9-8400-69aad339e97b",
+          "type" : "component"
+        } ],
+        "id" : "57cf0059-82cc-4811-9516-a4d3a49a8a3f",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "5439a528-7bb6-4189-88f9-d916027bf9cf",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "8tT0sFNkcq0UKV6Msab5QRoW7CV2XR",
+    "viewType" : "custom-sample-layouts"
+  },
+  "urlName" : "sample-layouts"
+}

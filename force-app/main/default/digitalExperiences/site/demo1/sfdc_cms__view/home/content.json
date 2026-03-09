@@ -1,6 +1,6 @@
 {
   "type" : "sfdc_cms__view",
-  "title" : "Home",
+  "title" : "Building a wa.gov.au style site from scratch",
   "contentBody" : {
     "component" : {
       "children" : [ {
@@ -40,7 +40,7 @@
               "attributes" : {
                 "dxpStyle" : { },
                 "imageInfos" : "",
-                "richTextValue" : "<p>This is a plain \"Build Your Own (LWR)\" site hosted on Salesforce. </p><p><br></p><p>The goal of this site it to demonstrate how to take this blank template and configure it to meet Western Australian government guidelines.</p><p><br></p><p>My goal is to configure this site to follow the wa.gov.au guidelines using only standard components (and a little styling). I will focus on the Design Guide and Visual Design Standard, published by the Office of Digital Government.</p><ul><li>Design Guide, Aug 2020 (<a href=\"https://www.wa.gov.au/system/files/2021-01/Website%20Style%20Standard.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.wa.gov.au/system/files/2021-01/Website%20Style%20Standard.pdf</a>)</li><li>Visual Design Standard, Sep 2019 (<a href=\"https://www.wa.gov.au/system/files/2020-01/Website%20Visual%20Design%20and%20Functional%20Standard_0_0.pdf\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(0, 95, 178);\">https://www.wa.gov.au/system/files/2020-01/Website%20Visual%20Design%20and%20Functional%20Standard_0_0.pdf</a>)</li></ul><p><br></p><p>I may also take some concepts from other standards, including:</p><ul><li>WA Government Website Style Standard, Aug 2020 (<a href=\"https://www.wa.gov.au/system/files/2021-01/Website%20Style%20Standard.pdf\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255);\">https://www.wa.gov.au/system/files/2021-01/Website%20Style%20Standard.pdf</a>)</li><li>Website Metadata Tagging Standard, Sep 2019 (<a href=\"https://www.wa.gov.au/system/files/2019-10/Website%20Metadata%20Tagging%20Standard_0.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.wa.gov.au/system/files/2019-10/Website%20Metadata%20Tagging%20Standard_0.pdf</a>)</li></ul><p><br></p><p><strong>Disclaimer</strong></p><p><em>This site documents my personal experience and illustrates some possible approaches to meeting the WA Government design guide. Some examples are used to illustrate capabilities and options and may not be the best implementation approach. This site is not a recommendation from Salesforce.com or an reason not to use your brain and work out the right approach for you.</em></p><p><br></p><p>Let's start by setting some styling for the main page.</p>"
+                "richTextValue" : "<p>This is a plain \"Build Your Own (LWR)\" site hosted on Salesforce.</p><p><br></p><p>The goal of this site it to demonstrate how to take this blank template and configure it to meet Western Australian government guidelines.</p><p><br></p><p>My goal is to configure this site to follow the wa.gov.au guidelines using only standard components (and a little styling). I will focus on the Design Guide and Visual Design Standard, published by the Office of Digital Government.</p><ul><li>Website Visual Design and Functional Standard, 4 December 2019 (<a href=\"https://www.wa.gov.au/government/publications/website-visual-design-and-functional-standard\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.wa.gov.au/government/publications/website-visual-design-and-functional-standard</a>)</li><li>WA Government Website Style Standard, Aug 2020 (<a href=\"https://www.wa.gov.au/government/publications/website-style-standard\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(0, 95, 178);\">https://www.wa.gov.au/government/publications/website-style-standard</a>)</li></ul><p><br></p><p>I may also take some concepts from other standards, including:</p><ul><li>Website Metadata Tagging Standard, Sep 2019 (<a href=\"https://www.wa.gov.au/government/publications/website-metadata-tagging-standard\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.wa.gov.au/government/publications/website-metadata-tagging-standard</a>)</li></ul><p><br></p><p><strong>Disclaimer</strong></p><p><em>This site documents my personal experience and illustrates some possible approaches to meeting the WA Government design guide. Some examples are used to illustrate capabilities and options and may not be the best implementation approach. This site is not a recommendation from Salesforce.com or an reason not to use your brain and work out the right approach for you.</em></p><p><br></p><p>Let's start by setting some styling for the main page.</p>"
               },
               "definition" : "community_builder:richTextEditor",
               "id" : "422824db-5e7e-4780-b358-276bf111f406",
@@ -66,6 +66,7 @@
           } ],
           "definition" : "community_layout:section",
           "id" : "ceb8bf31-2e22-4b0d-8f28-72c5598a7657",
+          "scopedBrandingSetId" : "Unstyled",
           "type" : "component"
         } ],
         "id" : "e6ab5d17-3e6c-45a9-99ae-bf098d01df34",
@@ -76,9 +77,9 @@
         "children" : [ {
           "attributes" : {
             "customHeadTags" : "",
-            "description" : "",
+            "description" : "Provides agencies with some examples of how to configure a Salesforce experience cloud site to follow the WA Government design guidelines for websites.",
             "dxpStyle" : { },
-            "pageTitle" : "Home",
+            "pageTitle" : "Building a wa.gov.au style site from scratch",
             "recordId" : "{!recordId}"
           },
           "definition" : "community_builder:seoAssistant",

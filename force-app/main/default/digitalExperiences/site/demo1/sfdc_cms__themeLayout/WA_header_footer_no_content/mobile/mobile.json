@@ -1,0 +1,35 @@
+{
+  "type" : "sfdc_cms__themeLayout",
+  "title" : "WA header footer no content",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "attributes" : {
+          "componentSpacerSize" : "0.5rem",
+          "dxpStyle" : {
+            "padding" : {
+              "bottom" : "30px",
+              "left" : "",
+              "right" : "",
+              "top" : "30px"
+            }
+          }
+        },
+        "id" : "c64daf90-aee3-4df9-b76f-c6fc58f6738f"
+      }, {
+        "attributes" : {
+          "dxpStyle" : {
+            "isVisible" : false
+          }
+        },
+        "id" : "229dd778-3135-4a2d-9d31-b7424da5c2f4"
+      }, {
+        "attributes" : {
+          "textAlign" : "center"
+        },
+        "id" : "7c821bc3-009f-456c-a9cd-8babce01f1de"
+      } ]
+    }
+  },
+  "urlName" : "wa-header-footer-no-content"
+}

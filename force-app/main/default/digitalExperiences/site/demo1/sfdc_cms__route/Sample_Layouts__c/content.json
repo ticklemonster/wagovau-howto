@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Sample Layouts",
+  "contentBody" : {
+    "activeViewId" : "Sample_Layouts",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "custom-sample-layouts",
+    "urlPrefix" : "sample-layouts"
+  },
+  "urlName" : "sample-layouts"
+}

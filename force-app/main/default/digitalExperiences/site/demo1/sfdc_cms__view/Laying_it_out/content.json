@@ -6,7 +6,7 @@
       "children" : [ {
         "children" : [ {
           "attributes" : {
-            "backgroundImageConfig" : "{\"url\":\"/cms/delivery/media/MCDGOFD2T7BZGLZHNOPT2BRB4LTM\",\"contentKey\":\"MCDGOFD2T7BZGLZHNOPT2BRB4LTM\",\"altText\":\"\",\"contentType\":\"sfdc_cms__image\",\"bgPosition\":\"top right\",\"bgSizeOrRepeat\":\"/contain no-repeat\"}",
+            "backgroundImageConfig" : "{\"url\":\"/cms/delivery/media/MCY5I2YRP5V5GARAQYJTGDYDN24Q\",\"contentKey\":\"MCY5I2YRP5V5GARAQYJTGDYDN24Q\",\"altText\":\"\",\"contentType\":\"\",\"bgPosition\":\"top right\",\"bgSizeOrRepeat\":\"/contain no-repeat\"}",
             "backgroundImageOverlay" : "rgba(0,0,0,0)",
             "componentSpacerSize" : "",
             "dxpStyle" : { },
@@ -82,7 +82,7 @@
               "attributes" : {
                 "dxpStyle" : { },
                 "imageInfos" : "",
-                "richTextValue" : "<p>Let's now fill in the page content structure following the Visual Design standard.</p><p><br></p><ul><li>First, we've added two more sections to the content area to get a heading, content and feedback section.</li><li>In the first section (the heading)</li><li class=\"ql-indent-1\">There is a Text Block for the heading (using Heading 2) and another for the short description (using Heading 4).</li><li class=\"ql-indent-1\">The heading block should have a grey background. We configure that with a colour palette for that section. In the section, choose to create a New colour palette (we called it \"Heading Section\") and use the Edit button to update the background colours for that palette to #f5f5f5.</li><li class=\"ql-indent-1\">You can also add a background image for the section. We configured the Background Image for the section with Image layout to \"Fit\" and aligned to the \"Top Right\". You can find the common page background on wa.gov.au, <a href=\"https://www.wa.gov.au/themes/custom/wagov/dist/images/page_header_bg-34f400bf7b2d9e1769e3.png\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(77, 77, 77); background-color: rgb(255, 255, 255);\">here</a>. To use this image, you'll need to either: download it and upload it to this site; or allow <em>https://www.wa.gov.au</em> as a trusted site for images.</li></ul><p><br></p><p class=\"ql-indent-2\"><strong><em>Before you add any images, you'll need to create a CMS workspace.</em></strong> <em>This is the place where you manage your digital content for the site. Once you've created the workspace and connected it to this site, you can add images. We will also use the CMS to create news content and resources in future steps.</em></p><p><br></p><ul><li>In this second section, we've changed the layout to 2 column with 8:4 ratio (the two-thirds/one-third layout recommended in the visual design and functional standard).</li><li class=\"ql-indent-1\">This content is in the left side with the \"Related services and information\" and the \"Additional Related Content\" is in the right column. This will give a responsive layout, with the \"Additional Related Content\" fitting in below the other content on smaller pages.</li></ul>"
+                "richTextValue" : "<p>Let's set up the page content structure following the Website Visual Design standard.</p><p><br></p><ul><li>First, I've added two more sections to the content area to get a heading (top), content (middle) and feedback section (bottom).</li><li>In the first section (the heading)</li><li class=\"ql-indent-1\">There is a Text Block for the heading (using Heading 2) and another for the short description (using Heading 4).</li><li class=\"ql-indent-1\">The heading block should have a grey background. Configure that with a colour palette for that section. In the section, I created a new colour palette (I called it \"Heading Section\") and updated the background colours for that palette to <span style=\"font-family: monospace;\">#f5f5f5</span>.</li><li class=\"ql-indent-1\">You can also add a background image for the section. We configured the Background Image for the section with Image layout to \"Fit\" and aligned to the \"Top Right\". You can find the common page background on wa.gov.au, <a href=\"https://www.wa.gov.au/themes/custom/wagov/dist/images/page_header_bg-34f400bf7b2d9e1769e3.png\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: rgb(255, 255, 255); color: rgb(77, 77, 77);\">here</a>. To use this image, you'll need to either: download it and upload it to this site; or allow <em>https://www.wa.gov.au</em> as a trusted site for images.</li></ul><p><br></p><p class=\"ql-indent-1\" style=\"text-align: center;\"><strong><em>Before you add any images, you'll need to create a CMS workspace.</em></strong> <em>This is the place where you manage your digital content for the site. Once you've created the workspace and connected it to this site, you can add images. We will also use the CMS to create news content and resources in future steps. See </em><a href=\"https://help.salesforce.com/s/articleView?id=xcloud.cms_cmsworkspace-create.htm&amp;type=5\" rel=\"noopener noreferrer\" target=\"_blank\"><em>Create and Manage a CMS Workspace</em></a><em> in Salesforce help.</em></p><p><br></p><ul><li>In this second section, we've changed the layout to 2 column with 8:4 ratio (the two-thirds/one-third layout recommended in the Website Visual Design and Functional Standard).</li><li class=\"ql-indent-1\">This content is in the left side with the \"Related services and information\" and the \"Additional Related Content\" is in the right column. This will give a responsive layout, with the \"Additional Related Content\" fitting in below the other content on smaller pages.</li></ul>"
               },
               "definition" : "community_builder:richTextEditor",
               "id" : "61176fca-5156-4e49-827f-d49931336138",
@@ -131,7 +131,7 @@
                       "attributes" : {
                         "dxpStyle" : { },
                         "imageInfos" : "",
-                        "richTextValue" : "<ul><li>Content within a column can have other layouts.  There is commonly a multi-column layout used for related services.This Columns component has 2 columns in a 6:6 ratio. </li><li>There are other layout components available for more complex layouts, like the <a href=\"https://appexchange.salesforce.com/appxListingDetail?listingId=a0N4V00000Gv1psUAB&amp;tab=d\" rel=\"noopener noreferrer\" target=\"_blank\">Flexi-Grid Layout</a> (free on AppExchange).</li></ul>"
+                        "richTextValue" : "<ul><li>Content within a column can have other layouts. There is commonly a multi-column layout used for related services.This Columns component has 2 columns in a 6:6 ratio.</li><li>There are other layout components available for more complex layouts, like the <a href=\"https://appexchange.salesforce.com/appxListingDetail?listingId=a0N4V00000Gv1psUAB&amp;tab=d\" rel=\"noopener noreferrer\" target=\"_blank\">Flexi-Grid Layout</a> (free on AppExchange).</li></ul>"
                       },
                       "definition" : "community_builder:richTextEditor",
                       "id" : "46647831-0a20-44cd-9f38-ee14e6aeaf72",
@@ -179,7 +179,7 @@
               "attributes" : {
                 "dxpStyle" : { },
                 "imageInfos" : "",
-                "richTextValue" : "<p><strong>Additional related content</strong></p><p>This content will automatically fit in after the main content if the page is too narrow.</p><p><br></p><p>Ideally we shouldn't have to create new pages in the builder for new content - there's a CMS (Content Management System) built-in for that.</p>"
+                "richTextValue" : "<p><strong>Additional related content</strong></p><p>This content will automatically fit in after the main content if the page is too narrow.</p><p><br></p><p>Ideally you shouldn't have to create new pages in the builder for each new piece of content - there's a Content Management System (CMS) included to manage that.</p>"
               },
               "definition" : "community_builder:richTextEditor",
               "id" : "bad1054b-602f-46ac-8d1a-4f918c2eb025",
@@ -223,9 +223,24 @@
               "type" : "component"
             }, {
               "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Feedback section",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"headingTag\":\"h3\",\"textStyle\":\"heading-medium\"}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "5bd756a4-b034-4b79-8772-e940d7dbd61e",
+              "type" : "component"
+            }, {
+              "attributes" : {
                 "dxpStyle" : { },
                 "imageInfos" : "",
-                "richTextValue" : "<p>This feedback section starts with a horizontal line component, followed by this content.</p><p><br></p><p>There is a feedback radio button in the visual design guide and a Feedback link in most agency sites. You can build and add forms here, like the Contact Support Form (we won't cover forms here) or add a button that links to a feedback page using the Button component (like the navigation buttons at the bottom of this page).</p>"
+                "richTextValue" : "<p>This feedback section starts with a horizontal line component, followed by the title and some content.</p><p><br></p><p>There is a feedback radio button in the visual design guide and a Feedback link in most agency sites. You can build and add forms here, like the Contact Support Form (we won't cover forms here) or add a button that links to a feedback page using the Button component (like the navigation buttons at the bottom of this page).</p>"
               },
               "definition" : "community_builder:richTextEditor",
               "id" : "9dabcfb6-3bec-46eb-8c3c-b50ec0e94f24",
@@ -236,9 +251,9 @@
                 "dxpStyle" : { },
                 "size" : "standard",
                 "stretch" : "standard",
-                "text" : "Next - Footers and headers",
+                "text" : "Next - Using CMS articles",
                 "type" : "secondary",
-                "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"comm__namedPage\",\"attributes\":{\"name\":\"Footers_and_Headers__c\"}}}}"
+                "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"standard__managedContentPage\",\"attributes\":{\"contentTypeName\":\"sfdc_cms__news\",\"contentKey\":\"MCNOCJTJXWMBGCTCU6SKSKFXWORM\"}}}}"
               },
               "definition" : "dxp_base:button",
               "id" : "02451471-a273-41ad-bc40-d7d1aa6bce4b",
@@ -281,7 +296,7 @@
       "type" : "component"
     },
     "dataProviders" : [ ],
-    "themeLayoutType" : "Inner",
+    "themeLayoutType" : "8tT0sFNkcq0UKV6Msab5QRoW7CV2XR",
     "viewType" : "custom-laying-it-out"
   },
   "urlName" : "laying-it-out"

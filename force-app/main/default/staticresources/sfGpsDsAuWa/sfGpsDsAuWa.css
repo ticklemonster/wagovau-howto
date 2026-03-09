@@ -1,0 +1,627 @@
+/**
+ * sfGpsDsAuWa.CSS
+ * CSS Supporting the WA Government Website Style Standards (as per https://www.wa.gov.au/system/files/2021-01/Website%20Style%20Standard.pdf)
+ */
+
+/* WA Gov fonts */
+@font-face {
+  font-family: "icomoon";
+  font-style: normal;
+  font-weight: normal;
+  src: url(/sfsites/c/resource/sfGpsDsAuWa/fonts/icomoon.ttf), url(/resource/sfGpsDsAuWa/fonts/icomoon.ttf);
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Heebo";
+  font-style: normal;
+  font-weight: 300;
+  src: url(/sfsites/c/resource/sfGpsDsAuWa/fonts/heebo-v5-latin-300.woff2), url(/resource/sfGpsDsAuWa/fonts/heebo-v5-latin-300.woff2);
+}
+@font-face {
+  font-family: "Heebo";
+  font-style: normal;
+  font-weight: 400;
+  src: url(/sfsites/c/resource/sfGpsDsAuWa/fonts/heebo-v5-latin-regular.woff2), url(/resource/sfGpsDsAuWa/fonts/heebo-v5-latin-regular.woff2);
+}
+@font-face {
+  font-family: "Heebo";
+  font-style: normal;
+  font-weight: 500;
+  src: url(/sfsites/c/resource/sfGpsDsAuWa/fonts/heebo-v5-latin-500.woff2), url(/resource/sfGpsDsAuWa/fonts/heebo-v5-latin-500.woff2);
+}
+
+@font-face {
+  font-family: "Heebo";
+  font-style: normal;
+  font-weight: 700;
+  src: url(/sfsites/c/resource/sfGpsDsAuWa/fonts/heebo-v5-latin-700.woff2), url(/resource/sfGpsDsAuWa/fonts/heebo-v5-latin-700.woff2);
+}
+@font-face {
+  font-family: "Heebo";
+  font-style: normal;
+  font-weight: 900;
+  src: url(/sfsites/c/resource/sfGpsDsAuWa/fonts/heebo-v5-latin-900.woff2), url(/resource/sfGpsDsAuWa/fonts/heebo-v5-latin-000.woff2);
+}
+
+
+/* WA Gov colours - as per Website Style Standard, Aug 2020 */
+:root {
+  --colour-black: #000;
+  --colour-heading: #1a1a1a;
+  --colour-darkgrey: #2d2f32;
+  --colour-grey: #4d4d4d;
+  --colour-lightgrey: #d1d1d1;
+  --colour-lightgrey-title: #f5f5f5;
+  --colour-ochre: #d14210;
+  --colour-ochre-focus: #d54614;
+  --colour-white: #ffffff;
+  --colour-background-footer: #2d2f32;
+  --colour-link: #4d4d4d;
+  --colour-inactive: #d1d1d1;
+
+  /* Fonts */
+  font-family: 'Heebo','Arial','Helvetica','sansserif';
+  /* font-size: 1.12rem; */
+} 
+
+body {
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.5;
+  font-family: 'Heebo','Arial','Helvetica','sansserif';
+}
+
+p {
+  font-size: 1.12rem;
+}
+
+.wa-gov-au-body {
+  position: relative;
+  left: 0;
+  z-index: 99;
+  height: 100%;
+  -moz-transition: -moz-transform .5s;
+  -o-transition: -o-transform .5s;
+  -webkit-transition: -webkit-transform .5s;
+  transition: transform .5s;
+}
+
+/* WA.gov.au text */
+.global-navigation-text {
+  color: var(--colour-darkgrey, #2d2f32);
+  border-top: solid 7px var(--colour-highlight, #d14210);
+  display: block;
+  padding: 19px 20px 24px 20px;
+  font-size: 1.12rem;
+  line-height: 1.5rem;
+  font-weight: 300;
+}
+
+.child-menu-item {
+  vertical-align: top;
+  margin: 0px 16px 0px 0px;
+  padding: 20px 10px 20px 10px;
+  font-size: 0.87rem;
+  font-weight: 500;
+  background: var(--colour-white, #ffffff);
+  color: var(--colour-darkgrey, #2d2f32);
+  line-height: 1.12rem;
+  border-top: 1px solid #d1d1d1
+}
+
+.child-menu-item:hover {
+  color: var(--colour-highlight, #d14210);
+  border-top: 0px;
+}
+
+.child-menu-item:focus {
+  color: var(--colour-highlight, #d14210);
+  border-top: 0px;
+  outline: dotted 2px var(--colour-ochre, #d54614);
+}
+
+.inverse-text {
+  color: var(--colour-white, #ffffff);
+  background: var(--colour-darkgrey, #2d2f32);
+}
+
+.short-description-text {
+  color: var(--colour-black, #000000);
+  font-size: 1.62em;
+  line-height: 150%;
+  font-weight: 300;
+}
+
+.teaser-text {
+  color: var(--colour-grey, #4d4d4d);
+  font-size: 1.25rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.header-text, .footer-text {
+  color: var(--colour-white, #ffffff);
+  font-size: 0.87rem;
+  font-weight: 300;
+  line-height: 125%;
+}
+
+/* WA.gov.au Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Heebo','Arial','Helvetica','sansserif';
+  margin-block-start: 0.83em;
+  margin-block-end: 0.83em;
+  margin-inline-start: 0;
+  margin-inline-end: 0;
+}
+
+h1 {
+  font-weight: 900;
+  line-height: 1.2;
+  color: var(  --colour-heading, #1a1a1a);
+  font-size: 2.5rem;
+  margin-bottom: 1.25rem;
+}
+
+h2 {
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(  --colour-heading, #1a1a1a);
+  font-size: 2rem;
+  margin-top: 0;
+}
+
+h3 {
+  color: var(--colour-black, #000);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.0;
+  margin-bottom: 1.5rem;
+}
+
+h4 {
+  color: var(--colour-black, rgba(0,0,0,0.9));
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 132%;
+  margin-bottom: 1.25rem;
+}
+
+/* WA.gov.au Links */
+a {
+  color: var(--colour-grey, #4d4d4d);
+  font-size: 1.25rem;
+  font-weight: 500;
+  text-decoration: underline; /* var(--colour-link-grey, #4d4d4d);*/
+  transition: all .25s ease;
+}
+
+a:hover {
+  color: var(--colour-highlight, #d14210);
+  text-decoration: underline var(--colour-highlight, #d14210);
+}
+
+a:focus {
+  outline: dotted 2px var(--colour-ochre, #d54614);
+  box-sizing: inherit;
+}
+
+a.dark {
+  color: #ababab; 
+  text-decoration: none;
+}
+
+a.dark:hover {
+  color: var(--colour-white, #fff);
+}
+
+a.header, a.footer {
+  color: var(--colour-white, #fff);
+  font-size: 0.87rem;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+a.header:hover, a.footer:hover {
+  color: var(--colour-white, #fff);
+  text-decoration: none;
+}
+
+a.navigate::after {
+  font-family: "icomoon";
+  content: "\e906";
+}
+
+a.navigate:hover::after {
+  font-family: "icomoon";
+  content: "\e900";
+}
+
+.breadcrumb-text {
+  color: var(--colour-grey, #4d4d4d);
+  font-size: 0.87rem;
+  font-weight: 500;
+}
+
+a.breadcrumb {
+  color: var(--colour-grey, #4d4d4d);
+  font-size: 0.87rem;
+  font-weight: 500;  
+}
+
+a.breadcrumb:hover {
+  color: var(--colour-highlight, #d14210);
+  text-decoration: underline;
+}
+
+a.breadcrump:active {
+  color: var(--colour-black, #000);
+  text-decoration: none;
+}
+
+.list-separator {
+  border-bottom: 1px solid var(--colour-inactive-grey, #d1d1d1);
+}
+
+/* WA.gov.au Buttons and blocks */
+.hero {
+  /* Should contain breadcrumb, h1, subtitle */
+  background-color: var(--colour-background-lightgrey, #f5f5f5);
+  padding-bottom: 3rem;
+  padding-top: 3rem;
+}
+
+.button-block {
+  background: var(--colour-highlight, #d14210);
+  color: var(--colour-white, #fff);
+  display: flex;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  padding: 3rem ;
+  text-decoration: none;
+}
+
+.button-block:hover {
+  background: var(--colour-background-grey, #2d2f32);
+}
+
+.button-small {
+  background: var(--colour-black, #000);
+  color: var(--colour-white, #fff);
+  display: inline-block;
+  font-size: 0.87rem;
+  font-weight: 500;
+  line-height: 1.5;
+  padding: 0.75rem 2rem;
+  text-align: center;
+}
+
+.button-small:hover {
+  background: var(--colour-highlight, #d14210);
+}
+
+.button-small:focus {
+  background: var(--colour-highlight, #d14210);
+  outline: dotted 2px var(--colour-ochre, #d54614);
+}
+
+/* WA.gov.au Icons */
+.icon-chevron-down {
+  font-family: "icomoon";
+  content: "\e904";
+}
+.icon-chevron-up {
+  font-family: "icomoon";
+  content: "\e904";
+  transform: scaleY(-1);
+}
+.icon-chevron-left {
+  font-family: "icomoon";
+  content: "\e905";
+}
+.icon-chevron-right {
+  font-family: "icomoon";
+  content: "\e906";
+}
+.icon-arrow-right {
+  font-family: "icomoon";
+  content: "\e900";
+}
+.icon-search {
+  font-family: "icomoon";
+  content: "\e914";
+}
+.icon-open-new {
+  font-family: "icomoon";
+  content: "\e909";
+}
+.icon-menu {
+  font-family: "icomoon";
+  content: "\e90b";
+}
+.icon-clear {
+  font-family: "icomoon";
+  content: "\e907";
+}
+.icon-browse-main {
+  font-family: "icomoon";
+  content: "\e903";
+}
+.icon-online {
+  font-family: "icomoon";
+  content: "\e911";
+}
+.icon-data {
+  font-family: "icomoon";
+  content: "\e908";
+}
+.icon-information {
+  font-family: "icomoon";
+  content: "\e90d";
+}
+.icon-popular {
+  font-family: "icomoon";
+  content: "\e912";
+}
+
+/* WA.gov.au Form elements */
+input[type="text"] {
+  background: rgba(255,255,255,0.7);
+  border: 1px solid rgba(156,172,186,0.3);
+  color: #222;
+}
+
+input[type="text"]:focus {
+  border-color: var(--colour-ochre, #d54614);
+}
+
+/* WA.gov.au Search box */
+input[type="search"] {
+  background: var(--colour-background-grey, #2d2f32);
+  border: #585c62;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.5;
+  padding-bottom: 2rem;
+  padding-top: 2rem;
+}
+
+input[type="search"]:focus {
+  outline: dotted 2px var(--colour-ochre, #d54614);
+}
+
+.search-icon-after {
+  background: none;
+  border: 1px solid transparent;
+  color: #fff;
+  font-size: 0;
+  line-height: 0;
+  padding: 0.75rem 1rem;
+}
+
+/* WA.gov.au Search results */
+.search-results {
+  background-color: #d1d1d1;
+  color: var(--colour-grey, #4d4d4d);
+  font-size: 18px;
+  font-weight: 500;
+  height: 100%;
+  text-decoration: none;
+}
+.search-results:focus {
+  box-shadow: inset 0px 7px 0px 0px var(--colour-highlight, #d14210);
+  background: var(--colour-white, #fff);
+  color: var(--colour-highlight, #d14210);
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 500;
+  height: 100%;
+}
+
+/* WA.gov.au Pagination */
+.button-next, .button_prev {
+  background: var(--colour-black, #000);
+  border: 0px;
+  border-radius: 0px;
+  color: var(--colour-white, #fff);
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 150%;
+  padding: 18px 36px;
+  text-decoration: none;
+}
+
+.button-next:hover, .button-prev:hover {
+  background-color: var(--colour-highlight, #d14210);
+  color: var(--colour-white, #fff);
+}
+
+.button-next:focus, .button-prev:focus {
+  outline: dotted 2px var(--colour-ochre, #d54614);
+}
+
+.pagination {
+  border-top: 1px solid #d1d1d1;
+}
+
+.current-page {
+  box-shadow: inset 0 4px var(--colour-highlight, #d14210);
+  color: var(--colour-highlight, #d14210);
+  padding: 2.5em 1em 1em;
+}
+
+/* MEDIA SIZING */
+.inner-container {
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  width: 100%;
+}
+@media screen and (min-width: 767px) {
+  .inner-container {
+    max-width: 767px;
+  }
+}
+@media screen and (min-width: 975px) {
+  .inner-container {
+    max-width: 975px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .inner-container {
+    max-width: 1200px;
+  }
+}
+@media screen and (min-width: 1480px) {
+  .inner-container {
+    max-width: 1480px;
+  }
+}
+
+/***** HEADER *******/
+/* .skip-link {
+  background: #d14210;
+  border: 2px solid #fff;
+  color: #fff;
+  left: 0.75rem;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  top: 0.75rem;
+  z-index: 100;
+}
+
+.skip-link.focusable:focus {
+  position: absolute !important;
+  overflow: visible;
+} */
+
+.global-header {
+  background: #2d2f32;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/***** GLOBAL NAVIGATION *****/
+.global-navigation {
+  display: block;
+  background: #fff;
+  border-bottom: solid 1ps #d1d1d1;
+}
+
+.global-navigation ul {
+  position: relative;
+  margin: 0px;
+  padding: 0px;
+  list-style: none;
+  font-size: 0px;
+  line-height: 0px;
+}
+
+.global-navigation ul>li {
+  display: inline-block;
+    vertical-align: top;
+    margin: 0px 16px 0px 0px;
+    padding: 0px;
+    line-height: 0px;
+}
+
+.global-navigation ul>li>a:focus {
+  outline: dotted 2px #d54614;
+}
+
+.global-navigation ul>li>a {
+  display: block;
+  padding: 27px 30px 32px 30px;
+  border-top: solid 7px #fff;
+  font-size: 1.125rem;
+  font-weight: 300;
+  line-height: 1.5rem;
+  color: #2d2f32;
+  text-decoration: none;  
+}
+
+.global-navigation ul>li>a:hover {
+  border-top: solid 7px var(--colour-highlight, #d14210);
+}
+
+/* CUSTOM - FOOTER */
+/* default to small screen styling */
+.footer {
+  background: #2d2f32;
+  color: #fff;
+}
+
+.footer-top {
+  align-items: flex-start;
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 5rem;
+  padding-top: 5rem;
+}
+
+/* large screen styling */
+@media screen and (min-width: 975px) {
+  .footer-top {
+    align-items: flex-start;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 5rem;
+    padding-top: 5rem;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 5rem;
+    padding-top: 5rem;
+  }
+}
+
+.footer-bottom {
+  border-top: solid 1px #393c3f;
+}
+
+.footer h2 {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.footer p {
+  font-size: 1.125rem;
+}
+
+.footer-links ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-links li {
+  display: inline-block;
+}
+
+.footer-links li+li {
+  margin-left: 3.75rem;
+}
+
+.footer-links a {
+  color: white;
+  font-size: 0.875rem;
+}
+
+.footer-links a:hover {
+  text-decoration: none;
+}
+
+.copyright {
+  font-size: 0.875rem;
+  text-align: center;
+}
+

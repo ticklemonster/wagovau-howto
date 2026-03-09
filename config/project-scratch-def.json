@@ -1,8 +1,16 @@
 {
-  "orgName": "mclements company",
+  "orgName": "Example Site",
   "edition": "Developer",
-  "features": ["EnableSetPasswordInApi"],
+  "country": "AU",
+  "adminEmail": "mclements+wagovau@salesforce.com",
+  "features": ["EnableSetPasswordInApi", "Communities", "PublishExpBuilderBasedSna"],
   "settings": {
+    "communitiesSettings": {
+      "enableNetworksEnabled": true
+    },
+    "experienceBundleSettings": {
+      "enableExperienceBundleMetadata": true
+    },
     "lightningExperienceSettings": {
       "enableS1DesktopEnabled": true
     },

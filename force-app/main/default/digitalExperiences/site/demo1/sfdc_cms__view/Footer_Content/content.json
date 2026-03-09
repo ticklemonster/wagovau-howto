@@ -8,7 +8,7 @@
           "attributes" : {
             "backgroundImageConfig" : "",
             "backgroundImageOverlay" : "rgba(0,0,0,0)",
-            "componentSpacerSize" : "",
+            "componentSpacerSize" : "1.5rem",
             "dxpStyle" : { },
             "layoutDirectionDesktop" : "row",
             "layoutDirectionMobile" : "column",
@@ -39,14 +39,14 @@
               "attributes" : {
                 "dxpStyle" : {
                   "padding" : {
-                    "bottom" : "3rem",
-                    "left" : "0rem",
-                    "right" : "0rem",
-                    "top" : "3rem"
+                    "bottom" : "",
+                    "left" : "",
+                    "right" : "",
+                    "top" : ""
                   }
                 },
                 "imageInfos" : "",
-                "richTextValue" : "<p>The header and footer both use some responsive design that we need to configure. The footer is simpler to configure, so I'll start there.</p><p><br></p><p>The Visual Design Guide describes a two-column area with an optional right section for sharing links or feedback. Real wa.gov.au sites tend not to use the optional section, preferring a single area in the footer. For this example, I'll follow that lead and create a full width Acknowledgement of Country.</p><p><br></p><ul><li>Drop in a <strong>Text Block</strong> for the Acknowledgement of Country title, with the text style as <strong>Heading 3</strong>.</li><li>Drop in another <strong>Text Block</strong> for the Acknowledgement body and make this text style <strong>Paragraph 1</strong>.</li><li>The Section's default <strong>Vertical Space Between Components</strong> is too big for the footer. Reduced it to 1 rem to bring the two parts closer together.</li><li>This footer should have a responsive design with different padding depending on screen size. To do this, use the Style settings for the section.</li><li class=\"ql-indent-1\">With the design mode selected as desktop, update the padding to 80px for top and bottom for the footer section.</li><li class=\"ql-indent-1\">Change the design mode to mobile and update the padding to 30px for top and bottom.</li><li class=\"ql-indent-1\">Set the tablet to something in between, if you like.</li></ul><p><br></p><p>Below this, add another section in the footer area (using the + button below our Acknowledgement).</p><ul><li>Apply the Header and Footer colour palette to the new section.</li><li>Add a Horizontal Line component to the new content (to separate the areas).</li><li>This section changes from two sections side-by-side on a wide page, to one above the other on a narrow page. Add a Columns component to create the two columns and have them automatically switch to above and below when then page gets too small (you can choose the sizing - I chose 8:4 ratio here). I have also set the Component Alignment to centre-aligned.</li><li>For the copyright text, add a simple Text Block to Column 2, with Text style of Paragraph 2 and the text aligned to the right.</li><li class=\"ql-indent-1\">Right aligned is fine for the desktop, but when this component is on a mobile it should be centre aligned. Change the View Mode to mobile, and change the text alignment to centre. Repeat for the tablet (which will also lay out our column content vertically).</li><li class=\"ql-indent-1\"><em>This can be used to configure responsive layouts for any property with the screen responsive icon (including text alignment, padding and spacing).</em></li><li>For the navigation links I've configured this example with two HTML Editor components that have different visibility based on device.</li><li class=\"ql-indent-1\">The horizontal list is used for desktop layout. It is configured with Visibility turned on for desktop only.</li><li class=\"ql-indent-1\">The vertical list is configured to show for tablet and mobile only. It is hidden for desktop and displayed on tablet and mobile.</li><li class=\"ql-indent-1\"><em>Hiding and showing components is another way to build responsive layouts with standard components</em></li></ul><p><br></p><p>One warning about responsive layouts in the builder - you can't simply drag the window to change sizes while working in the builder, you need to use the <strong>View Mode </strong>dropdown. Your page will work responsively once it's published, or when using <strong>Preview As.</strong></p>"
+                "richTextValue" : "<p>The header and footer both use some responsive design that we need to configure. The footer is simpler to configure, so I'll start there.</p>\n<p style=\"text-align: center;\"><img src=\"{!cmsMedia.MCUJGBMB5SAZAQTJUADTI42VPMFI}\" alt=\"\"></p>\n<p>The <a href=\"https://www.wa.gov.au/government/publications/website-visual-design-and-functional-standard\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(77, 77, 77);\">Website Visual Design and Functional Standard</a> describes a two-column area with an optional right section for sharing links or feedback. Pages on wa.gov.au tend not to use the optional section, preferring a single area in the footer. Similarly, although the Visual Design list a series of required links in order for the footer - government sites don't appear to follow that strictly. For this example, I'll follow the common usage approach and configure a full width Acknowledgement of Country and some example links.</p>\n<p>I've started with the Acknowledgement of Country.</p>\n<ul>\n <li>Drop in a <strong>Text Block</strong> for the title, with the text style as <strong>Heading 3</strong>.</li>\n <li>Drop in another <strong>Text Block</strong> for the body of the acknowledgement and make this text style <strong>Paragraph 1</strong>.</li>\n <li>Below this, add another section in the footer area (using the + button below our Acknowledgement) and apply the Header and Footer colour palette to the new section. You'll probably notice the spacing is too large between the sections. The footer's default <strong>Vertical Space Between Components</strong> is too big - so reduce it to 1 rem to bring the two parts closer together.</li>\n</ul>\n<p>This footer should have a responsive design with different padding depending on screen size. To do this, use the Style settings for the section.</p>\n<ul>\n <li>With the design mode selected as desktop, update the padding to 80px for top and bottom for the footer section.</li>\n <li>Change the design mode to mobile and update the padding to 30px for top and bottom.</li>\n <li>Set the tablet to something in between, if you like.</li>\n</ul>\n<p>In the standard footer (the bottom part):</p>\n<ul>\n <li>Add a Horizontal Line component to separate the areas.</li>\n <li>This section needs to change from two sections side-by-side on a wide page, to one above the other on a narrow page. Add a Columns component to create the two columns and have them automatically switch to above and below when then page gets too small (you can choose the sizing - I chose 8:4 ratio here). I have also set the Component Alignment to centre-aligned.</li>\n <li>For the copyright text, add a simple Text Block to Column 2, with Text style of Paragraph 2.</li>\n <li class=\"ql-indent-1\">For the desktop view, this should be right aligned, but when this component is on a mobile it should be centre aligned.</li>\n <li class=\"ql-indent-1\">Set the text alignment to Right in the desktop view, then change the View Mode to mobile, and change the text alignment to centre. Repeat for the tablet (which will also lay out our column content vertically).</li>\n</ul>\n<p style=\"text-align: center;\"><em><img src=\"{!cmsMedia.MC6BIS4T7OUVFLFF6WJYJ4PLI3TM}\" alt=\"\"> This can be used to configure responsive layouts for any property with the screen responsive icon (including text alignment, padding and spacing). </em></p>\n<p style=\"text-align: center;\"><img src=\"{!cmsMedia.MCVY66E7WRWFGYTMABX5H2HRVJ5U}\" alt=\"\" width=\"822\"></p>\n<ul>\n <li>For the navigation links I've configured this example with two HTML Editor components that have different visibility based on device.</li>\n <li class=\"ql-indent-1\">The horizontal list is used for desktop layout. It is configured with Visibility turned on for desktop only.</li>\n <li class=\"ql-indent-1\">The vertical list is configured to show for tablet and mobile only. It is hidden for desktop and displayed on tablet and mobile.</li>\n</ul>\n<p style=\"text-align: center;\"><em>Hiding and showing components is another way to build responsive layouts with standard components</em></p>\n<p><br></p>\n<p class=\"ql-indent-1\">One warning about responsive layouts in the builder - you can't simply drag the window to change sizes while working in the builder, you need to use the <strong>View Mode </strong>dropdown. Your page will work responsively once it's published (or when using <strong>Preview As</strong>). Go ahead and try it out on this page.</p>\n<p class=\"ql-indent-1\"><br></p>\n<p><strong>About those links</strong></p>\n<p>I've used an HTML component for the footer links in this site, which is fine if you're comfortable with some simple HTML in a fixed area like this. But it probably doesn't suit if you're not comfortable with HTML or would prefer a fully drag-and-drop experience. Here are some suggestions for other ways to make this list:</p>\n<ul>\n <li>Use a <strong>Rich Content Editor</strong> (like this) and use the link button to create your links (like: <a href=\"#\" rel=\"noopener noreferrer\" target=\"_self\">Link 1</a> <a href=\"#\" rel=\"noopener noreferrer\" target=\"_self\">Link 2</a> <a href=\"#\" rel=\"noopener noreferrer\" target=\"_self\">Link 3</a>)</li>\n <li>Use a multiple <strong>Text Blocks</strong> and choose the \"Make the textblock a link\" option to create a link. To lay them out horizontally you'll probably want to use a layout component (like Columns or an add-on like <a href=\"https://appexchange.salesforce.com/appxListingDetail?listingId=a0N4V00000Gv1psUAB\" rel=\"noopener noreferrer\" target=\"_blank\">Flexi-Grid Layout for Experience Cloud</a>). Another option is style overrides (coming up soon), but this needs some HTML/CSS knowledge.</li>\n</ul>"
               },
               "definition" : "community_builder:richTextEditor",
               "id" : "7b5e2bbb-137b-4d32-8da4-004da7179ffa",
@@ -57,9 +57,9 @@
                 "dxpStyle" : { },
                 "size" : "standard",
                 "stretch" : "standard",
-                "text" : "Next - Page Content Layout",
+                "text" : "Next - Header Content",
                 "type" : "secondary",
-                "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"comm__namedPage\",\"attributes\":{\"name\":\"Laying_it_out__c\"}}}}"
+                "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"comm__namedPage\",\"attributes\":{\"name\":\"Header_and_Footer_pt_3_Header_Content__c\"}}}}"
               },
               "definition" : "dxp_base:button",
               "id" : "f9ff8a24-52ca-4805-bb59-009e4ccbbfc5",
@@ -85,7 +85,7 @@
             "customHeadTags" : "",
             "description" : "",
             "dxpStyle" : { },
-            "pageTitle" : "Footers and Headers",
+            "pageTitle" : "Footer Content",
             "recordId" : "{!recordId}"
           },
           "definition" : "community_builder:seoAssistant",
@@ -102,7 +102,7 @@
       "type" : "component"
     },
     "dataProviders" : [ ],
-    "themeLayoutType" : "Inner",
+    "themeLayoutType" : "MF2H2E21bexUUJjhlLT1mCaLHz5tPn",
     "viewType" : "custom-header-and-footer-2"
   },
   "urlName" : "header-and-footer-2"

@@ -1,12 +1,12 @@
 {
   "type" : "sfdc_cms__route",
-  "title" : "Header and Footer pt 2 - Footer content",
+  "title" : "Footer content",
   "contentBody" : {
     "activeViewId" : "Footer_Content",
     "configurationTags" : [ ],
     "pageAccess" : "UseParent",
     "routeType" : "custom-header-and-footer-2",
-    "urlPrefix" : "header-and-footer-2"
+    "urlPrefix" : "footer-content"
   },
   "urlName" : "header-and-footer-2"
 }

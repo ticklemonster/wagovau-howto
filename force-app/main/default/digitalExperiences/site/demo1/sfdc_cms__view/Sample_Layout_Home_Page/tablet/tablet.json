@@ -1,0 +1,17 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Sample Layout - Home Page",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "id" : "437828bb-21bd-4d7e-97da-2d4f4d42cd20",
+        "attributes" : {
+          "dxpStyle" : {
+            "isVisible" : false
+          }
+        }
+      } ]
+    }
+  },
+  "urlName" : "sample-layout---home-page"
+}

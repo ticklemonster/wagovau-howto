@@ -3,31 +3,7 @@
   "title" : "Scoped Header and Footer",
   "contentBody" : {
     "component" : {
-      "children" : [ {
-        "id" : "445f9294-c85e-4730-b10b-6676b5d825d5",
-        "attributes" : {
-          "textAlign" : "center"
-        }
-      }, {
-        "id" : "e5a6d896-3960-422a-ade1-a20f35b618a9",
-        "attributes" : {
-          "dxpStyle" : {
-            "isVisible" : false
-          }
-        }
-      }, {
-        "id" : "12ed4cf0-ee83-418c-bc5f-a3129cc62e03",
-        "attributes" : {
-          "dxpStyle" : {
-            "padding" : {
-              "top" : "50px",
-              "right" : "",
-              "bottom" : "50px",
-              "left" : ""
-            }
-          }
-        }
-      } ]
+      "children" : [ ]
     }
   },
   "urlName" : "scoped-header-and-footer"

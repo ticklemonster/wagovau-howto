@@ -1,0 +1,64 @@
+/* WA Gov extra fonts */
+@font-face {
+  font-family: "icomoon";
+  font-style: normal;
+  font-weight: normal;
+  src: url(/sfsites/c/resource/sfGpsDsAuWa/fonts/icomoon.ttf), url(/resource/sfGpsDsAuWa/fonts/icomoon.ttf);
+  font-display: swap;
+}
+
+/* Style class overrides for standard elements */
+.wa-gov-au-downloads-list li {
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid hsl(0, 0%, 82%);
+}
+
+.wa-gov-au-downloads-list li:last-child {
+    margin-bottom: 1rem;
+    border-bottom: none;
+}
+
+.wa-gov-au-header-search {
+    color: rgb(255, 255, 255);
+    --lwc-colorBackgroundInput: rgba(0,0,0,0   );
+    --slds-c-button-brand-color-background: #rgba(0,0,0,0   );
+
+    border-color: rgba(0, 0, 0, 0.12);
+    border-radius: 0px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.wa-gov-au-header-search .input-container {
+    border: solid 1px #444;
+    line-height: 3;
+    --dxp-s-form-element-text-line-height: 3;
+    --lwc-spacingXLarge: 2.5rem;
+}
+
+.wa-gov-au-header-search .input-wrapper {
+    border: none;
+    height: 2.5rem;
+    --lwc-borderWidthThin: 0px;
+    --slds-c-form-element-sizing-border: 0;
+}
+
+.wa-gov-au-header-search .input-wrapper.active {
+    background-color: white;
+    border-color: white;
+}
+
+.wa-gov-au-header-search .search-input-with-button {
+    background: none;
+}
+
+.wa-gov-au-header-search .input-wrapper.active + div button.input-search-button {
+    background-color: white;
+    color: black;
+    --lwc-colorTextInverse: black;
+    --slds-c-button-brand-text-color-hover: var(--dxp-g-brand);
+}
+
+.wa-gov-au-header-search .input-search-button {
+    --slds-c-button-sizing-border: 0;
+}

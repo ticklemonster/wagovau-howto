@@ -56,6 +56,12 @@
         "attributes" : {
           "columnVerticalAlign" : "center"
         }
+      }, {
+        "id" : "50fdaf27-4f3a-4541-8dc5-e144eac2b782",
+        "attributes" : {
+          "sectionMinHeight" : "",
+          "sectionVerticalAlign" : "center"
+        }
       } ]
     }
   },

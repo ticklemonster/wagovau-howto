@@ -1,6 +1,6 @@
 {
   "type" : "sfdc_cms__view",
-  "title" : "Header and Footer pt 3 - Header Content",
+  "title" : "Header Content",
   "contentBody" : {
     "component" : {
       "children" : [ {
@@ -8,7 +8,7 @@
           "attributes" : {
             "backgroundImageConfig" : "",
             "backgroundImageOverlay" : "rgba(0,0,0,0)",
-            "componentSpacerSize" : "",
+            "componentSpacerSize" : "1.5rem",
             "layoutDirectionDesktop" : "row",
             "layoutDirectionMobile" : "column",
             "layoutDirectionTablet" : "column",
@@ -37,10 +37,88 @@
             }, {
               "attributes" : {
                 "imageInfos" : "",
-                "richTextValue" : "<p>The header has two very different layouts based on size. We can do that by showing/hiding sections as we did for the footer, but there's also a <strong>Site Header</strong> component that will do it for us - with different layout for mobile and desktop. When I wrote this, the component was still in Beta, so I've played it conservatively and gone with two separate column components, controlled with Visibility.</p><p><br></p><p>For the Mobile layout, we'll use a 3-column layout with even columns (4:4:4). The column set has Visibility off for Desktop, and on for Tablet and Mobile - with the layout changed to horizontal for both views.</p><ul><li>On the left is a <strong>Navigation Menu </strong>component. It will only be showing the Mobile Navigation version but it will need some styling. Switch to the Mobile or Tablet view and change the Menu Activation / Icon Colour to white.</li><li>In the middle is a <strong>Site Logo</strong> component. It allows you to choose different logos for mobile and desktop. I uploaded two SVG images to display the logos and configured it accordingly (even though it will only show on mobile, so that's the only one that matters). An <strong>Image</strong> component would also work, but the Site Logo has the advantage here of sizing by px and the added benefit of linking to the home page of your site when clicked.</li><li>On the right is a link to the Search page. You could choose to use a button with some text (which can include \"emojis\") - but as this is a link, not an action, a link may be more appropriate here. You can use Rich Text or Text Box components with a link here, or use an add-on like <a href=\"https://appexchange.salesforce.com/appxListingDetail?listingId=7c805845-e7de-4a86-96db-c8d9854e0dd2\" rel=\"noopener noreferrer\" target=\"_blank\">Icon for Experience Cloud</a> or <a href=\"https://appexchange.salesforce.com/appxListingDetail?listingId=2e584bb3-b5e0-415d-9347-d6567158d840\" rel=\"noopener noreferrer\" target=\"_blank\">Lightning Page &amp; Site Components</a> by Avonni to add an icon button.</li><li>The style guide recommends using IcoMoon fonts for search icon. There are instructions to <a href=\"https://developer.salesforce.com/docs/atlas.en-us.communities_dev.meta/communities_dev/communities_dev_customize_font.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Use Custom Fonts in Your Experience Builder Site</a> as part of the developer documentation. Once you've done that, you can use a simple override to use that font in your button - as I've done in this example.</li></ul><p><br></p><p class=\"ql-indent-1\"><em>Your site may not have a Search page by default, but you can create one from the Page Menu / New Page action and using the Search template page. If you're creating a page, be sure to add the Search Bar and Results Layout components.</em></p><p><br></p><p>For the Desktop layout, I've created a 3-column layout with 3:6:3 sizing.</p><ul><li>The <strong>Site Logo</strong> (on the left) You might find the maximum image width of 250px restrictive for large logos - but you can override that with styling if you need (I'll cover more of that later).</li><li>The desktop header has links at the top and a separate multi-level menu. Assuming that these links don't change, I've dropped in an HTML Editor component that contains my links for the desktop view. Menus would be another option here, but I'll discuss that later.</li><li>For the right side, I used a <strong>Search Bar</strong> component and changed the style colours to suit (dark-grey background #2d2f32, light-grey border #d1d1d1, and the same dark-grey button background). The search bar won't quite behave like the style guide yet, but I'll address that with some styling soon.</li></ul><p><br></p><p>Below the 3-column layout is another section (this time with our standard colour palette) which contains a Menu Bar component. This section is also marked for Visibility on Desktop only.</p><p><br></p><ul><li><br></li></ul><p><br></p><p><br></p><p><strong>Menus</strong></p><p>Experience Cloud lets us define Navigation menus with configuration, so it makes sense to use those menus where we can. It might not make sense for the header or footer (which seem to be static links which are unlikely to change), but it does make sense for the multi-level menu site navigation that relates to your site's content. You could choose to create a separate \"header links\" and \"footer links\" navigation menus for the header and footer if you chose. I won't cover how to build navigation menus here, you can find that in <a href=\"https://help.salesforce.com/s/articleView?id=experience.rss_setup_nav_menu.htm&amp;type=5\" rel=\"noopener noreferrer\" target=\"_blank\">help documentation</a> and there's a great <a href=\"https://www.learnexperiencecloud.com/content/show-me-how-May-27-2021-20Y1U000000Z0Z0UAK\" rel=\"noopener noreferrer\" target=\"_blank\">video</a> on learnexperiencecloud.com. For this example, I've build up a relatively simple multi-level menu with a few items (including this tutorial and a few other links) and left the header and footer as static links.</p>"
+                "richTextValue" : "<p>The header has two very different layouts based on size. We can do that by showing/hiding sections as we did for the footer. There is a <strong>Site Header</strong> component that will do it for us - with different layout for mobile and desktop - but when I wrote this, the component was still in Beta. Sticking with production components only, I've used two separate column components, controlled with Visibility.</p><p><br></p><p>For the Mobile layout, we'll use a 3-column layout with even columns (4:4:4). The column set has Visibility off for Desktop, and on for Tablet and Mobile - with the layout changed to horizontal for both views.</p><ul><li>On the left is a <strong>Navigation Menu </strong>component. It will only be showing the Mobile Navigation version but it will need some styling. Switch to the Mobile or Tablet view to configure it with:</li><li class=\"ql-indent-1\"><strong>Menu Activation / Icon Colour</strong> set to white, <span style=\"font-family: monospace;\">#ffffff</span>.</li><li class=\"ql-indent-1\"><strong>Mobile Menu / Background / Menu Color</strong> to white, <span style=\"font-family: monospace;\">#ffffff</span></li><li class=\"ql-indent-1\"><strong>Mobile Menu / Text / Menu Text Color </strong>and <strong>Menu Text Selected Color</strong> to black: <span style=\"font-family: monospace;\">#000000</span></li><li class=\"ql-indent-1\"><strong>Mobile Menu / Menu Icons / Close-Menu Icon Color </strong>to black <span style=\"font-family: monospace;\">#000000</span></li><li>In the middle is a <strong>Site Logo</strong> component. It allows you to choose different logos for mobile and desktop. I uploaded two SVG images to display the logos - a WA Government crest and a sample \"Your Department Here\" badge, and configured it to show the crest. An <strong>Image</strong> component would also work, but the Site Logo has the advantage here of sizing by px and the added benefit of linking to the home page of your site when clicked.</li><li>On the right is a link to the Search page. You could choose to use a button or a text link (both of which can include \"emojis\"). For a link, you could use Rich Text or Text Box components with a link here, or use an add-on like <a href=\"https://appexchange.salesforce.com/appxListingDetail?listingId=7c805845-e7de-4a86-96db-c8d9854e0dd2\" rel=\"noopener noreferrer\" target=\"_blank\">Icon for Experience Cloud</a> or <a href=\"https://appexchange.salesforce.com/appxListingDetail?listingId=2e584bb3-b5e0-415d-9347-d6567158d840\" rel=\"noopener noreferrer\" target=\"_blank\">Lightning Page &amp; Site Components</a> by Avonni to add an icon button.</li><li>The style guide recommends using IcoMoon fonts for search icon. For this example, I have used a <strong>Button</strong> component with the recommended search symbol. More on that at the bottom of this page.</li></ul><p><br></p><p class=\"ql-indent-1\"><em>Your site may not have a Search page by default, but you can create one from the Page Menu / New Page action and using the Search template page. If you're creating a page, be sure to add the Search Bar and Results Layout components.</em></p>"
               },
               "definition" : "community_builder:richTextEditor",
               "id" : "5b852a40-3913-40a9-bace-aa676f69cfbe",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "alignment" : "center",
+                "fit" : "contain",
+                "height" : 350,
+                "imageInfo" : "{\"imageInfoV1\":{\"url\":\"\",\"altText\":\"\",\"contentKey\":\"MCKNWL6CTMVNGYJO6ESJLFQTZMYU\",\"contentType\":null}}",
+                "overlayColor" : "",
+                "position" : "center center",
+                "width" : 80
+              },
+              "definition" : "dxp_base:image",
+              "id" : "6336a371-3d5e-46ad-9c47-6487a9094a29",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p>For the Desktop layout, I've created a 3-column layout with 3:6:3 sizing.</p><ul><li>The <strong>Site Logo</strong> (on the left) You might find the maximum image width of 250px restrictive for large logos - but you can override that with styling if you need (I'll cover more of that later).</li><li>The desktop header has links at the top and a separate multi-level menu. Assuming that these links don't change, I've dropped in an HTML Editor component that contains my links for the desktop view. Menus would be another option here and I'll discuss that later, too.</li><li>For the right side, I used a <strong>Search Bar</strong> component and changed the style colours to suit (dark-grey background <span style=\"font-family: monospace;\">#2d2f32</span>, light-grey border <span style=\"font-family: monospace;\">#d1d1d1</span>, and the same dark-grey button background). The search bar won't quite behave like the style guide yet, but I'll address that with some styling soon.</li></ul>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "5f49ea7f-7ab4-483b-9447-2d205a4272fb",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "alignment" : "center",
+                "fit" : "contain",
+                "height" : 350,
+                "imageInfo" : "{\"imageInfoV1\":{\"url\":\"\",\"altText\":\"\",\"contentKey\":\"MCCPX3UVF4JBFFROYUPBC5W2A6TU\",\"contentType\":null}}",
+                "overlayColor" : "",
+                "position" : "center center",
+                "width" : 80
+              },
+              "definition" : "dxp_base:image",
+              "id" : "e7f15a52-1ed4-4ed0-b82f-cc2fbeed6f3b",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p>Below the 3-column layout is another section (this time with our standard colour palette) which contains a Menu Bar component. This section is also marked for Visibility on Desktop only. Styling for the menu is managed in the menu component to make it closer to the Visual Design standard.</p><ul><li>Set the <strong>Border /</strong> <strong>Accent Line Hover Color</strong> to transparent, <span style=\"font-family: monospace;\">rgba(0,0,0,0)</span></li><li>Set the <strong>Text </strong>/ <strong>Text hover Color</strong> to the brand ochre, <span style=\"font-family: monospace;\">#d14210</span></li><li>Set the <strong>Subnavigation /</strong> <strong>Background / Menu Item Hover Color</strong> and the <strong>Accent Line Hover Color </strong>to transparent, <span style=\"font-family: monospace;\">rgba(0,0,0,0)</span></li><li>Set the <strong>Subnavigation / Text / Text Hover Color</strong> to ochre, <span style=\"font-family: monospace;\">#d14210</span></li></ul><p><br></p><p>This gets close to the standard. One difference is the location of the ochre accent bar for the current page - which is below the text in the standard menu, but above the text in the guidelines. I will come back to that when we look at style overrides a little later (see Styling Hooks).</p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "b261e3d9-72c2-4915-9587-e8c13d9c10a6",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p><strong>About Menus</strong></p><p>Experience Cloud lets us define Navigation menus with configuration, so it makes sense to use those menus where we can. It might not make sense for the header or footer links (which seem to be fixed across the site and are unlikely to change), but it does make sense for the multi-level menu site navigation that relates to your site's content. You could choose to create a separate \"header links\" and \"footer links\" navigation menus for the header and footer if you chose. And you could build a \"Mobile Navigation\" and \"Desktop Navigation\" menus if they should be different.</p><p><br></p><p>I won't cover how to build navigation menus here, you can find that in <a href=\"https://help.salesforce.com/s/articleView?id=experience.rss_setup_nav_menu.htm&amp;type=5\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(77, 77, 77);\">help documentation</a> and there's a great <a href=\"https://www.learnexperiencecloud.com/content/show-me-how-May-27-2021-20Y1U000000Z0Z0UAK\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(77, 77, 77);\">video</a> on learnexperiencecloud.com. For this example, I've build up a relatively simple multi-level menu with a few items (including this tutorial and a few other links) and left the header and footer as static links.</p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "dc81cae5-d26e-40c0-b3fd-4356e4d77417",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p><strong>Using Images</strong></p><p>I added images for the logos in the site header. Images are used a lot, and you can use images from multiple sources:</p><ol><li>Images can be stored in the Salesforce CMS. The examples here are all stored in the CMS. This lets you organise and control publication of content (including images) separately from the site design. This is good practice and means that you can give people access to the <em>Digital Experiences</em> app to manage content, without giving them access to the site builder. Some components (like Images in the Theme) only accept content from the Salesforce CMS.</li><li>Images can be links to an external site - so if you have an existing CMS or content library then you don't have to copy your content here. When using the Image component you can set the \"Image URL or Expression\" to point to your existing site. When you do that, you'll need to have your administrator configure security rules to allow images from the external site (have them configure a Trusted URLs, also known as a CSP Trusted Site).</li><li>An administrator can connect the Salesforce CMS with your existing content (see <a href=\"https://help.salesforce.com/s/articleView?id=xcloud.cms_content_external.htm&amp;type=5\" rel=\"noopener noreferrer\" target=\"_blank\">Use Content from External Providers</a>), which make <em>External Assets</em> appear in the CMS so that you can use existing content as if it was local.</li></ol>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "27ce2a01-6fd9-4ddb-b949-220b56d90151",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p><strong>What about Icomoon?</strong></p><p>If you've got this far, you might be wondering about that comment about the Icomoon icon in the mobile header button. Here's how I added those symbols and used them in this page:</p><ul><li>There are instructions to <a href=\"https://developer.salesforce.com/docs/atlas.en-us.communities_dev.meta/communities_dev/communities_dev_customize_font.htm\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(77, 77, 77);\">Use Custom Fonts in Your Experience Builder Site</a> as part of the developer documentation.</li><li>The <a href=\"https://icomoon.io/\" rel=\"noopener noreferrer\" target=\"_blank\">Icomoon</a> font is available online and free versions are available, but you will need to build your own pack to suit. For this demonstration, I downloaded the icomoon font as used by the www.wa.gov.au site (<a href=\"https://www.wa.gov.au/themes/custom/wagov/dist/fonts/icomoon-07372a804e684ac867a7.ttf\" rel=\"noopener noreferrer\" target=\"_blank\">here</a>) and re-uploaded them to this site as a static resource (see the documentation).</li><li>The new font is made available by adding a font entry to the header markup by going to <strong>Advanced / Edit Head Markup </strong>(also in the documentation). The header markup looks like this:</li></ul><p class=\"ql-indent-1\"><span style=\"font-family: monospace;\">@font-face {</span></p><p class=\"ql-indent-1\"><span style=\"font-family: monospace;\">&nbsp;&nbsp;font-family: 'icomoon';</span></p><p class=\"ql-indent-1\"><span style=\"font-family: monospace;\">&nbsp;&nbsp;src: url('{ basePath }/demo/sfsites/c/resource/sfGpsDsAuWa/fonts/icomoon.ttf') format('truetype');</span></p><p class=\"ql-indent-1\"><span style=\"font-family: monospace;\">}</span></p><p><br></p><ul><li>I created a custom style to apply that font to the button on the mobile view, also in the Head Markup. This uses a <em>Styling Hook</em> to change the font used by SLDS (Salesforce Lightning Design System) buttons.</li></ul><p class=\"ql-indent-1\"><span style=\"font-family: monospace;\">.icomoon-button {</span></p><p class=\"ql-indent-1\"><span style=\"font-family: monospace;\"> --dxp-s-button-font-family: icomoon;</span></p><p class=\"ql-indent-1\"><span style=\"font-family: monospace;\">}</span></p><p><br></p><ul><li>I placed a <strong>Button</strong> component in the header and copy/pasted the icon from the original site to my button, then on the Style tab added the name of my new style \"icomoon-button\"</li></ul><p><br></p><p>You could also enter the extended ISO code for the symbol (I used <a href=\"https://fontdrop.info/\" rel=\"noopener noreferrer\" target=\"_blank\">FontDrop!</a> to look at the downloaded and font to confirm the extended unicode is E914, as specified in the Website Style Standard). On Mac you can hold down Option and type the four character code if you've enabled it. If you were using an HTML Editor component, you could also use the code: <span style=\"font-family: monospace;\">&amp;#xE914;</span> but this won't work in a Button or Rich Text component.</p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "ba8bd277-4b24-475b-b552-d4670549f094",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "alignment" : "center",
+                "size" : "standard",
+                "stretch" : "standard",
+                "text" : "Next - Page Content",
+                "type" : "secondary",
+                "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"comm__namedPage\",\"attributes\":{\"name\":\"Laying_it_out__c\"}}}}"
+              },
+              "definition" : "dxp_base:button",
+              "id" : "4099b200-0b15-4c1e-8e11-bdc8e1fc2f3b",
               "type" : "component"
             } ],
             "id" : "70122e91-3174-475b-9547-db07f81ec703",
@@ -62,7 +140,7 @@
           "attributes" : {
             "customHeadTags" : "",
             "description" : "",
-            "pageTitle" : "Header and Footer pt 3 - Header Content",
+            "pageTitle" : "Header Content",
             "recordId" : "{!recordId}"
           },
           "definition" : "community_builder:seoAssistant",

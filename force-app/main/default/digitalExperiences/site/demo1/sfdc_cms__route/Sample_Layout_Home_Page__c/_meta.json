@@ -1,0 +1,6 @@
+{
+  "apiName" : "Sample_Layout_Home_Page__c",
+  "type" : "sfdc_cms__route",
+  "parentId" : "sfdc_cms__route/Sample_Layouts__c",
+  "path" : "routes"
+}

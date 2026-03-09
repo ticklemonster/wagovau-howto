@@ -1,0 +1,642 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Sample Layout - Home Page",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"59d5c9f3-a72d-444b-910e-fe7e0711f5bf\",\"columns\":[{\"UUID\":\"1ee69afc-dcea-463a-8f74-4f3fac5fb803\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "backgroundColor" : "",
+                "borderColor" : "",
+                "borderWidth" : 0,
+                "buttonDirection" : "vertical",
+                "buttonGroupAlignment" : "left",
+                "buttonGroupHeight" : 50,
+                "buttonGroupSpacingHorizontal" : "space-evenly",
+                "buttonGroupSpacingVertical" : "space-evenly",
+                "buttonGroupWidth" : 50,
+                "contentBackgroundColor" : "rgba(255, 255, 255, 0)",
+                "contentHeight" : 50,
+                "contentPadding" : "x-large",
+                "contentWidth" : 100,
+                "height" : 150,
+                "imageFit" : "contain",
+                "imageInfo" : "{\"imageInfoV1\":{\"url\":\"/sfsites/c/cms/delivery/media/MCHOZAMHIYNJEIJDP5RG4Y64Q6L4?lastModifiedDate=Thu Feb 26 07:40:58 GMT 2026\",\"altText\":\"\",\"contentKey\":\"MCHOZAMHIYNJEIJDP5RG4Y64Q6L4\",\"contentType\":null}}",
+                "imageLocation" : "top",
+                "imagePosition" : "center left",
+                "isLink" : false,
+                "linkAssistiveText" : "",
+                "overlapSize" : 66,
+                "overlayColor" : "",
+                "showButtons" : false,
+                "showSecondaryButton" : false,
+                "singleButtonAlignment" : "left",
+                "width" : 80
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "imageInfos" : "",
+                    "richTextValue" : "<h1 class=\"slds-text-heading_large slds-text-align_center\" style=\"font-size: 3.5rem; font-weight: 900\">What can we do <span style=\"color: var(--dxp-g-brand)\">for you today?</span></h1>"
+                  },
+                  "definition" : "community_builder:htmlEditor",
+                  "id" : "335cf342-a1c9-4e01-9436-cc2c5e51e6c1",
+                  "type" : "component"
+                }, {
+                  "attributes" : {
+                    "imageInfos" : "",
+                    "richTextValue" : "<div style=\"text-align: center\">\n\t<h3 class=\"slds-text-heading_small\">Search for <strong>Your Name Here</strong> information and services.</h3>\n</div>"
+                  },
+                  "definition" : "community_builder:htmlEditor",
+                  "id" : "4aa0b2eb-0219-48f5-a27d-d4992f0a2760",
+                  "type" : "component"
+                } ],
+                "id" : "725e69de-4c2d-4568-b7e5-8e826d3523a8",
+                "name" : "contentRegion",
+                "title" : "Content Region",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "alignment" : "center",
+                    "size" : "standard",
+                    "stretch" : "standard",
+                    "text" : "Learn More",
+                    "type" : "primary"
+                  },
+                  "definition" : "dxp_base:button",
+                  "id" : "25dbe05a-25ab-493d-8cf8-eae63c0f7896",
+                  "type" : "component"
+                } ],
+                "id" : "5e6a8589-86ef-4ead-8e09-525eaee90c05",
+                "name" : "primaryButton",
+                "title" : "primaryButton",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "alignment" : "center",
+                    "size" : "standard",
+                    "stretch" : "standard",
+                    "text" : "Contact Us",
+                    "type" : "secondary"
+                  },
+                  "definition" : "dxp_base:button",
+                  "id" : "c7b74b9d-1303-4afb-9772-989c437cb688",
+                  "type" : "component"
+                } ],
+                "id" : "3721b3f6-cc51-4632-a95a-c0a496d2bf40",
+                "name" : "secondaryButton",
+                "title" : "secondaryButton",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : { },
+                  "definition" : "dxp_page_layout:placeHolder",
+                  "id" : "6ed432de-8423-447b-92cb-dbc97c97ce38",
+                  "type" : "component"
+                } ],
+                "id" : "369b8bbb-15a1-49fe-8c25-92efa5cbcc16",
+                "name" : "placeholder",
+                "title" : "placeholder",
+                "type" : "region"
+              } ],
+              "definition" : "dxp_content_layout:overlap",
+              "id" : "09df2a4c-4604-4135-af3c-e4ae413ee1a1",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "backgroundColor" : "rgb(255, 255, 255)",
+                "borderColor" : "rgb(97, 97, 97)",
+                "borderRadius" : "0px",
+                "buttonBackgroundColor" : "rgb(255, 255, 255)",
+                "dxpStyle" : {
+                  "margin" : {
+                    "bottom" : "",
+                    "left" : "",
+                    "right" : "",
+                    "top" : ""
+                  },
+                  "padding" : {
+                    "bottom" : "",
+                    "left" : "1px",
+                    "right" : "",
+                    "top" : ""
+                  }
+                },
+                "iconColor" : "rgb(0, 0, 0)",
+                "placeholderText" : "I am searching for...",
+                "showSearchButton" : true
+              },
+              "customCssClasses" : "search-hero",
+              "definition" : "dxp_search:searchInput",
+              "id" : "af2bebc1-aae1-4137-b8c4-ab2b43bf238e",
+              "type" : "component"
+            } ],
+            "id" : "1ee69afc-dcea-463a-8f74-4f3fac5fb803",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "59d5c9f3-a72d-444b-910e-fe7e0711f5bf",
+          "scopedBrandingSetId" : "Step1",
+          "type" : "component"
+        }, {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : {
+              "margin" : {
+                "bottom" : "",
+                "left" : "",
+                "right" : "",
+                "top" : ""
+              },
+              "padding" : {
+                "bottom" : "2rem",
+                "left" : "",
+                "right" : "",
+                "top" : "2rem"
+              }
+            },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "2.5rem",
+            "sectionConfig" : "{\"UUID\":\"5a50653c-f265-41b0-951d-40ee05931d6a\",\"columns\":[{\"UUID\":\"9c8fec6c-f453-4f66-aa63-02ee6a420db4\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"7\",\"seedComponents\":[]},{\"UUID\":\"944dec51-dd25-4896-be42-cd1bc9ab88c6\",\"columnName\":\"Column 2\",\"columnKey\":\"35e4e\",\"columnWidth\":\"5\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "backgroundColor" : "",
+                "borderColor" : "",
+                "borderRadius" : 0,
+                "borderWidth" : 0,
+                "buttonDirection" : "horizontal",
+                "buttonGroupAlignment" : "center",
+                "buttonGroupHeight" : 45,
+                "buttonGroupSpacingHorizontal" : "space-evenly",
+                "buttonGroupSpacingVertical" : "space-evenly",
+                "buttonGroupWidth" : 75,
+                "height" : 400,
+                "imageFit" : "cover",
+                "imageHeight" : 60,
+                "imageInfo" : "{\"imageInfoV1\":{\"url\":\"{!Item.contentBody.bannerImage.url}\",\"altText\":\"\",\"contentKey\":\"\",\"contentType\":null}}",
+                "imagePosition" : "center center",
+                "isLink" : false,
+                "linkAssistiveText" : "",
+                "showButtons" : false,
+                "showSecondaryButton" : false,
+                "singleButtonAlignment" : "center",
+                "width" : 100
+              },
+              "children" : [ {
+                "id" : "15736fe9-2c07-4f77-8080-33076d15f264",
+                "name" : "topContentRegion",
+                "title" : "Content Region",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "backgroundColor" : "",
+                    "isLinkable" : true,
+                    "linkAssistiveText" : "",
+                    "paddingHorizontal" : "none",
+                    "paddingVertical" : "none",
+                    "text" : "{!Item.title}",
+                    "textAlign" : "left",
+                    "textDecoration" : "{}",
+                    "textDisplayInfo" : "{\"textStyle\":\"heading-medium\",\"headingTag\":\"h3\",\"enableOverride\":false}",
+                    "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"standard__webPage\",\"attributes\":{\"url\":\"{!Item._detailURL}\"}}}}"
+                  },
+                  "definition" : "dxp_base:textBlock",
+                  "id" : "d935b723-88fc-4dd8-983d-3af2f2ffd8f1",
+                  "type" : "component"
+                }, {
+                  "attributes" : {
+                    "backgroundColor" : "",
+                    "isLinkable" : false,
+                    "linkAssistiveText" : "",
+                    "paddingHorizontal" : "none",
+                    "paddingVertical" : "none",
+                    "text" : "{!Item.contentBody.excerpt}",
+                    "textAlign" : "left",
+                    "textDecoration" : "{}",
+                    "textDisplayInfo" : "{\"textStyle\":\"body-regular\",\"headingTag\":\"p\",\"enableOverride\":false}"
+                  },
+                  "definition" : "dxp_base:textBlock",
+                  "id" : "9faf4779-37b9-43c9-93f3-0efaf8507712",
+                  "type" : "component"
+                } ],
+                "id" : "02e039b3-275c-475f-b4c4-a620916179f6",
+                "name" : "contentRegion",
+                "title" : "Content Region",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "alignment" : "center",
+                    "size" : "standard",
+                    "stretch" : "standard",
+                    "text" : "Learn More",
+                    "type" : "primary"
+                  },
+                  "definition" : "dxp_base:button",
+                  "id" : "615309c3-821b-4492-b9ea-07250aeb0883",
+                  "type" : "component"
+                } ],
+                "id" : "ad65fec5-ea64-45b0-a93b-dd9ca500e5ca",
+                "name" : "tilePrimaryButton",
+                "title" : "Primary Button Region",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "alignment" : "center",
+                    "size" : "standard",
+                    "stretch" : "standard",
+                    "text" : "Contact Us",
+                    "type" : "secondary"
+                  },
+                  "definition" : "dxp_base:button",
+                  "id" : "2ae47cbd-d971-4b14-a208-1e60c5cfa791",
+                  "type" : "component"
+                } ],
+                "id" : "12d9fc63-a15c-4d58-b0a6-ced4378b1474",
+                "name" : "tileSecondaryButton",
+                "title" : "Secondary Button Region",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : { },
+                  "definition" : "dxp_page_layout:placeHolder",
+                  "id" : "a12b48ee-fb89-4ba6-8515-8ea288c135cb",
+                  "type" : "component"
+                } ],
+                "id" : "c2b2a713-0a0b-4473-9d4f-d05a19ccdfd3",
+                "name" : "placeholder",
+                "title" : "placeholder",
+                "type" : "region"
+              } ],
+              "definition" : "dxp_content_layout:tile2",
+              "id" : "4b9a0f7d-4df2-4cf3-87ac-6f629ed7279a",
+              "type" : "component",
+              "dataProviders" : [ {
+                "definition" : "sfdc_cms__cmsDetailDataProvider",
+                "sfdcExpressionKey" : "Item",
+                "attributes" : {
+                  "contentKey" : "MCNOCJTJXWMBGCTCU6SKSKFXWORM"
+                }
+              } ]
+            } ],
+            "id" : "9c8fec6c-f453-4f66-aa63-02ee6a420db4",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          }, {
+            "children" : [ {
+              "attributes" : {
+                "autoScrollToMostRecent" : false,
+                "backgroundColor" : "",
+                "borderColor" : "",
+                "borderRadius" : 0,
+                "borderWidth" : 0,
+                "isOrderReversed" : false,
+                "itemSpacing" : "none",
+                "listType" : "unformatted",
+                "orderedMarkerAlignment" : "middle",
+                "orderedMarkerColor" : "",
+                "orderedMarkerSize" : "body-regular",
+                "orderedMarkerStartValue" : 1,
+                "orderedMarkerStyle" : "numbers",
+                "showPagination" : false,
+                "unorderedMarkerAlignment" : "middle",
+                "unorderedMarkerColor" : "",
+                "unorderedMarkerSize" : "body-regular",
+                "unorderedMarkerStyle" : "filled-dots",
+                "width" : 100
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "borderRadius" : 0,
+                    "borderWidth" : 0,
+                    "buttonDirection" : "horizontal",
+                    "buttonGroupAlignment" : "center",
+                    "buttonGroupHeight" : 50,
+                    "buttonGroupSpacingHorizontal" : "space-evenly",
+                    "buttonGroupSpacingVertical" : "space-evenly",
+                    "buttonGroupWidth" : 50,
+                    "contentPadding" : "none",
+                    "contentPosition" : "center",
+                    "contentWidth" : 100,
+                    "dxp:dataProviders" : "",
+                    "height" : 100,
+                    "imageAlignment" : "left",
+                    "imageFit" : "contain",
+                    "imageInfo" : "{\"imageInfoV1\":{\"url\":\"{!Item.body.contentBody.bannerImage.url}\",\"altText\":\"\",\"contentKey\":\"\",\"contentType\":null}}",
+                    "imagePortion" : "33.33%",
+                    "imagePosition" : "center left",
+                    "isLink" : false,
+                    "linkAssistiveText" : "",
+                    "linkUrl" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"standard__webPage\",\"attributes\":{}}}}",
+                    "showButtons" : false,
+                    "showSecondaryButton" : false,
+                    "singleButtonAlignment" : "center",
+                    "width" : 100
+                  },
+                  "children" : [ {
+                    "children" : [ {
+                      "attributes" : {
+                        "backgroundColor" : "",
+                        "isLinkable" : true,
+                        "linkAssistiveText" : "",
+                        "paddingHorizontal" : "none",
+                        "paddingVertical" : "none",
+                        "text" : "{!Item.name}",
+                        "textAlign" : "left",
+                        "textDecoration" : "{\"bold\":true}",
+                        "textDisplayInfo" : "{\"textStyle\":\"heading-small\",\"headingTag\":\"h4\",\"enableOverride\":false}",
+                        "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"standard__webPage\",\"attributes\":{\"url\":\"{!Item.body.contentKey}\"}}}}"
+                      },
+                      "definition" : "dxp_base:textBlock",
+                      "id" : "5d927bb4-ce2e-429f-b57a-e22aa4b43683",
+                      "type" : "component"
+                    } ],
+                    "id" : "7e0bc129-91e2-4ec6-9ee8-38bda16f240e",
+                    "name" : "contentRegion",
+                    "title" : "Content Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "alignment" : "center",
+                        "size" : "standard",
+                        "stretch" : "standard",
+                        "text" : "Learn More",
+                        "type" : "primary"
+                      },
+                      "definition" : "dxp_base:button",
+                      "id" : "b84321cb-3590-4332-bb0f-52001219d050",
+                      "type" : "component"
+                    } ],
+                    "id" : "bcf0806c-dbd3-4f3b-b487-491f257ecbd8",
+                    "name" : "primaryButton",
+                    "title" : "primaryButton",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "alignment" : "center",
+                        "size" : "standard",
+                        "stretch" : "standard",
+                        "text" : "Contact Us",
+                        "type" : "secondary"
+                      },
+                      "definition" : "dxp_base:button",
+                      "id" : "070bdfce-e16a-462d-9f8e-3a055733a3bd",
+                      "type" : "component"
+                    } ],
+                    "id" : "880aaa3a-82fa-4675-87a2-8a58ef9238fb",
+                    "name" : "secondaryButton",
+                    "title" : "secondaryButton",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : { },
+                      "definition" : "dxp_page_layout:placeHolder",
+                      "id" : "03bf16e6-34a5-4fad-a54f-7781e467f014",
+                      "type" : "component"
+                    } ],
+                    "id" : "56f1d52b-b0f8-409e-a7a9-61cd4f5852f5",
+                    "name" : "placeholder",
+                    "title" : "placeholder",
+                    "type" : "region"
+                  } ],
+                  "definition" : "dxp_content_layout:card",
+                  "id" : "aa282443-9e5b-4a20-9c61-7ae8e81a2b11",
+                  "type" : "component"
+                } ],
+                "id" : "7696c891-b03d-4c58-bd9c-341b4e9d637a",
+                "name" : "sfdcRepeaterItem",
+                "title" : "sfdcRepeaterItem",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "paginatorAttributes" : "{\"nested\":{\"componentName\":\"dxp_content_layout:paginatorShowMore\",\"attributes\":{\"label\":\"Show More\",\"textDecoration\":\"{}\",\"buttonStyle\":\"secondary\",\"size\":\"standard\",\"width\":\"standard\",\"verticalPadding\":\"none\",\"horizontalAlignment\":\"center\"}}}",
+                    "variant" : "showmore"
+                  },
+                  "children" : [ {
+                    "children" : [ {
+                      "attributes" : { },
+                      "definition" : "dxp_page_layout:placeHolder",
+                      "id" : "9923f132-6132-47e9-bdef-457931a43171",
+                      "type" : "component"
+                    } ],
+                    "id" : "201cd87c-08c6-4781-bf17-bb65c87376f7",
+                    "name" : "placeholder",
+                    "title" : "placeholder",
+                    "type" : "region"
+                  } ],
+                  "definition" : "dxp_content_layout:paginator2",
+                  "id" : "476938c1-29c6-430d-a24e-65255299fa04",
+                  "type" : "component"
+                } ],
+                "id" : "43cbbf3a-afc6-42ed-862a-6ee57ec1476c",
+                "name" : "pagination",
+                "title" : "pagination",
+                "type" : "region"
+              } ],
+              "definition" : "dxp_content_layout:list",
+              "id" : "e1b7c7fe-6333-4a3d-ae3a-a45d99b0f622",
+              "type" : "component",
+              "dataProviders" : [ {
+                "definition" : "sfdc_cms__cmsCollectionDataProvider",
+                "sfdcExpressionKey" : "Item",
+                "attributes" : {
+                  "contentKey" : "MC4O4CCZU7Y5F3XC5OSUQL7KWWYE",
+                  "pageSize" : 4
+                }
+              } ]
+            }, {
+              "attributes" : {
+                "autoScrollToMostRecent" : false,
+                "backgroundColor" : "",
+                "borderColor" : "",
+                "borderRadius" : 0,
+                "borderWidth" : 0,
+                "dxpStyle" : {
+                  "isVisible" : false
+                },
+                "isOrderReversed" : false,
+                "itemSpacing" : "none",
+                "listType" : "unformatted",
+                "orderedMarkerAlignment" : "middle",
+                "orderedMarkerColor" : "",
+                "orderedMarkerSize" : "body-regular",
+                "orderedMarkerStartValue" : 1,
+                "orderedMarkerStyle" : "numbers",
+                "showPagination" : false,
+                "unorderedMarkerAlignment" : "middle",
+                "unorderedMarkerColor" : "",
+                "unorderedMarkerSize" : "body-regular",
+                "unorderedMarkerStyle" : "filled-dots",
+                "width" : 100
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "backgroundColor" : "",
+                    "isLinkable" : true,
+                    "linkAssistiveText" : "",
+                    "paddingHorizontal" : "none",
+                    "paddingVertical" : "x-small",
+                    "text" : "{!Item.name}",
+                    "textAlign" : "left",
+                    "textDecoration" : "{}",
+                    "textDisplayInfo" : "{\"headingTag\":\"h3\",\"textStyle\":\"heading-medium\"}",
+                    "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"standard__webPage\",\"attributes\":{}}}}"
+                  },
+                  "definition" : "dxp_base:textBlock",
+                  "id" : "32f53b03-8e2c-42b7-b5dd-2d216e76eeb2",
+                  "type" : "component"
+                } ],
+                "id" : "b368f2e3-2552-4514-9af5-05d6d4cbb943",
+                "name" : "sfdcRepeaterItem",
+                "title" : "sfdcRepeaterItem",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "paginatorAttributes" : "{\"nested\":{\"componentName\":\"dxp_content_layout:paginatorShowMore\",\"attributes\":{\"label\":\"Show More\",\"textDecoration\":\"{}\",\"buttonStyle\":\"secondary\",\"size\":\"standard\",\"width\":\"standard\",\"verticalPadding\":\"none\",\"horizontalAlignment\":\"center\"}}}",
+                    "variant" : "showmore"
+                  },
+                  "children" : [ {
+                    "children" : [ {
+                      "attributes" : { },
+                      "definition" : "dxp_page_layout:placeHolder",
+                      "id" : "e39a2ec3-3c85-43b6-988f-48b927bbb833",
+                      "type" : "component"
+                    } ],
+                    "id" : "e0e4b517-3f9f-4b8c-a67d-c1baa0bb5fec",
+                    "name" : "placeholder",
+                    "title" : "placeholder",
+                    "type" : "region"
+                  } ],
+                  "definition" : "dxp_content_layout:paginator2",
+                  "id" : "b1195de1-0759-4f60-b0de-4c722f453d38",
+                  "type" : "component"
+                } ],
+                "id" : "fa8d27ab-ac2f-46e1-849c-a96319a68818",
+                "name" : "pagination",
+                "title" : "pagination",
+                "type" : "region"
+              } ],
+              "definition" : "dxp_content_layout:list",
+              "id" : "437828bb-21bd-4d7e-97da-2d4f4d42cd20",
+              "type" : "component",
+              "dataProviders" : [ {
+                "definition" : "sfdc_cms__cmsCollectionDataProvider",
+                "sfdcExpressionKey" : "Item",
+                "attributes" : {
+                  "contentKey" : "MC4O4CCZU7Y5F3XC5OSUQL7KWWYE",
+                  "pageSize" : 4
+                }
+              } ]
+            } ],
+            "id" : "944dec51-dd25-4896-be42-cd1bc9ab88c6",
+            "name" : "35e4e",
+            "title" : "Column 2",
+            "type" : "region"
+          } ],
+          "customCssClasses" : "wagovau-tilenavigation",
+          "definition" : "community_layout:section",
+          "id" : "5a50653c-f265-41b0-951d-40ee05931d6a",
+          "scopedBrandingSetId" : "Step1",
+          "type" : "component"
+        }, {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"5e388d52-6405-4ef0-8867-702750a336bc\",\"columns\":[{\"UUID\":\"aee856b6-5dd6-4ba9-8bf1-1a526bd92c09\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p>This is an example of a page layout like the www.wa.gov.au home page, with a large search and a set of news articles. It's built using:</p><p><br></p><p>First Section:</p><ul><li>An <strong>Overlap</strong> component which allows us to overlap an image (the speech bubble background) with some content - in this case an <strong>HTML Editor</strong> component with the multi-coloured text, and a second component for the second line.</li><li>A <strong>Search Bar</strong> component for the standard search bar, with a darker border and a styling hook to make a the search text padding larger.</li></ul><p><br></p><p>Second Section:</p><ul><li>The Section is configured in two columns (7:5) with a larger spacing between the colums.</li><li>On the left is a <strong>Tile</strong> component showing our main article. I've linked this directly to the \"Example news content\" article and formatted the layout parts to put the Banner Image on the top, followed buy the Title (as a link to the article) and the Excerpt - all through the properties and drag-and-drop.</li><li>On the right is a <strong>List</strong> component that references a CMS Content collection (in this case, it's a fixed list of the sample content from this site). Inside the List is a <strong>Card</strong>. The Card component is repeated for each item in the list. There is also a second list component for Mobile only that contains Text Blocks instead of cards.</li><li>There also appears to be a different link format for the tile navigation. We've used some styling to add the Icomoon arrows after the links and adjust the text colours and styling to match - within just that section.</li></ul>"
+              },
+              "customCssClasses" : "input-padding-large",
+              "definition" : "community_builder:richTextEditor",
+              "id" : "24df70ed-aeee-49e0-8422-e69434ce3885",
+              "type" : "component"
+            } ],
+            "id" : "aee856b6-5dd6-4ba9-8bf1-1a526bd92c09",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "5e388d52-6405-4ef0-8867-702750a336bc",
+          "type" : "component"
+        } ],
+        "id" : "e6bac1b1-38c0-4f77-9d40-ae31ead0f749",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "pageTitle" : "Sample Layout - Home Page",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "6c0c8944-e3c2-44d2-abe8-1a9d79608589",
+          "type" : "component"
+        } ],
+        "id" : "a6943e15-b9d5-4bd7-9da6-aca46c908d54",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "28f5e89b-7dde-4b82-b710-2fe16c9ae63f",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "8tT0sFNkcq0UKV6Msab5QRoW7CV2XR",
+    "viewType" : "custom-sample-layout-home-page"
+  },
+  "urlName" : "sample-layout---home-page"
+}

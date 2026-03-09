@@ -1,0 +1,31 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Sample Layout - Home Page",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "id" : "aa282443-9e5b-4a20-9c61-7ae8e81a2b11",
+        "attributes" : {
+          "dxpStyle" : {
+            "isVisible" : false
+          }
+        }
+      }, {
+        "id" : "e1b7c7fe-6333-4a3d-ae3a-a45d99b0f622",
+        "attributes" : {
+          "dxpStyle" : {
+            "isVisible" : true
+          }
+        }
+      }, {
+        "id" : "437828bb-21bd-4d7e-97da-2d4f4d42cd20",
+        "attributes" : {
+          "dxpStyle" : {
+            "isVisible" : true
+          }
+        }
+      } ]
+    }
+  },
+  "urlName" : "sample-layout---home-page"
+}

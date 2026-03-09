@@ -6,6 +6,76 @@
       "children" : [ {
         "children" : [ {
           "attributes" : {
+            "backgroundImageConfig" : "{\"url\":\"/cms/delivery/media/MCY5I2YRP5V5GARAQYJTGDYDN24Q\",\"contentKey\":\"MCY5I2YRP5V5GARAQYJTGDYDN24Q\",\"altText\":\"\",\"contentType\":\"\",\"bgPosition\":\"center right\",\"bgSizeOrRepeat\":\"/contain no-repeat\"}",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "1.5rem",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"aa26803f-ecc7-4e7f-b671-718728db0c57\",\"columns\":[{\"UUID\":\"e1198133-77e8-4732-890f-31eec9752653\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "{!Item.title}",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-xlarge\",\"headingTag\":\"h1\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "841e0996-cd00-4b8a-b4fa-872dca25ae9f",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "{!Item.contentBody.excerpt}",
+                "textAlign" : "left",
+                "textDecoration" : "{\"bold\":false}",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-small\",\"headingTag\":\"h4\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "327d71e9-caca-492d-b1ec-ad85f72741f1",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Last Updated: {!Item.publishedDate}",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-xsmall\",\"headingTag\":\"h5\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "68d7af72-16d5-452d-a827-27c17f384332",
+              "type" : "component"
+            } ],
+            "id" : "e1198133-77e8-4732-890f-31eec9752653",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "aa26803f-ecc7-4e7f-b671-718728db0c57",
+          "scopedBrandingSetId" : "Page_Header",
+          "type" : "component"
+        }, {
+          "attributes" : {
             "backgroundImageConfig" : "",
             "backgroundImageOverlay" : "rgba(0,0,0,0)",
             "componentSpacerSize" : "",
@@ -15,18 +85,150 @@
             "layoutDirectionTablet" : "column",
             "maxContentWidth" : "",
             "sectionColumnGutterWidth" : "",
-            "sectionConfig" : "{\"UUID\":\"ecff8479-edf9-4a5e-bb7c-4cc6e626bc93\",\"columns\":[{\"UUID\":\"a9839376-4540-472d-b11a-1024be166429\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionConfig" : "{\"UUID\":\"ecff8479-edf9-4a5e-bb7c-4cc6e626bc93\",\"columns\":[{\"UUID\":\"a9839376-4540-472d-b11a-1024be166429\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"8\",\"seedComponents\":[]},{\"UUID\":\"e960a1f3-3267-4a2e-b687-64ce1589eccd\",\"columnName\":\"Column 2\",\"columnKey\":\"2acb6\",\"columnWidth\":\"4\",\"seedComponents\":[]}]}",
             "sectionMinHeight" : "",
             "sectionVerticalAlign" : "flex-start"
           },
           "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "configJSONString" : "{\"editMode\":true,\"editRegion\":\"Both Regions\",\"formFactor\":\"Any\",\"authenticationStatus\":\"Any\",\"debugMode\":false,\"customLogic\":\"\",\"dataBindingLoaded\":\"{!Item.CreatedDate}{!Item.publishedDate}{!Item.body.publishedDate}\",\"criteriaMap\":[{\"id\":\"4cb0bbe7-1fab-4603-97fa-ed07c84fffba\",\"itemNumber\":3,\"sourceValue\":\"{!Item.contentBody.bannerImage.url}\",\"operator\":\"Does Not Equal\",\"operatorOptions\":[{\"label\":\"Contains\",\"value\":\"Contains\"},{\"label\":\"Does Not Contain\",\"value\":\"Does Not Contain\"},{\"label\":\"Is Included Within\",\"value\":\"Is Included Within\"},{\"label\":\"Is Not Included Within\",\"value\":\"Is Not Included Within\"},{\"label\":\"Starts With\",\"value\":\"Starts With\"},{\"label\":\"Equals\",\"value\":\"Equals\"},{\"label\":\"Does Not Equal\",\"value\":\"Does Not Equal\"}],\"targetValue\":\"\",\"type\":\"String\",\"inputType\":\"text\",\"inputIsSelect\":false,\"requestActive\":true,\"dataType\":\"dataBinding\"}]}"
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "alignment" : "center",
+                    "dxpStyle" : {
+                      "margin" : {
+                        "bottom" : "1rem",
+                        "left" : "",
+                        "right" : "",
+                        "top" : ""
+                      }
+                    },
+                    "fit" : "contain",
+                    "height" : 350,
+                    "imageInfo" : "{\"imageInfoV1\":{\"url\":\"{!Item.contentBody.bannerImage.url}\",\"altText\":\"\",\"contentKey\":\"\",\"contentType\":null}}",
+                    "overlayColor" : "",
+                    "position" : "center center",
+                    "width" : 100
+                  },
+                  "definition" : "dxp_base:image",
+                  "id" : "c31bbced-30a7-4bca-8311-30aff0923a9e",
+                  "type" : "component"
+                } ],
+                "id" : "51197a83-ed05-4562-b494-16a779917aaf",
+                "name" : "personalizedRegion",
+                "title" : "personalizedRegion",
+                "type" : "region"
+              }, {
+                "id" : "f5a77965-de73-4bfa-816c-db4696139b52",
+                "name" : "defaultRegion",
+                "title" : "defaultRegion",
+                "type" : "region"
+              } ],
+              "definition" : "personalizeAny:personalizeAnything2",
+              "id" : "61ab039c-0ac7-456e-a968-60f563957c6e",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "{!Item.contentBody.body}"
+              },
+              "customCssClasses" : "cms-body",
+              "definition" : "community_builder:richTextEditor",
+              "id" : "336e0f4b-e98e-4896-8a61-f569f3cbbc90",
+              "type" : "component"
+            } ],
             "id" : "a9839376-4540-472d-b11a-1024be166429",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          }, {
+            "children" : [ {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p><strong>Additional Information</strong></p><p>This content and the \"have a question\" are part of the template for this page (the <strong>News Detail</strong>) page. The other parts of this page are all dynamic based on the content - they use \"data binding\" to bring in information like the title, published date and content. That means writers can create and publish content in the CMS / Digital Experiences App, without worrying about the page design.</p><p><br></p><p>The Website Metadata Tagging Standard expects us to include a title and description for each page.  That can also be populated from the content (in this case, the title and excerpt are applied to the page metadata).</p><p><br></p><p><strong>What's Next?</strong></p><p><br></p><p>Take a look at:</p><ul><li><a href=\"/demo/news/styling-with-hooks-MCQG3WZRDHENEIBH63DHMQYPGMJQ\" rel=\"noopener noreferrer\" target=\"_self\">Styling With Hooks</a> to see how we can adjust specific styling on the page to more closely match some parts of the visual design.</li><li>Using Collections for some examples of how to present lists of information like news articles, or sets of documents for download.</li><li><a href=\"/news/example-news-content-MCNOCJTJXWMBGCTCU6SKSKFXWORM\" rel=\"noopener noreferrer\" target=\"_self\">Example of CMS Content</a> to show how we can separate style from content</li></ul>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "261a4273-92b2-45c2-abfa-18583746ab65",
+              "type" : "component"
+            } ],
+            "id" : "e960a1f3-3267-4a2e-b687-64ce1589eccd",
+            "name" : "2acb6",
+            "title" : "Column 2",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "ecff8479-edf9-4a5e-bb7c-4cc6e626bc93",
+          "scopedBrandingSetId" : "Step1",
+          "type" : "component"
+        }, {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "1.5rem",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"58b18b8b-385f-4087-b446-b7c6ceaee19c\",\"columns\":[{\"UUID\":\"cf4504a2-2c5b-4bbb-9d78-4b6ecba5c8f2\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Have a question or want to report a problem?",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"headingTag\":\"h3\",\"textStyle\":\"heading-medium\"}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "6faa4849-8f2b-4378-b3d7-9ba072d85e46",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Fill in the form to get assistance or tell us about a problem with this information or service.",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"textStyle\":\"body-regular\",\"headingTag\":\"p\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "b13d5780-2e02-45d9-a9a5-f0c731faeace",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "alignment" : "left",
+                "size" : "standard",
+                "stretch" : "standard",
+                "text" : "Send feedback",
+                "type" : "secondary",
+                "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"standard__webPage\",\"attributes\":{\"url\":\"mailto:mclements+devsite@salesforce.com\"}}}}"
+              },
+              "definition" : "dxp_base:button",
+              "id" : "8144c66e-4ae4-4ba2-85de-004b8abb0fc6",
+              "type" : "component"
+            } ],
+            "id" : "cf4504a2-2c5b-4bbb-9d78-4b6ecba5c8f2",
             "name" : "col1",
             "title" : "Column 1",
             "type" : "region"
           } ],
           "definition" : "community_layout:section",
-          "id" : "ecff8479-edf9-4a5e-bb7c-4cc6e626bc93",
+          "id" : "58b18b8b-385f-4087-b446-b7c6ceaee19c",
+          "scopedBrandingSetId" : "Page_Header",
           "type" : "component"
         } ],
         "id" : "b0008cf1-a194-4894-8ee8-e895ced57fb4",
@@ -36,10 +238,10 @@
       }, {
         "children" : [ {
           "attributes" : {
-            "customHeadTags" : "",
-            "description" : "",
+            "customHeadTags" : "<meta name=\"ALGS.dateCopyright\" content=\"{!Content.publishedDate}\">",
+            "description" : "{!Content.contentBody.excerpt}",
             "dxpStyle" : { },
-            "pageTitle" : "{!Content.contentTypeLabel}.{!Content.title}",
+            "pageTitle" : "{!Content.contentTypeLabel}: {!Content.title}",
             "recordId" : "{!recordId}"
           },
           "definition" : "community_builder:seoAssistant",
@@ -56,7 +258,7 @@
       "type" : "component"
     },
     "dataProviders" : [ ],
-    "themeLayoutType" : "Inner",
+    "themeLayoutType" : "8tT0sFNkcq0UKV6Msab5QRoW7CV2XR",
     "viewType" : "managed-content-sfdc_cms__news"
   },
   "urlName" : "news-detail"

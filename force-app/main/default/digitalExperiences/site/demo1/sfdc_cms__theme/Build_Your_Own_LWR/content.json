@@ -8,14 +8,17 @@
       "layoutId" : "Unstyled_Header_and_Footer",
       "layoutType" : "QSlfJ0s8Tzx2V8K8ZGi37ZPD9HjriP"
     }, {
+      "layoutId" : "WA_gov_au_Header_and_Footer",
+      "layoutType" : "8tT0sFNkcq0UKV6Msab5QRoW7CV2XR"
+    }, {
       "layoutId" : "snaThemeLayout",
       "layoutType" : "ServiceNotAvailable"
     }, {
       "layoutId" : "scopedHeaderAndFooter",
       "layoutType" : "Inner"
     }, {
-      "layoutId" : "WA_gov_au_Header_and_Footer",
-      "layoutType" : "8tT0sFNkcq0UKV6Msab5QRoW7CV2XR"
+      "layoutId" : "WA_header_footer_no_content",
+      "layoutType" : "MF2H2E21bexUUJjhlLT1mCaLHz5tPn"
     } ]
   },
   "urlName" : "build-your-own-lwr"
