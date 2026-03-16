@@ -248,7 +248,7 @@
                     "placeholderText" : "Search...",
                     "showSearchButton" : true
                   },
-                  "customCssClasses" : "",
+                  "customCssClasses" : "wagovau-searchbar",
                   "definition" : "dxp_search:searchInput",
                   "id" : "a0e1d5e2-07de-41d4-90d4-4d2981845dac",
                   "type" : "component"

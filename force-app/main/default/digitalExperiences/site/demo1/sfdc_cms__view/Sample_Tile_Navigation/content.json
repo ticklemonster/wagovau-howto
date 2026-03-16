@@ -1,0 +1,356 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Sample - Tile Navigation",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"105ad00d-7a00-498f-9c06-8d48ffcd97ee\",\"columns\":[{\"UUID\":\"cd34ede9-66d7-4a86-bc0b-8c7282ec3a56\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"8\",\"seedComponents\":[]},{\"UUID\":\"76ae84bf-d377-417d-b59d-c259f065e188\",\"columnName\":\"Column 2\",\"columnKey\":\"b4357\",\"columnWidth\":\"4\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p>The <a href=\"https://www.wa.gov.au/organisation/servicewa/servicewa-app\" rel=\"noopener noreferrer\" target=\"_blank\">ServiceWA app</a> page is an example that uses multiple column layouts and a tile-based navigation.  Here are two different ways of configuring tile navigation with Experience Cloud.</p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "f69b7b69-7d8b-4840-ad62-f20634a4dd84",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Use a Tile Menu",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"headingTag\":\"h3\",\"textStyle\":\"heading-medium\"}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "e2b9e2c3-67ba-44fa-aac1-3556f0c96ba6",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "bannerBackgroundColor" : "rgb(255, 255, 255)",
+                "bannerPosition" : "bottom",
+                "bannerSizePercent" : 15,
+                "borderRadius" : 0,
+                "boxShadow" : true,
+                "haveBanner" : false,
+                "iconBackgroundColor" : "rgb(255,255,255)",
+                "iconSize" : "large",
+                "noImageColor" : "rgb(116,116,116)",
+                "overlay" : "rgba(0,0,0,0.01)",
+                "templateType" : "icon",
+                "tileMenuEditor" : "Sample_Tile_Navigation",
+                "titleColor" : "rgb(72, 72, 72)",
+                "titleFontSize" : "large",
+                "titleHorizontalAlign" : "center"
+              },
+              "definition" : "community_navigation:tileMenu",
+              "id" : "bf8f8a56-21c9-45db-ae1c-28ca00092363",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p>The <strong>Tile Menu</strong> component lets us configure clickable tiles for navigation using the Navigation menus in Experience Cloud. You define the menu and upload the images for menu items directly. See the <em>Sample Tile Navigation</em> menu on this site.</p><p><br></p><p>Tile menus are simple but they have limited styling configurability and are designed in the builder by an administrator (not as part of the CMS by content authors).  </p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "67330a51-7caf-41a8-89f7-1c72e779aefb",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "backgroundColor" : "",
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Use a CMS and a repeater component",
+                "textAlign" : "left",
+                "textDecoration" : "{}",
+                "textDisplayInfo" : "{\"headingTag\":\"h3\",\"textStyle\":\"heading-medium\"}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "63a8147c-c73c-4ae1-9f12-093c9f48894c",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "autoScrollToMostRecent" : false,
+                "backgroundColor" : "",
+                "borderColor" : "",
+                "borderRadius" : 0,
+                "borderWidth" : 0,
+                "horizontalAlignment" : "center",
+                "isFixedRowHeight" : true,
+                "itemSpacing" : "small",
+                "numberOfColumns" : 3,
+                "showEmptyState" : false,
+                "showErrorState" : false,
+                "showPagination" : false,
+                "width" : 100
+              },
+              "children" : [ {
+                "id" : "cc7a6072-f4b0-432f-8751-2f866cea1937",
+                "name" : "emptyState",
+                "title" : "emptyState",
+                "type" : "region"
+              }, {
+                "id" : "e9925f3f-300c-4f44-b484-31f3db153473",
+                "name" : "errorState",
+                "title" : "errorState",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "backgroundColor" : "",
+                    "borderColor" : "rgb(187, 187, 187)",
+                    "borderRadius" : 0,
+                    "borderWidth" : 1,
+                    "buttonDirection" : "horizontal",
+                    "buttonGroupAlignment" : "center",
+                    "buttonGroupHeight" : 45,
+                    "buttonGroupSpacingHorizontal" : "space-evenly",
+                    "buttonGroupSpacingVertical" : "space-evenly",
+                    "buttonGroupWidth" : 75,
+                    "dxpStyle" : {
+                      "margin" : {
+                        "bottom" : "",
+                        "left" : "",
+                        "right" : "",
+                        "top" : ""
+                      },
+                      "padding" : {
+                        "bottom" : "",
+                        "left" : "",
+                        "right" : "",
+                        "top" : ""
+                      }
+                    },
+                    "height" : 330,
+                    "imageFit" : "contain",
+                    "imageHeight" : 40,
+                    "imageInfo" : "{\"imageInfoV1\":{\"url\":\"{!Item.body.contentBody.imageUrl.url}\",\"altText\":\"\",\"contentKey\":\"\",\"contentType\":null}}",
+                    "imagePosition" : "top center",
+                    "isLink" : false,
+                    "linkAssistiveText" : "",
+                    "showButtons" : false,
+                    "showSecondaryButton" : false,
+                    "singleButtonAlignment" : "center",
+                    "width" : 100
+                  },
+                  "children" : [ {
+                    "id" : "f74b1dc7-5561-4f7c-8c40-47af6e4e01f6",
+                    "name" : "topContentRegion",
+                    "title" : "Content Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "backgroundColor" : "",
+                        "isLinkable" : true,
+                        "linkAssistiveText" : "",
+                        "paddingHorizontal" : "small",
+                        "paddingVertical" : "small",
+                        "text" : "{!Item.name}",
+                        "textAlign" : "left",
+                        "textDecoration" : "{}",
+                        "textDisplayInfo" : "{\"textStyle\":\"heading-small\",\"headingTag\":\"h4\",\"enableOverride\":false}",
+                        "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"standard__webPage\",\"attributes\":{\"url\":\"{!Item.body.contentBody.link}\"}}}}"
+                      },
+                      "customCssClasses" : "",
+                      "definition" : "dxp_base:textBlock",
+                      "id" : "5a22c8e0-17fa-47d9-8bac-d8147e92fb33",
+                      "type" : "component"
+                    }, {
+                      "attributes" : {
+                        "dxpStyle" : {
+                          "padding" : {
+                            "bottom" : "",
+                            "left" : "1rem",
+                            "right" : "1rem",
+                            "top" : ""
+                          }
+                        },
+                        "imageInfos" : "",
+                        "richTextValue" : "{!Item.body.contentBody.description}"
+                      },
+                      "definition" : "community_builder:richTextEditor",
+                      "id" : "a8f57f45-3601-488c-9628-18714aca8548",
+                      "type" : "component"
+                    } ],
+                    "id" : "1201e3cf-b077-4edf-a2a8-a1da724319f6",
+                    "name" : "contentRegion",
+                    "title" : "Content Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "alignment" : "center",
+                        "size" : "standard",
+                        "stretch" : "standard",
+                        "text" : "Learn More",
+                        "type" : "primary"
+                      },
+                      "definition" : "dxp_base:button",
+                      "id" : "42b2b079-816c-4d5d-8561-861ac1335c94",
+                      "type" : "component"
+                    } ],
+                    "id" : "7c77c05c-a2c0-46d3-8f40-3d460cb57f81",
+                    "name" : "tilePrimaryButton",
+                    "title" : "Primary Button Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "alignment" : "center",
+                        "size" : "standard",
+                        "stretch" : "standard",
+                        "text" : "Contact Us",
+                        "type" : "secondary"
+                      },
+                      "definition" : "dxp_base:button",
+                      "id" : "ecabc93a-f66f-41ef-ab94-100e43c8a92d",
+                      "type" : "component"
+                    } ],
+                    "id" : "5a91705d-1b8a-45a7-b7b9-d096e1b74b53",
+                    "name" : "tileSecondaryButton",
+                    "title" : "Secondary Button Region",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : { },
+                      "definition" : "dxp_page_layout:placeHolder",
+                      "id" : "44c15d6f-b159-4b59-b64e-4116f48ef469",
+                      "type" : "component"
+                    } ],
+                    "id" : "7f0cd18d-231d-48de-a33e-b3386bf330b2",
+                    "name" : "placeholder",
+                    "title" : "placeholder",
+                    "type" : "region"
+                  } ],
+                  "customCssClasses" : "textblock-link-no-underline card-hover-underline",
+                  "definition" : "dxp_content_layout:tile2",
+                  "id" : "29fb6080-953c-47a6-bdc9-1620d0b2d41e",
+                  "type" : "component"
+                } ],
+                "id" : "19c93a61-e7f7-4520-8860-672c79eda1a6",
+                "name" : "sfdcRepeaterItem",
+                "title" : "sfdcRepeaterItem",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "paginatorAttributes" : "{\"nested\":{\"componentName\":\"dxp_content_layout:paginatorShowMore\",\"attributes\":{\"label\":\"Show More\",\"textDecoration\":\"{}\",\"buttonStyle\":\"secondary\",\"size\":\"standard\",\"width\":\"standard\",\"verticalPadding\":\"none\",\"horizontalAlignment\":\"center\"}}}",
+                    "variant" : "showmore"
+                  },
+                  "children" : [ {
+                    "children" : [ {
+                      "attributes" : { },
+                      "definition" : "dxp_page_layout:placeHolder",
+                      "id" : "f083a637-87ab-48d9-b1fd-4accf4aea3e2",
+                      "type" : "component"
+                    } ],
+                    "id" : "e882884c-5c1e-4450-b30f-d856401c1237",
+                    "name" : "placeholder",
+                    "title" : "placeholder",
+                    "type" : "region"
+                  } ],
+                  "definition" : "dxp_content_layout:paginator2",
+                  "id" : "b2acc7e6-bc23-4e31-85fc-ed42cb946a35",
+                  "type" : "component"
+                } ],
+                "id" : "14f0eb96-6752-46ed-b9af-11471194a7a6",
+                "name" : "pagination",
+                "title" : "pagination",
+                "type" : "region"
+              } ],
+              "customCssClasses" : "",
+              "definition" : "dxp_content_layout:grid",
+              "id" : "a1c7e41c-325b-4166-adb2-11345f55ca0a",
+              "type" : "component",
+              "dataProviders" : [ {
+                "definition" : "sfdc_cms__cmsCollectionDataProvider",
+                "sfdcExpressionKey" : "Item",
+                "attributes" : {
+                  "contentKey" : "MCDJOI6KSZAVHVLEUVLKY63PDYCE",
+                  "pageSize" : 6
+                }
+              } ]
+            }, {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p>If your navigation items are in the CMS or you need more control over the layout, then a repeater component is a better choice. The <strong>Grid</strong> and <strong>List</strong> repeater components can be configured to use a CMS collection or records in Salesforce. Once you connect it to data, you have control over layout for the grid or list (such as the number of items and pagination control) and you can drop in components to repeat for each record (often tiles or cards) that have their own styling and control.</p><p><br></p><p>The Salesforce CMS includes some standard content types. For this example I have added a new \"Navigation Item\" content type that includes a name, description, icon and link. I can then configure items and their content in the CMS and publish them along with a collection for the list view. The easiest way to manage your own types is to install the <a href=\"https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000G5spmUAB\" rel=\"noopener noreferrer\" target=\"_blank\">CMS Content Type Manager</a> (free on the AppExchange).</p><p><br></p><p>For even more styling control, you can again use styling with hooks. In this example, I've added a Grid with Tiles, and used additional styling for the bottom highlight bar.</p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "bbc0ad18-0b12-41a6-87bf-3b556c8f2668",
+              "type" : "component"
+            } ],
+            "id" : "cd34ede9-66d7-4a86-bc0b-8c7282ec3a56",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          }, {
+            "children" : [ {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p><strong>Help and documentation</strong></p><p><br></p><p><a href=\"https://help.salesforce.com/s/articleView?language=en_US&amp;id=experience.rss_tile_menu.htm&amp;type=5\" rel=\"noopener noreferrer\" target=\"_blank\">Tile Menu</a> (help.salesforce.com)</p><p><br></p><p><a href=\"https://help.salesforce.com/s/articleView?id=experience.networks_grid.htm&amp;type=5\" rel=\"noopener noreferrer\" target=\"_blank\">Use a Grid Component to Show Enhanced CMS Collections</a> ... (help.salesforce.com)</p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "5c61dbf0-dbfd-4553-ab07-2d24abd3c504",
+              "type" : "component"
+            } ],
+            "id" : "76ae84bf-d377-417d-b59d-c259f065e188",
+            "name" : "b4357",
+            "title" : "Column 2",
+            "type" : "region"
+          } ],
+          "customCssClasses" : "wagovau-tileheading link-no-underline",
+          "definition" : "community_layout:section",
+          "id" : "105ad00d-7a00-498f-9c06-8d48ffcd97ee",
+          "scopedBrandingSetId" : "Step1",
+          "type" : "component"
+        } ],
+        "id" : "8e39bf13-0d69-42e4-9ec2-12fa8fedd245",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "An example of tile-based navigation similar to the ServiceWA site",
+            "pageTitle" : "Sample - Tile Navigation",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "e6e0770e-1925-4d9f-ab75-914ada6d6ee8",
+          "type" : "component"
+        } ],
+        "id" : "23fdba90-2424-4ed8-9822-d90c9d66c788",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "ba256224-8bc2-454f-85cd-d7116d8879ff",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "8tT0sFNkcq0UKV6Msab5QRoW7CV2XR",
+    "viewType" : "custom-sample-tile-navigation"
+  },
+  "urlName" : "sample---tile-navigation"
+}

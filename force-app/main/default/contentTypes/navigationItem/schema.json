@@ -1,0 +1,40 @@
+{
+  "title" : "Navigation Item",
+  "description" : "An navigation item to show in a list or grid of links on a site page.",
+  "lightning:type" : "lightning__objectType",
+  "lightning:mixinTypes" : {
+    "sfdc_cms:metadataContent" : { }
+  },
+  "properties" : {
+    "description" : {
+      "title" : "Description",
+      "lightning:type" : "lightning__richTextType",
+      "minLength" : 10,
+      "maxLength" : 3000,
+      "lightning:textIndexed" : false,
+      "lightning:uiOptions" : {
+        "placeholderText" : "A short description about what this link is about or where it goes."
+      },
+      "lightning:localizable" : true
+    },
+    "imageUrl" : {
+      "title" : "Image",
+      "lightning:type" : "lightning__imageType",
+      "lightning:uiOptions" : {
+        "placeholderText" : "An image or icon for the navigation (when using icons to navigate)."
+      },
+      "lightning:localizable" : false
+    },
+    "link" : {
+      "title" : "Linked Website",
+      "lightning:type" : "lightning__urlType",
+      "lightning:localizable" : false,
+      "lightning:uiOptions" : {
+        "placeholderText" : "https://yourwebsite.com"
+      }
+    }
+  },
+  "required" : [ "link" ],
+  "unevaluatedProperties" : false,
+  "type" : "object"
+}

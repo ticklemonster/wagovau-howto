@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Sample - Tile Navigation",
+  "contentBody" : {
+    "activeViewId" : "Sample_Tile_Navigation",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "custom-sample-tile-navigation",
+    "urlPrefix" : "sample-tile-navigation"
+  },
+  "urlName" : "sample---tile-navigation"
+}

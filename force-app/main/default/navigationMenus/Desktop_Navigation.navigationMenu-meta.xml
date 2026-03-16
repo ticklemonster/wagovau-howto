@@ -81,10 +81,17 @@
                 <type>InternalLink</type>
             </navigationMenuItem>
             <navigationMenuItem>
-                <label>Search Hero Home Page Example</label>
+                <label>Search Hero Home Example</label>
                 <position>1</position>
                 <publiclyAvailable>true</publiclyAvailable>
                 <target>/sample-layouts/sample-layout-home-page</target>
+                <type>InternalLink</type>
+            </navigationMenuItem>
+            <navigationMenuItem>
+                <label>Tile Menu Example</label>
+                <position>2</position>
+                <publiclyAvailable>true</publiclyAvailable>
+                <target>/sample-layouts/sample-tile-navigation</target>
                 <type>InternalLink</type>
             </navigationMenuItem>
         </subMenu>
@@ -100,6 +107,20 @@
                 <position>0</position>
                 <publiclyAvailable>true</publiclyAvailable>
                 <target>https://www.wa.gov.au/</target>
+                <type>ExternalLink</type>
+            </navigationMenuItem>
+            <navigationMenuItem>
+                <label>LWR Sites for Experience Cloud</label>
+                <position>1</position>
+                <publiclyAvailable>true</publiclyAvailable>
+                <target>https://developer.salesforce.com/docs/atlas.en-us.exp_cloud_lwr.meta/exp_cloud_lwr/intro.htm</target>
+                <type>ExternalLink</type>
+            </navigationMenuItem>
+            <navigationMenuItem>
+                <label>Learn Experience Cloud</label>
+                <position>2</position>
+                <publiclyAvailable>true</publiclyAvailable>
+                <target>https://www.learnexperiencecloud.com/</target>
                 <type>ExternalLink</type>
             </navigationMenuItem>
         </subMenu>
